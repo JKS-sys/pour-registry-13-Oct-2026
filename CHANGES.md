@@ -2,6 +2,14 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-11-29T13:28:51Z
+
+- Updated 67 formulae: `asc` 7.7.0 → 7.8.0, `aube` 2.11.0 → 2.11.1, `auto-editor` 31.10.0 → 31.11.0, `bismark` 3.5.0 → 3.5.1, `cargo-expand` 1.0.127 → 1.0.128, `check-jsonschema` 0.39.0 → 0.40.0, `chroma` 3.0.0 → 3.1.0, `czg` 1.14.0 → 1.14.1, `dagu` 2.27.0 → 2.28.0, `deja-vu` 0.25.1 → 0.25.2, `designcraft-cli` 0.21.1 → 0.22.0, `diffoscope` 339 → 340, `dnote` 0.17.1 → 0.18.1, `dnsglobe` 0.5.0 → 0.5.1, `draw-things-cli` 26.1118.0 → 26.1128.0, `faust` 2.88.0 → 2.95.5, `filmcraft-cli` 0.20.1 → 0.21.0, `game-music-emu` 0.6.5 → 0.6.6, `gogcli` 0.48.1 → 0.48.2, `gomi` 1.11.0 → 1.12.0, `gridcraft-cli` 0.19.1 → 0.20.0, `harlequin` 2.17.0 → 2.18.0, `io` 2026.11.25 → 2026.11.29, `ipsw` 3.1.752 → 3.1.754, `jackett` 0.25.56 → 0.25.57 …
+- **Registered 2 casks**: `nextcloud-office`, `t3-code-cli`
+- Updated 63 casks: `airbuild` 1.7.183 → 1.7.185, `antigravity-cli` 1.5.19,4821414830800896 → 1.5.20,6722198040346624, `anytype@alpha` 0.57.9-alpha → 0.57.11-alpha, `blockbench` 5.2.2 → 5.2.3, `bloopemail` 1.7.60 → 1.7.62, `c0re100-qbittorrent` 5.2.4.10 → 5.3.1.10, `cate` 2.1.2 → 2.1.3, `cc-pocket` 1.191.1,353 → 1.192.0,354, `diversion` 1.6.1469 → 1.6.1533, `dolphin@dev` 2609-324,2c,13 → 2609-327,7c,cd, `effectcraft` 0.25.1 → 0.26.0, `element@nightly` 2026112801 → 2026112901, `emacs-app@nightly` 2026-11-28_00-09-15,60e7cf1dad654820968a33ae06bad45ba1118c85 → 2026-11-29_00-09-35,d02c43f78556972031efd0a69f041cb09362aa11, `filmcraft` 0.20.1 → 0.21.0, `firefox@nightly` 163.0a1,2026-11-28-08-32-09 → 163.0a1,2026-11-28-21-00-14, `fliqlo` 2.6.4 → 2.6.6, `floorp` 12.21.2 → 12.21.3, `font-lucide` 1.83.0 → 1.84.0, `fore-studio-vitals` 1.13.13 → 1.14.1, `freellmapi` 0.16.53 → 0.16.54, `gaphor` 3.3.2 → 3.4.0, `ghostex` 12.5.0 → 12.6.0, `ghostty@tip` 18953,d5521378d8673e7cbce390d5cef5751076683676 → 18969,c77492eff9408d68041a2c5aab4e9152fde4b151, `google-chrome@canary` 160.0.8190.0 → 160.0.8191.0, `gridcraft` 0.19.1 → 0.20.0 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-11-29T01:21:58Z
 
 - **Registered 2 formulae**: `ku`, `macpow`
