@@ -2,6 +2,15 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-11-29T01:21:58Z
+
+- **Registered 2 formulae**: `ku`, `macpow`
+- Updated 36 formulae: `babel` 8.1.0 → 8.1.4, `cdxgen` 13.8.0 → 13.9.0, `cliproxyapi` 8.1.7 → 8.1.8, `cpp-httplib` 0.67.0 → 0.68.0, `cubejs-cli` 1.8.34 → 1.8.35, `deepline` 0.3.552 → 0.3.553, `dnote` 0.17.0 → 0.17.1, `droast` 1.7.0 → 1.8.0, `eslint` 10.15.0 → 10.16.0, `flex` 2.7.11 → 2.7.12, `gam` 7.53.00 → 7.53.01, `git-cola` 4.20.0 → 4.20.1, `git-delta` 0.22.0 → 0.23.0, `gnustep-make` 2.9.3 → 2.9.4, `go-parquet-tools` 1.58.2 → 1.58.3, `hf-mcp-server` 0.5.0 → 0.5.1, `icloudpd` 1.34.0 → 1.35.0, `keploy` 3.7.27 → 3.7.30, `ktop` 0.7.9 → 0.7.10, `kubectl-radar` 1.22.0 → 1.22.1, `libupnp` 22.2.5 → 22.2.6, `luajit` 2.1.1795687819 → 2.1.1795877850, `luvit` 2.18.1_43 → 2.18.1_44, `miller` 6.23.0 → 6.23.1, `ntfs-3g` 2026.9.28 → 2026.11.23 …
+- **Registered 1 casks**: `font-cal-sans-text-ui`
+- Updated 46 casks: `agent-orchestrator` 0.15.6 → 0.15.7, `airbuild` 1.7.175 → 1.7.183, `archivewebpage` 0.17.2 → 0.17.3, `artcraft-launcher` 0.20.3 → 0.20.4, `bramble` 0.22.0 → 0.23.0, `cadcraft` 0.20.1 → 0.21.0, `clickhouse` 26.11.4.11-stable → 26.11.5.8-stable, `cog-app` 3967,de1ffc921 → 3992,d661b679c, `cuadriver` 0.66.0 → 0.68.0, `deckcraft` 0.19.1 → 0.20.0, `designcraft` 0.21.1 → 0.22.0, `dockfix` 5.4.2 → 5.5.0, `flowdown` 5.2.18 → 5.3.0, `font-mengshen-handwritten` 2.0.0,20261125-125901 → 2.0.0,20261128-170155, `font-mengshen-regular` 2.0.0,20261125-125901 → 2.0.0,20261128-170155, `font-sketchybar-app-font` 3.0.34 → 3.0.35, `franz` 6.11.3 → 6.12.0, `google-chrome@canary` 160.0.8189.0 → 160.0.8190.0, `grandtotal` 10.1 → 10.1.0.1, `hyperframes` 1343,e9768715f → 1355,b518a2a44, `kiro-cli` 3.7.0 → 3.7.1, `kotlin-lsp` 271.2085.0 → 271.3588.0, `lattice` 0.20.2 → 0.20.3, `lightcraft` 0.21.1 → 0.22.0, `magpie` 0.1.5025 → 0.1.5050 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-11-28T16:56:26Z
 
 - **Registered 1 formulae**: `verdict`
