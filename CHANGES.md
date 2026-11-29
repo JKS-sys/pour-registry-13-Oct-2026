@@ -2,6 +2,13 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-11-29T22:43:11Z
+
+- Updated 50 formulae: `agent-deck` 1.16.41 → 1.16.42, `apache-polaris` 1.9.0 → 1.9.1, `arxiv_latex_cleaner` 1.1.1 → 1.4.0, `baguette` 0.5.2 → 0.5.3, `biber` 2.22_1 → 2.23, `bismark` 3.5.1 → 3.6.0, `borgmatic` 2.2.0 → 2.2.1, `chainsaw` 2.18.0 → 2.18.1, `checkstyle` 14.4.0 → 14.5.0, `clive` 0.12.17 → 0.12.18, `commitlint` 21.2.4 → 21.3.0, `cpp-httplib` 0.68.0 → 0.69.0, `cspell` 10.5.2 → 10.6.0, `dash-shell` 0.5.13.5 → 0.5.13.6, `deepline` 0.3.553 → 0.3.561, `dezoomify-cli` 26.11.25 → 26.11.29, `dhcpdump` 2.00 → 2.01, `dnote` 0.18.1 → 0.19.0, `dnscontrol` 5.10.1 → 5.11.0, `fallow` 3.50.0 → 3.51.0, `flix` 0.80.0 → 0.81.0, `gecode` 6.6.0 → 6.6.1, `gnu-which` 2.25 → 2.26, `gpk` 0.7.0 → 0.7.1, `helm-ls` 0.5.4 → 0.5.5 …
+- Updated 56 casks: `agent-orchestrator` 0.15.7 → 0.15.8, `artcraft-launcher` 0.20.4 → 0.20.5, `bettermacwidgets` 2.20.0 → 2.21.0, `bettertouchtool@alpha` 6.1176,2026112502 → 6.1178,2026112901, `bloopemail` 1.7.62 → 1.7.64, `busycal` 2026.4.7,2026-11-27-14-46-35 → 2026.4.7,2026-11-29-21-25-09, `cc-switch` 4.0.44 → 4.0.45, `cuadriver` 0.68.0 → 0.68.1, `diversion` 1.6.1533 → 1.6.1552, `dolphin@dev` 2609-327,7c,cd → 2609-329,6a,7e, `drawpen` 0.0.62 → 0.0.64, `elasticvue` 1.17.0 → 2.0.0, `firefox@nightly` 163.0a1,2026-11-28-21-00-14 → 163.0a1,2026-11-29-09-19-50, `flux-app` 42.2 → 42.5, `font-sketchybar-app-font` 3.0.35 → 3.0.36, `freelens@nightly` 2.1.1-0-nightly-2026-11-28 → 2.1.1-0-nightly-2026-11-29, `ghost-downloader` 4.6.1 → 4.6.2, `gram` 3.5.2 → 3.6.1, `grandtotal` 10.1.0.1 → 10.1.0.2, `hotovo-aider-desk` 0.93.0 → 0.94.0, `hyperframes` 1355,b518a2a44 → 1371,e9be110a5, `iina` 1.5.1 → 1.5.2, `lookaway` 2.5.0 → 2.5.1, `lumide` 0.26.0 → 0.27.0, `magpie` 0.1.5075 → 0.1.5100 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-11-29T13:28:51Z
 
 - Updated 67 formulae: `asc` 7.7.0 → 7.8.0, `aube` 2.11.0 → 2.11.1, `auto-editor` 31.10.0 → 31.11.0, `bismark` 3.5.0 → 3.5.1, `cargo-expand` 1.0.127 → 1.0.128, `check-jsonschema` 0.39.0 → 0.40.0, `chroma` 3.0.0 → 3.1.0, `czg` 1.14.0 → 1.14.1, `dagu` 2.27.0 → 2.28.0, `deja-vu` 0.25.1 → 0.25.2, `designcraft-cli` 0.21.1 → 0.22.0, `diffoscope` 339 → 340, `dnote` 0.17.1 → 0.18.1, `dnsglobe` 0.5.0 → 0.5.1, `draw-things-cli` 26.1118.0 → 26.1128.0, `faust` 2.88.0 → 2.95.5, `filmcraft-cli` 0.20.1 → 0.21.0, `game-music-emu` 0.6.5 → 0.6.6, `gogcli` 0.48.1 → 0.48.2, `gomi` 1.11.0 → 1.12.0, `gridcraft-cli` 0.19.1 → 0.20.0, `harlequin` 2.17.0 → 2.18.0, `io` 2026.11.25 → 2026.11.29, `ipsw` 3.1.752 → 3.1.754, `jackett` 0.25.56 → 0.25.57 …
