@@ -2,6 +2,15 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-11-30T08:36:16Z
+
+- **Registered 1 formulae**: `kanzo`
+- Updated 50 formulae: `acl2` 8.7_8 → 8.7_9, `apko` 1.5.3 → 1.5.4, `arxiv_latex_cleaner` 1.4.0 → 1.4.2, `asc` 7.8.0 → 7.9.0, `aws-sdk-cpp` 1.11.939 → 1.11.940, `awscli` 2.42.5 → 2.42.6, `biosig` 4.0.2 → 4.0.3, `dartsim` 6.20.3_1 → 6.20.4, `dnote` 0.19.0 → 0.20.0, `freetds` 1.5.22 → 1.6, `fricas` 1.4.0_1 → 1.4.0_2, `io` 2026.11.29 → 2026.11.30, `jc` 1.26.2 → 1.26.3, `jcode` 1.1.7 → 1.1.8, `ketch` 0.21.1 → 0.22.0, `ktop` 0.7.10 → 0.8.0, `ladybug` 0.23.0 → 0.23.1, `lego` 5.8.1 → 5.8.2, `librime` 1.17.0_2 → 1.18.0, `libtrng` 4.28 → 4.29, `lutok` 0.7.0 → 0.7.1, `macmon` 0.12.1 → 0.12.2, `mago` 1.61.0 → 1.62.0, `maxima` 5.50.0_3 → 5.50.0_4, `memex` 0.34.1 → 0.36.0 …
+- **Registered 6 casks**: `anicraft`, `floodtide`, `greycard`, `localsr`, `materialcraft`, `texturecraft`
+- Updated 54 casks: `adobe-acrobat-reader` 26.001.21662 → 26.003.22110, `alma` 0.4.1240 → 0.4.1262, `anomaly-spaceman` 0.3.7,3cc8f44a3ed93fbc8a0f08ff587e98bc9ffe253217f566090dad2fa5feab8f86 → 0.3.8,9ee66afc7858364b3436ec690c2c44802c450e337f956ba651bff92e5546c994, `bettercmdtab` 26.7,20260813144806 → 26.8,20261129211504, `bettercmdtab@beta` 26.8-beta.10,20261102111014 → 26.8,20261129211504, `blave` 0.1.63 → 0.1.65, `bytemail` 1.9.73 → 1.9.75, `clarc` 1.4.1 → 1.5.0, `clock-signal` 2026-07-23 → 2026-11-29, `clop` 3.7.9 → 3.8.0, `cork` 2.1.2 → 2.1.2.1, `cuadriver` 0.68.1 → 0.69.0, `dolphin@dev` 2609-329,6a,7e → 2609-332,fb,d1, `firefox@nightly` 163.0a1,2026-11-29-09-19-50 → 163.0a1,2026-11-29-21-35-59, `fluxer` 2026.1124.64728 → 2026.1129.234430, `font-go` latest → 0.48.0, `freellmapi` 0.16.54 → 0.16.55, `gargoyle` 2026.1.1 → 2026.2, `gearboy` 3.8.22 → 3.8.23, `gearsystem` 3.9.26 → 3.9.27, `ghostty@tip` 18969,c77492eff9408d68041a2c5aab4e9152fde4b151 → 19006,4344d66ff2b8c9d865bc648d5ae4f96abed3757a, `google-chrome@canary` 160.0.8191.0 → 160.0.8192.0, `grandtotal` 10.1.0.2 → 10.1.0.3, `hive-app` 1.3.5 → 1.3.7, `hyprmac` 0.29.0 → 0.29.1 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-11-29T22:43:11Z
 
 - Updated 50 formulae: `agent-deck` 1.16.41 → 1.16.42, `apache-polaris` 1.9.0 → 1.9.1, `arxiv_latex_cleaner` 1.1.1 → 1.4.0, `baguette` 0.5.2 → 0.5.3, `biber` 2.22_1 → 2.23, `bismark` 3.5.1 → 3.6.0, `borgmatic` 2.2.0 → 2.2.1, `chainsaw` 2.18.0 → 2.18.1, `checkstyle` 14.4.0 → 14.5.0, `clive` 0.12.17 → 0.12.18, `commitlint` 21.2.4 → 21.3.0, `cpp-httplib` 0.68.0 → 0.69.0, `cspell` 10.5.2 → 10.6.0, `dash-shell` 0.5.13.5 → 0.5.13.6, `deepline` 0.3.553 → 0.3.561, `dezoomify-cli` 26.11.25 → 26.11.29, `dhcpdump` 2.00 → 2.01, `dnote` 0.18.1 → 0.19.0, `dnscontrol` 5.10.1 → 5.11.0, `fallow` 3.50.0 → 3.51.0, `flix` 0.80.0 → 0.81.0, `gecode` 6.6.0 → 6.6.1, `gnu-which` 2.25 → 2.26, `gpk` 0.7.0 → 0.7.1, `helm-ls` 0.5.4 → 0.5.5 …
