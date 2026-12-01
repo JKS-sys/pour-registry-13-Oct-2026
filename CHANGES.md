@@ -2,6 +2,17 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-01T02:24:56Z
+
+- **Registered 2 formulae**: `levelrail`, `rustfs-cli`
+- **De-registered 1 formulae**: `ansible@9`
+- Updated 174 formulae: `agent-desktop` 1.3.1 → 1.4.0, `arcane-cli` 3.2.0 → 3.2.1, `astyle` 3.6.28 → 3.6.29, `autotrace` 0.31.13 → 0.31.14, `awscli` 2.42.6 → 2.42.7, `baguette` 0.5.3 → 0.5.4, `balena-cli` 25.2.45 → 25.2.46, `bazel-diff` 81.0.0 → 81.1.0, `celero` 2.11.0 → 2.11.1, `classifier` 2.7.0 → 2.7.2, `closure-compiler` 20261123 → 20261129, `crowdin` 5.6.0 → 5.6.1, `d2` 0.10.0 → 0.10.1, `dagu` 2.28.0 → 2.28.1, `deepline` 0.3.561 → 0.3.567, `dynamips` 0.2.25 → 0.2.26, `edencommon` 2026.11.23.00 → 2026.11.30.00, `elan-init` 4.4.0 → 4.5.0, `erlang-language-platform` 2026-11-20 → 2026-11-30, `exploitdb` 2026-11-25 → 2026-11-30, `fb303` 2026.11.23.00 → 2026.11.30.00, `fbthrift` 2026.11.23.00 → 2026.11.30.00, `fcgiwrap` 1.1.0 → 1.1.1, `fizz` 2026.11.23.00 → 2026.11.30.00, `flex` 2.7.12 → 2.7.13 …
+- **Registered 4 casks**: `avec`, `bambusuite`, `bibigpt`, `tabletist`
+- **De-registered 3 casks**: `arctype`, `grads`, `leanote`
+- Updated 172 casks: `4k-tokkit` 26.0.0 → 26.0.1, `aigcpanel` 2.7.0 → 2.8.0, `airbuild` 1.7.185 → 1.7.195, `alfred` 6.0.3,3225 → 6.0.4,3236, `alfred@prerelease` 6.0.4,3234 → 6.0.5,3237, `amp-app` 1.0,1460 → 1.0,1470, `arc` 1.174.3,91540 → 1.175.0,91669, `artcraft-launcher` 0.20.5 → 0.20.7, `atoll` 3.0.0 → 3.1.0, `banking-4` 9.4.1,9824 → 9.4.2,9830, `batteries` 3.1.5 → 3.1.6, `beekeeper-studio` 6.3.3 → 6.3.4, `bettertouchtool` 6.1169,2026112302 → 6.1183,2026112906, `bettertouchtool@alpha` 6.1178,2026112901 → 6.1184,2026113001, `bitmuse` 1.6.7 → 1.6.8, `blockbench` 5.2.3 → 5.2.4, `boltai` 3.1.1 → 3.1.2, `bome-network` 1.7.0 → 1.8.0, `brave-origin@nightly` 1.102.46.0,202.46 → 1.102.48.0,202.48, `busycal` 2026.4.7,2026-11-29-21-25-09 → 2026.4.7,2026-12-01-00-55-34, `butterkit` 3.3.03 → 3.3.11, `bytemail` 1.9.75 → 1.9.76, `calyx` 0.50.1 → 0.51.0, `cherry-studio` 2.2.3 → 2.2.6, `clementine` 1.4.7 → 1.4.8 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-11-30T08:36:16Z
 
 - **Registered 1 formulae**: `kanzo`
