@@ -2,6 +2,16 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-01T22:45:23Z
+
+- **Registered 2 formulae**: `trimmomatic`, `trinity`
+- Updated 142 formulae: `antigen` 2.2.3 → 2.3.0, `apm` 0.39.1 → 0.39.2, `arxiv_latex_cleaner` 1.4.2 → 1.4.3, `asc` 7.9.0 → 7.10.0, `atf` 0.26.1 → 0.27.0, `aws-c-mqtt` 1.1.4 → 1.1.5, `aws-sdk-cpp` 1.11.940 → 1.11.942, `awscli` 2.42.7 → 2.43.0, `b3sum` 1.8.8 → 1.8.9, `baguette` 0.5.4 → 0.5.6, `blake3` 1.8.8 → 1.8.9, `cai` 0.13.0 → 0.14.0, `calm-cli` 1.74.2 → 1.74.3, `cargo-expand` 1.0.128 → 1.0.129, `cargo-public-api` 0.52.0 → 0.53.0, `ccache` 4.14.3 → 4.14.4, `cliproxyapi` 8.1.8 → 8.1.9, `cmocka` 2.0.2 → 2.0.3, `dart-sdk` 3.14.1 → 3.14.2, `dartaotruntime` 3.14.1 → 3.14.2, `dhcpdump` 2.01 → 2.02, `diffle` 0.5.4 → 0.5.5, `doctl` 2.11.0 → 2.12.1, `docuum` 0.27.3 → 0.27.4, `dolt` 2.7.7 → 2.7.8 …
+- **Registered 4 casks**: `grok-build-app`, `motty`, `tinyhand`, `wordpress-studio`
+- **De-registered 2 casks**: `cursor`, `wordpresscom-studio`
+- Updated 228 casks: `1password` 8.12.46 → 8.12.48, `1password-cli` 2.42.0 → 2.43.0, `actual` 26.11.0 → 26.12.0, `adobe-acrobat-pro` 26.003.22110 → 26.003.22182, `agentsview` 0.48.0 → 0.49.1, `akuity` 0.34.0-rl.1.0.20261127210233-c82bb12e053d → 0.34.0-rl.1.0.20261201124020-75764ccbbc29, `amp-app` 1.0,1470 → 1.0,1480, `antigravity-cli` 1.5.20,6722198040346624 → 1.5.21,6662629461196800, `athas` 0.19.1 → 0.20.0, `audio-modeling-software-center` 3.1.2-1154 → 3.1.3-1169, `azure-cli` 2.93.0 → 2.94.0, `bartender` 7.2.0 → 7.3.0, `beaver-notes` 5.0.0 → 5.0.1, `bettermacwidgets` 2.21.0 → 2.22.0, `bettertouchtool@alpha` 6.1184,2026113001 → 6.1207,2026120109, `bloopemail` 1.7.64 → 1.7.71, `brave-browser@nightly` 1.102.46.0,202.46 → 1.102.53.0,202.53, `brave-origin@nightly` 1.102.48.0,202.48 → 1.102.53.0,202.53, `busycal` 2026.4.7,2026-12-01-00-55-34 → 2026.4.7,2026-12-01-09-53-06, `bytemail` 1.9.76 → 1.9.78, `camtasia` 2027.0.1 → 2027.0.2, `cc-pocket` 1.192.0,354 → 1.195.0,358, `cc-switch` 4.0.45 → 4.0.46, `clamshell` 2.0.6,248 → 2.1.0,250, `clarify` 1.7.26 → 1.7.27 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-01T02:24:56Z
 
 - **Registered 2 formulae**: `levelrail`, `rustfs-cli`
