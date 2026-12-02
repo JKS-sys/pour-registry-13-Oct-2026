@@ -2,6 +2,16 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-02T21:40:11Z
+
+- **Registered 2 formulae**: `mitos`, `plumesign`
+- Updated 211 formulae: `addons-linter` 10.16.0 → 10.17.0, `aerc` 0.22.0 → 0.22.1, `age-plugin-se` 0.2.1 → 0.3.0, `antidote` 2.3.0 → 2.4.0, `apache-flink@1` 1.20.5 → 1.20.6, `apptainer` 1.5.5 → 1.6.0, `appwrite` 28.18.0 → 28.18.1, `argocd` 3.6.3 → 3.6.4, `aube` 2.11.1 → 2.11.2, `autocycler` 0.8.1 → 0.8.2, `aws-sdk-cpp` 1.11.942 → 1.11.943, `awscli` 2.43.0 → 2.43.1, `azion` 4.27.0 → 4.28.0, `berglas` 2.0.20 → 2.0.21, `biber` 2.23 → 2.24, `blint` 4.1.1 → 4.1.1_1, `bump-my-version` 1.8.4 → 1.8.6, `cdk8s` 2.207.89 → 2.207.90, `chainloop-cli` 1.138.0 → 1.139.0, `charmcraft` 4.5.0_1 → 4.5.0_2, `chawan` 0.5.3 → 0.5.4, `checkov` 3.4.11 → 3.4.12, `cherrytree` 1.7.3_1 → 1.7.4, `clang-format` 23.1.6 → 23.1.7, `cliproxyapi` 8.1.9 → 8.1.11 …
+- **Registered 3 casks**: `asyar`, `craft-anything`, `pruneo`
+- **De-registered 2 casks**: `flipper`, `spark-ar-studio`
+- Updated 237 casks: `adguard` 2.20.3.2633 → 2.20.4.2641, `adguard@nightly` 2.21.0.2640 → 2.21.0.2643, `adrafinil` 1.14.4 → 1.15.0, `agent-orchestrator` 0.15.8 → 0.15.9, `agentiloop-agent` 1.1.99.299 → 1.1.103.303, `airfoil` 5.13.0 → 5.13.1, `akuity` 0.34.0-rl.1.0.20261201124020-75764ccbbc29 → 0.34.0-rl.1.0.20261202075955-92d391491c66, `alma` 0.4.1262 → 0.4.1441, `almighty` 2.14.1 → 2.14.2, `amp-app` 1.0,1480 → 1.0,1500, `android-platform-tools` 37.0.1 → 37.0.3, `antigravity` 2.36.0,5596661662220288 → 2.37.0,6712985268387840, `antigravity-cli` 1.5.21,6662629461196800 → 1.5.22,5241614164164608, `backdrop` 3.0,9809 → 3.0.1,9900, `bambusuite` 01.06.00.00,20261103_165339_121 → 01.06.01.00,20261124_170530_749, `base` 3.3.0 → 3.4.0, `batteries` 3.1.6 → 3.1.7, `bb` 0.50.1 → 0.51.0, `bettermouse` 1.7,9092 → 1.7,9171, `bettertouchtool` 6.1183,2026112906 → 6.1209,2026120202, `bettertouchtool@alpha` 6.1207,2026120109 → 6.1209,2026120202, `bezel` 5.5.1 → 5.6.0, `bitwig-studio` 6.1.7 → 6.1.10, `blave` 0.1.65 → 0.1.66, `blitz-gg` 3.0.30 → 3.0.32 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-01T22:45:23Z
 
 - **Registered 2 formulae**: `trimmomatic`, `trinity`
