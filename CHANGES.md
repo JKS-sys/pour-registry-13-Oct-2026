@@ -2,6 +2,14 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-04T13:54:13Z
+
+- Updated 104 formulae: `adios2` 2.12.1_2 → 2.13.0, `aklomp-base64` 0.5.3 → 0.6.0, `algernon` 1.18.0 → 1.18.1, `ansible` 15.0.0 → 15.1.0, `ansible-lint` 26.11.1 → 26.11.1_1, `apko` 1.5.6 → 1.5.7, `apm` 0.39.3 → 0.39.4, `aube` 2.11.2 → 2.11.3, `autobrr` 1.91.1 → 1.92.0, `azurehound` 3.1.3 → 3.1.4, `b2-tools` 5.0.3 → 5.0.4, `balena-cli` 25.3.1 → 25.3.2, `binaryen` 133 → 134, `cc-connect` 1.5.4 → 1.5.5, `chainloop-cli` 1.140.1 → 1.141.0, `checkbashisms` 2.26.17 → 2.26.18, `cliproxyapi` 8.1.12 → 8.1.15, `closure-compiler` 20261201 → 20261202, `cozypkg` 1.7.3 → 1.7.4, `cryptominisat` 5.18.0 → 5.18.1, `depot` 2.103.36 → 2.103.37, `dicebear` 11.1.0 → 11.2.0, `djlint` 1.54.2 → 1.54.3, `docker-agent` 1.169.0 → 1.170.0, `dockerfilegraph` 0.21.0 → 0.21.1 …
+- **Registered 5 casks**: `fluxdown`, `numara`, `oxideterm`, `quiet-md`, `scape`
+- Updated 140 casks: `anarlog` 1.4.36 → 2.0.7, `android-studio-preview@canary` 2026.3.1.4,stingray1-canary4 → 2026.3.1.5,stingray1-canary5, `anomaly-spaceman` 0.3.8,9ee66afc7858364b3436ec690c2c44802c450e337f956ba651bff92e5546c994 → 0.3.9,06e011fb5535cd813cb1cdbed49ef25e6d2a7d9c3a5d90a5cd49116ddbc5623a, `antigravity` 2.37.0,6712985268387840 → 2.38.0,4725664708952064, `antigravity-cli` 1.5.23,4790387785728000 → 1.5.24,5270640559783936, `anypointstudio` 7.29.0 → 7.29.2, `arc` 1.175.0,91669 → 1.176.1,92241, `argo-books` 2.0.24 → 2.0.25, `bettermacwidgets` 2.23.0 → 2.24.0, `bibigpt` 4.847.0 → 4.859.0, `blave` 0.1.68 → 0.1.69, `blocs` 5.2.9 → 7.0.1, `bloopemail` 1.7.75 → 1.7.76, `bramble` 0.24.0 → 0.25.0, `brave-browser@nightly` 1.102.60.0,202.60 → 1.103.6.0,203.6, `buholaunchpad` 2.1.2 → 2.2.0, `bytemail` 1.9.81 → 1.9.82, `calibre` 9.19.0 → 9.20.0, `chemdoodle` 12.12.1 → 13.0.0, `claudebar` 0.5.31 → 0.5.33, `clip-studio-paint` 5.2.0 → 5.2.1, `codex` 0.173.0 → 0.174.0, `comfy` 1.2.3,261201obhz5ydeo → 1.2.4,261204psfv9snyb, `conductor` 0.102.2,01M8T41N91GYGF94MT8WFHTYCE → 0.103.0,01M8YYESCTWWKS59C9W324GGH7, `confluent-cli` 4.83.0 → 4.84.0 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-04T01:10:56Z
 
 - **Registered 2 formulae**: `maas-client`, `songrec`
