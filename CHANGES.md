@@ -2,6 +2,14 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-04T23:18:48Z
+
+- Updated 94 formulae: `agrum` 3.4.0 → 3.5.0, `aliyun-cli` 3.5.4 → 3.6.0, `apache-arrow` 26.0.1_2 → 26.0.1_3, `backplane-cli` 1.1.0 → 1.1.1, `baguette` 0.5.7 → 0.5.8, `bear` 4.2.4 → 4.3.0, `bittensor` 11.3.7 → 11.3.8, `chronograf` 1.11.8 → 1.11.9, `cimg` 4.1.0 → 4.1.1, `confluence-markdown-exporter` 5.7.0 → 5.8.0, `context7-mcp` 4.9.2 → 4.9.3, `dblab` 0.55.2 → 0.55.3, `deck` 1.24.5 → 1.24.6, `deepline` 0.3.583 → 0.4.5, `diffnav` 0.13.1 → 0.14.0, `djlint` 1.54.3 → 1.54.4, `docfx` 2.81.0 → 2.82.0, `docker-agent` 1.170.0 → 1.170.1, `dstack` 0.22.9 → 0.22.10, `edgevpn` 0.37.3 → 0.37.4, `efm-langserver` 0.0.57 → 0.0.58, `etcd-cpp-apiv3` 0.15.4_55 → 0.15.4_56, `fastapi` 0.165.0 → 0.165.1, `fastnetmon` 1.2.9_15 → 1.2.9_16, `ffmate` 2.1.1 → 2.2.0 …
+- **Registered 2 casks**: `rex-app@snapshot`, `snowflake-odbc`
+- Updated 138 casks: `airi` 0.15.5 → 0.16.0, `alma` 0.4.1547 → 0.4.1586, `amp-app` 1.0,1500 → 1.0,1510, `anomaly-hex` 3.5.2 → 3.6.0, `anytype@alpha` 0.57.11-alpha → 0.57.12-alpha, `app-cleaner` 10.0.3,2406 → 10.0.4,2442, `arq` 7.52 → 7.53, `beekeeper-studio` 6.3.4 → 6.3.5, `bitmuse` 1.6.8 → 1.6.9, `bloopemail` 1.7.76 → 1.7.77, `brave-browser@nightly` 1.103.6.0,203.6 → 1.103.7.0,203.7, `brave-origin@nightly` 1.102.60.0,202.60 → 1.103.7.0,203.7, `busycal` 2026.4.7,2026-12-02-19-27-37 → 2026.4.8,2026-12-04-21-53-51, `busycontacts` 2026.4.5 → 2026.4.6, `captains-deck` 1.5.10 → 1.5.10.1, `cc-switch` 4.0.47 → 4.0.48, `clarc` 1.5.0 → 2.1.0, `claude` 18.35363.0,a0139420853e30026650186c4e4b89bcad9e6f90 → 18.35363.2,46c892d3651cef29a7cebafbbdd8b13e91f4be30, `clickhouse` 26.11.9.22-stable → 26.11.10.7-stable, `copilot-cli` 1.0.120 → 1.0.121, `copilot-money` 7.0.0,342-e407a60d → 7.0.1,343-51876885, `crest` 7.0.2 → 7.0.3, `datagrip` 2026.3.0.1,263.7307.336 → 2026.3.1,263.8311.197, `dayflow` 2.9.9 → 2.9.10, `deepchat` 1.1.4 → 1.1.5 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-04T13:54:13Z
 
 - Updated 104 formulae: `adios2` 2.12.1_2 → 2.13.0, `aklomp-base64` 0.5.3 → 0.6.0, `algernon` 1.18.0 → 1.18.1, `ansible` 15.0.0 → 15.1.0, `ansible-lint` 26.11.1 → 26.11.1_1, `apko` 1.5.6 → 1.5.7, `apm` 0.39.3 → 0.39.4, `aube` 2.11.2 → 2.11.3, `autobrr` 1.91.1 → 1.92.0, `azurehound` 3.1.3 → 3.1.4, `b2-tools` 5.0.3 → 5.0.4, `balena-cli` 25.3.1 → 25.3.2, `binaryen` 133 → 134, `cc-connect` 1.5.4 → 1.5.5, `chainloop-cli` 1.140.1 → 1.141.0, `checkbashisms` 2.26.17 → 2.26.18, `cliproxyapi` 8.1.12 → 8.1.15, `closure-compiler` 20261201 → 20261202, `cozypkg` 1.7.3 → 1.7.4, `cryptominisat` 5.18.0 → 5.18.1, `depot` 2.103.36 → 2.103.37, `dicebear` 11.1.0 → 11.2.0, `djlint` 1.54.2 → 1.54.3, `docker-agent` 1.169.0 → 1.170.0, `dockerfilegraph` 0.21.0 → 0.21.1 …
