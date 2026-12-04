@@ -2,6 +2,16 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-04T01:10:56Z
+
+- **Registered 2 formulae**: `maas-client`, `songrec`
+- Updated 255 formulae: `age` 1.3.2 → 1.4.0, `age-plugin-yubikey` 0.5.1 → 0.6.0, `alpscore` 2.3.3 → 2.3.4, `ansible-creator` 26.11.1 → 26.12.0, `apko` 1.5.4 → 1.5.6, `apm` 0.39.2 → 0.39.3, `appwrite` 28.18.1 → 28.19.0, `archi-steam-farm` 6.3.11.7 → 7.0.0.11, `asak` 0.4.0 → 0.5.1, `asc` 7.10.0 → 7.12.0, `atuin` 18.25.1 → 18.26.0, `atuin-server` 18.25.1 → 18.26.0, `aws-c-common` 1.0.6 → 1.0.7, `aws-c-io` 1.1.2 → 1.1.4, `aws-sdk-cpp` 1.11.943 → 1.11.944, `aws-vault` 7.19.2 → 7.19.3, `awscli` 2.43.1 → 2.43.2, `azure-dev` 1.40.0 → 1.40.1, `babel` 8.1.4 → 8.1.5, `bagel` 0.7.1 → 0.7.2, `baguette` 0.5.6 → 0.5.7, `balena-cli` 25.2.46 → 25.3.1, `biome` 2.6.9 → 2.6.10, `biosig` 4.0.3 → 4.0.4, `bitwuzla` 0.11.0 → 0.11.1 …
+- **Registered 3 casks**: `network-share-mounter`, `rex-app`, `sozoro`
+- **De-registered 1 casks**: `cc-pocket`
+- Updated 302 casks: `1password-cli@beta` 2.44.0-beta.02 → 2.45.0-beta.01, `adguard-vpn@nightly` 2.12.0.1170 → 2.12.0.1172, `akuity` 0.34.0-rl.1.0.20261202075955-92d391491c66 → 0.34.0-rl.1.0.20261203101915-fd07cff5bcca, `alfred` 6.0.4,3236 → 6.0.5,3238, `alfred@prerelease` 6.0.5,3237 → 6.0.5,3238, `alma` 0.4.1441 → 0.4.1547, `alt-tab` 11.10.2 → 11.11.0, `amore` 0.1,54 → 0.1,56, `anki` 26.09.4 → 26.09.5, `antigravity-cli` 1.5.22,5241614164164608 → 1.5.23,4790387785728000, `arq` 7.51.1 → 7.52, `basecamp` 5.2.4 → 5.2.5, `beeper` 4.3.366 → 4.3.386, `bettermacwidgets` 2.22.0 → 2.23.0, `bettertouchtool` 6.1209,2026120202 → 6.1211,2026120205, `bettertouchtool@alpha` 6.1209,2026120202 → 6.1213,2026120207, `bing-wallpaper` 2.0.30.0,f0b50590-a340-456e-acc8-628291b903da → 2.0.31.0,48cd582b-e416-443f-896e-2fbb9ea511cb, `blave` 0.1.66 → 0.1.68, `blitz-gg` 3.0.32 → 3.0.35, `bloom` 1.5.52 → 1.5.53, `bloopemail` 1.7.71 → 1.7.75, `box-drive` 2.54.172 → 2.56.271, `bramble` 0.23.0 → 0.24.0, `brave-browser@beta` 1.101.57.0,201.57 → 1.102.61.0,202.61, `brave-browser@nightly` 1.102.58.0,202.58 → 1.102.60.0,202.60 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-02T21:40:11Z
 
 - **Registered 2 formulae**: `mitos`, `plumesign`
