@@ -2,6 +2,16 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-05T07:57:30Z
+
+- **Registered 3 formulae**: `kafkactl-gcp-plugin`, `kuna`, `pydantic-ai-pax`
+- **De-registered 2 formulae**: `drafter`, `tctl`
+- Updated 80 formulae: `adrs` 0.13.0 → 0.13.1, `apt` 3.3.8 → 3.3.9, `asc` 7.12.0 → 7.13.0, `aws-c-s3` 1.5.2_3 → 1.5.3, `aws-crt-cpp` 0.44.6 → 0.44.7, `aws-iam-authenticator` 0.7.24 → 0.7.25, `aws-sdk-cpp` 1.11.944 → 1.11.945, `awscli` 2.43.2 → 2.43.3, `azure-core-cpp` 1.16.4_1 → 1.16.5, `azure-storage-blobs-cpp` 12.19.1 → 12.19.1_1, `azure-storage-common-cpp` 12.15.0_1 → 12.15.0_2, `bazel-diff` 81.1.0 → 82.0.0, `block-goose-cli` 1.61.1 → 1.62.0, `blocky` 0.37.0 → 0.38.0, `cargo-hack` 0.6.46 → 0.6.47, `cargo-llvm-cov` 0.9.2 → 0.9.3, `citus` 14.3.0 → 14.4.1, `djlint` 1.54.4 → 1.54.5, `dolt` 2.7.9 → 2.8.0, `dua-cli` 3.1.0 → 3.1.1, `eas-cli` 27.11.0 → 28.0.0, `fabric-ai` 1.4.588 → 1.4.590, `faiss` 1.16.0 → 1.16.1, `flyctl` 0.5.26 → 0.5.27, `gam` 7.53.04 → 7.54.00 …
+- **Registered 2 casks**: `cloudroom`, `netbird-app`
+- Updated 75 casks: `adguard@nightly` 2.21.0.2643 → 2.21.0.2644, `altair-graphql-client` 8.5.11 → 8.5.12, `amp-app` 1.0,1510 → 1.0,1520, `android-cli` 1.1.16919734 → 1.1.17123800, `anomaly-hex` 3.6.0 → 3.6.1, `aptible` 1.0.7 → 1.0.8, `aside` 1.0.1125.1 → 2.0.2649.138, `astro-editor` 1.2.1 → 1.2.2, `bettertouchtool@alpha` 6.1213,2026120207 → 6.1214,2026120401, `blink1control` 2.4.0 → 2.4.1, `blip` 1.2.8,20261029214736 → 1.2.9,20261203141723, `busycal` 2026.4.8,2026-12-04-21-53-51 → 2026.4.8,2026-12-05-07-26-38, `chatgpt` 26.1123.101703 → 26.1201.41126, `clamshell` 2.1.1,251 → 2.1.2,252, `claude-code@latest` 2.1.336 → 2.1.337, `cog-app` 4032,8e8636b4a → 4035,9b3f88883, `conductor` 0.103.0,01M8YYESCTWWKS59C9W324GGH7 → 0.104.1,01M91W1P11C3BZT7GD156JSWHG, `copilot-cli@prerelease` 1.0.121-2 → 1.0.122-1, `cuadriver` 0.73.0 → 0.73.1, `cursor-cli` 2026.12.02-8b70b6c → 2026.12.04-3564be9, `discord@canary` 0.0.1614 → 0.0.1622, `discord@development` 1.0.1049 → 1.0.1051, `distill-web-monitor` 4.3.3-beta → 4.3.4-beta, `djv` 3.7.7 → 3.8.0, `dockflow` 1.97 → 1.99 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-04T23:18:48Z
 
 - Updated 94 formulae: `agrum` 3.4.0 → 3.5.0, `aliyun-cli` 3.5.4 → 3.6.0, `apache-arrow` 26.0.1_2 → 26.0.1_3, `backplane-cli` 1.1.0 → 1.1.1, `baguette` 0.5.7 → 0.5.8, `bear` 4.2.4 → 4.3.0, `bittensor` 11.3.7 → 11.3.8, `chronograf` 1.11.8 → 1.11.9, `cimg` 4.1.0 → 4.1.1, `confluence-markdown-exporter` 5.7.0 → 5.8.0, `context7-mcp` 4.9.2 → 4.9.3, `dblab` 0.55.2 → 0.55.3, `deck` 1.24.5 → 1.24.6, `deepline` 0.3.583 → 0.4.5, `diffnav` 0.13.1 → 0.14.0, `djlint` 1.54.3 → 1.54.4, `docfx` 2.81.0 → 2.82.0, `docker-agent` 1.170.0 → 1.170.1, `dstack` 0.22.9 → 0.22.10, `edgevpn` 0.37.3 → 0.37.4, `efm-langserver` 0.0.57 → 0.0.58, `etcd-cpp-apiv3` 0.15.4_55 → 0.15.4_56, `fastapi` 0.165.0 → 0.165.1, `fastnetmon` 1.2.9_15 → 1.2.9_16, `ffmate` 2.1.1 → 2.2.0 …
