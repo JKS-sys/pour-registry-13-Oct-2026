@@ -2,6 +2,14 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-05T17:16:18Z
+
+- Updated 56 formulae: `apache-arrow` 26.0.1_3 → 26.0.1_4, `apache-flink` 2.3.0 → 2.3.1, `aws-amplify` 14.6.1 → 14.7.0, `clippy` 1.10.0 → 1.10.1, `context7-mcp` 4.9.3 → 4.9.4, `cryptography` 51.0.0 → 51.0.1, `deepline` 0.4.5 → 0.4.16, `deja-vu` 0.25.3 → 0.25.4, `dezoomify-cli` 26.12.3 → 26.12.5, `dwarfutils` 2.3.3 → 2.3.4, `eye-d3` 0.9.9 → 0.9.10, `fern-api` 5.238.1 → 5.239.1, `forcecli` 1.19.0 → 1.20.0, `gecode` 6.6.1 → 6.6.2, `gitea-runner` 6.1.0 → 6.2.0, `gomi` 1.13.0 → 1.14.0, `greenmask` 0.2.27 → 0.3.0, `groonga` 16.1.8 → 16.1.8_1, `httpx2` 2.17.1 → 2.18.0, `jackett` 0.25.89 → 0.25.97, `kubie` 0.28.0 → 0.28.1, `lazycut` 0.4.0 → 0.5.0, `librcsc` 2026_5 → 2026_6, `linecast` 2.13.1 → 2.14.0, `lmdb` 1.0.3 → 1.0.4 …
+- **Registered 3 casks**: `cra`, `kiri`, `winc`
+- Updated 70 casks: `agentsview` 0.49.1 → 0.50.0, `antigravity-cli` 1.5.24,5270640559783936 → 1.5.25,4542227695927296, `bloopemail` 1.7.77 → 1.7.79, `bramble` 0.25.0 → 0.25.1, `clop` 3.8.3 → 3.8.5, `colamd` 2.8.2 → 2.8.3, `comet` 158.0.8127.280 → 158.0.8127.331, `discord@canary` 0.0.1622 → 0.0.1624, `discord@development` 1.0.1051 → 1.0.1054, `dolphin@dev` 2609-342,24,61 → 2609-350,a7,56, `element@nightly` 2026120401 → 2026120501, `emacs-app@nightly` 2026-12-04_00-09-30,7c6ac23abee43a489df71f6c4588a615211b54c7 → 2026-12-05_00-09-30,3a9e5cdb64c36b27e6c8488a005f767bb19f5dc8, `emdash` 1.2.14 → 1.2.15, `excalidrawz` 2.5.1 → 3.0.1, `ff-works` 5.4.9 → 5.4.10, `firefox@nightly` 164.0a1,2026-12-04-21-59-48 → 164.0a1,2026-12-05-09-46-08, `font-lucide` 1.87.0 → 1.88.0, `freelens@nightly` 2.2.0-0-nightly-2026-12-04 → 2.2.0-0-nightly-2026-12-05, `freellmapi` 0.16.64 → 0.16.65, `ghostex` 12.9.0 → 12.10.0, `glyphs` 4.2,4207 → 4.2,4208, `google-chrome@canary` 161.0.8201.0 → 161.0.8202.0, `helium-browser` 0.22.6.1 → 0.22.7.1, `hyperwhisper` 2.51.0 → 2.52.0, `ia-presenter` 2.1.6,21031 → 2.1.7,21033 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-05T07:57:30Z
 
 - **Registered 3 formulae**: `kafkactl-gcp-plugin`, `kuna`, `pydantic-ai-pax`
