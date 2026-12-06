@@ -2,6 +2,14 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-06T13:37:38Z
+
+- **Registered 3 formulae**: `alloydb-auth-proxy`, `libcangjie`, `serde-generate`
+- Updated 83 formulae: `agda` 2.8.0.2_2 → 2.9.0, `agent-deck` 1.16.42 → 1.16.43, `alive2` 21.0_10 → 21.0_11, `asc` 7.13.1 → 7.14.0, `atmos` 1.235.0 → 1.235.1, `aws-google-auth` 0.0.38_26 → 0.0.38_27, `bbot` 3.1.0 → 3.1.0_1, `changie` 1.26.0 → 1.27.0, `conduit` 0.22.1 → 0.22.2, `copyparty` 1.20.28 → 1.20.29, `curl-impersonate` 2.3.3 → 2.4.0, `diskwatch` 0.7.2 → 0.7.3, `dnsgen` 1.0.4_11 → 1.0.4_12, `dnsrobocert` 3.28.0_1 → 3.28.0_2, `eas-cli` 28.1.0 → 28.1.1, `emscripten` 7.0.1 → 7.0.2, `esbmc` 8.8 → 8.8_1, `evnx` 0.16.0 → 0.16.1, `fabric-ai` 1.4.590 → 1.4.594, `flexget` 3.22.16 → 3.22.17, `gdown` 6.5.2 → 6.5.2_1, `geni` 1.3.3 → 1.3.4, `genometools` 1.6.6 → 1.6.7, `gensio` 3.0.4_2 → 3.0.5, `goreleaser` 2.20.4 → 2.20.5 …
+- Updated 56 casks: `ardia` 0.2.49 → 0.2.50, `audioroute` 1.3.1 → 1.3.2, `bettertouchtool@alpha` 6.1214,2026120401 → 6.1215,2026120601, `bloopemail` 1.7.79 → 1.7.80, `cloudroom` 188 → 189, `cog-app` 4035,9b3f88883 → 4039,cce8a52b6, `crosspaste` 2.3.1.2781 → 2.3.2.2845, `discord@development` 1.0.1057 → 1.0.1058, `easymac-cleaner` 1.7.4 → 1.7.5, `element@nightly` 2026120501 → 2026120601, `emacs-app@nightly` 2026-12-05_00-09-30,3a9e5cdb64c36b27e6c8488a005f767bb19f5dc8 → 2026-12-06_00-09-27,926dc69da5a47dacd2da1ef67090f99c79ad3e6f, `firefox@nightly` 164.0a1,2026-12-05-09-46-08 → 164.0a1,2026-12-05-21-00-31, `fluxer` 2026.1129.234430 → 2026.1206.41017, `ghost-downloader` 4.6.4 → 4.6.5, `ghostex` 12.10.1 → 12.11.0, `google-chrome@canary` 161.0.8203.0 → 161.0.8204.0, `incy` 3.9.5 → 3.9.7, `iterm2@nightly` 3_7_20261205 → 3_7_20261206, `kotlin-native` 2.4.21 → 2.5.0, `lemonade-server` 2026.50.5 → 2026.50.7, `luxury-yacht` 2.12.0 → 2.12.1, `magpie` 0.1.5775 → 0.1.5800, `meta` 2.6.7 → 2.7, `motty` 0.4.64 → 0.4.65, `mountmate` 6.9 → 6.10 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-06T01:45:02Z
 
 - **Registered 1 formulae**: `arti`
