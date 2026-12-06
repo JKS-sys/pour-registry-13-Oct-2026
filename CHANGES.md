@@ -2,6 +2,14 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-06T01:45:02Z
+
+- **Registered 1 formulae**: `arti`
+- Updated 57 formulae: `asc` 7.13.0 → 7.13.1, `cargo-update` 22.1.1_1 → 22.1.6, `chainloop-cli` 1.141.0 → 1.141.1, `cliproxyapi` 8.1.15 → 8.1.16, `conduit` 0.22.0 → 0.22.1, `cpp-httplib` 0.69.0 → 0.70.0, `croaring` 5.6.0 → 5.6.1, `devcontainer` 0.91.0 → 0.92.0, `diesel` 2.4.0 → 2.4.1, `diffoscope` 340 → 341, `eas-cli` 28.0.0 → 28.1.0, `evtx` 0.15.1 → 0.16.1, `fastmcp` 4.2.6 → 4.2.7, `felinks` 0.20.0 → 0.20.1, `gallery-dl` 1.32.21 → 1.32.22, `gitea-cli` 2.0.0 → 2.1.0, `globus-cli` 3.44.0 → 3.45.0, `gmp-ecm` 7.0.7 → 7.0.7_1, `gogcli` 0.48.2 → 0.48.3, `havn` 0.3.10 → 0.3.11, `hf` 2.5.0 → 2.6.0, `hf-mcp-server` 0.5.3 → 0.5.4, `hugo` 0.171.0 → 0.171.1, `jhipster` 9.4.0 → 9.5.0, `keploy` 3.8.0 → 3.8.2 …
+- Updated 58 casks: `amp-app` 1.0,1520 → 1.0,1530, `bookends` 16.0.2 → 16.0.3, `busycal` 2026.4.8,2026-12-05-07-26-38 → 2026.4.8,2026-12-05-17-04-28, `clickhouse` 26.11.10.7-stable → 26.11.11.13-stable, `cloudroom` 187 → 188, `cocktail` 20.2.4 → 20.2.5, `cra` 0.1.64 → 0.1.65, `deeper` 3.4.1 → 3.4.2, `discord@canary` 0.0.1624 → 0.0.1625, `discord@development` 1.0.1054 → 1.0.1057, `easydict` 2.26.0 → 2.27.0, `fedistar` 1.13.3 → 1.13.4, `firezone` 1.5.24 → 1.5.25, `font-libron` 0.32 → 0.33, `font-sketchybar-app-font` 3.0.40 → 3.0.41, `freellmapi` 0.16.65 → 0.16.66, `ghostex` 12.10.0 → 12.10.1, `ghostty@tip` 19060,09156609ea3c45b5c574c7d98f4806022e4f7cb7 → 19084,74e4dac60dde2b2f365b5067fad8c23933fba8ba, `gloom` 0.20.26 → 0.20.28, `google-chrome@canary` 161.0.8202.0 → 161.0.8203.0, `grid` 1.4 → 2.0, `iterm2@nightly` 3_7_20261204 → 3_7_20261205, `jamovi` 28.19.0.0 → 28.21.0.0, `kiwidesk` 6.0.2 → 6.0.3, `lattice` 0.20.11 → 0.20.12 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-05T17:16:18Z
 
 - Updated 56 formulae: `apache-arrow` 26.0.1_3 → 26.0.1_4, `apache-flink` 2.3.0 → 2.3.1, `aws-amplify` 14.6.1 → 14.7.0, `clippy` 1.10.0 → 1.10.1, `context7-mcp` 4.9.3 → 4.9.4, `cryptography` 51.0.0 → 51.0.1, `deepline` 0.4.5 → 0.4.16, `deja-vu` 0.25.3 → 0.25.4, `dezoomify-cli` 26.12.3 → 26.12.5, `dwarfutils` 2.3.3 → 2.3.4, `eye-d3` 0.9.9 → 0.9.10, `fern-api` 5.238.1 → 5.239.1, `forcecli` 1.19.0 → 1.20.0, `gecode` 6.6.1 → 6.6.2, `gitea-runner` 6.1.0 → 6.2.0, `gomi` 1.13.0 → 1.14.0, `greenmask` 0.2.27 → 0.3.0, `groonga` 16.1.8 → 16.1.8_1, `httpx2` 2.17.1 → 2.18.0, `jackett` 0.25.89 → 0.25.97, `kubie` 0.28.0 → 0.28.1, `lazycut` 0.4.0 → 0.5.0, `librcsc` 2026_5 → 2026_6, `linecast` 2.13.1 → 2.14.0, `lmdb` 1.0.3 → 1.0.4 …
