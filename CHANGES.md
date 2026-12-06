@@ -2,6 +2,14 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-06T22:49:04Z
+
+- Updated 48 formulae: `algernon` 1.18.1 → 1.19.0, `bibtex-tidy` 1.15.1 → 1.16.0, `biosig` 4.0.4 → 4.0.5, `bitbucket-cli` 0.41.1 → 0.42.0, `chainloop-cli` 1.141.1 → 1.141.2, `collectd` 5.12.0_11 → 6.1.3, `concord` 2.7.3 → 2.7.4, `corepack` 0.36.0 → 0.37.0, `curl-impersonate` 2.4.0 → 2.4.1, `dbx-cli` 0.4.148 → 0.4.149, `deepline` 0.4.16 → 0.4.27, `dezoomify-cli` 26.12.5 → 26.12.6, `exploitdb` 2026-12-04 → 2026-12-06, `fallow` 3.53.0 → 3.54.0, `fastapi` 0.165.1 → 0.165.2, `fern-api` 5.239.1 → 5.241.0, `framework-tool-tui` 0.8.6 → 0.9.0, `glances` 4.5.9 → 5.0.0, `gomi` 1.14.0 → 1.14.1, `gprof2dot` 2025.4.14 → 2026.12.5, `hebcal` 5.18.0 → 5.19.0, `helmfile` 1.8.6 → 1.8.7, `hypopg` 1.4.5_1 → 1.4.6, `kuna` 1.1015 → 1.1016, `lbdb` 0.57 → 0.58 …
+- **Registered 1 casks**: `foqos`
+- Updated 65 casks: `agent-orchestrator` 0.15.9 → 0.15.10, `anarlog` 2.0.7 → 2.0.9, `annotate` 1.8.0 → 1.9.0, `anomaly-spaceman` 0.3.9,06e011fb5535cd813cb1cdbed49ef25e6d2a7d9c3a5d90a5cd49116ddbc5623a → 0.3.10,2af9876fd5feb682f9891979cf5ab2867498e35147fc1a70552586441f7b969a, `bettermacwidgets` 2.24.0 → 2.25.0, `bettertouchtool` 6.1211,2026120205 → 6.1216,2026120602, `biscuit` 2.2.12 → 2.2.13, `cc-switch` 4.0.48 → 4.0.49, `clickhouse` 26.11.11.13-stable → 26.11.12.3-stable, `cloudroom` 189 → 191, `companion` 5.1.3,10036,93ea3fa61c → 5.1.4,10065,6b1f1ee943, `companion-satellite` 3.7.0,787,1514040 → 3.9.0,817,a055972, `discord@canary` 0.0.1625 → 0.0.1626, `discord@development` 1.0.1058 → 1.0.1059, `diversion` 1.6.1656 → 1.6.1686, `dolphin@dev` 2609-350,a7,56 → 2609-356,3c,5d, `figcraft` 0.19.0 → 0.20.0, `firefox@nightly` 164.0a1,2026-12-05-21-00-31 → 164.0a1,2026-12-06-09-04-51, `fliqlo` 2.6.10 → 2.6.11, `font-mengshen-handwritten` 2.0.1,2.0.1 → 2.0.2,2.0.2, `font-sketchybar-app-font` 3.0.41 → 3.0.42, `fore-studio-vitals` 1.15 → 1.15.1, `freelens@nightly` 2.2.0-0-nightly-2026-12-05 → 2.2.0-0-nightly-2026-12-06, `freellmapi` 0.16.66 → 0.16.67, `geolibre` 3.12.0 → 3.13.0 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-06T13:37:38Z
 
 - **Registered 3 formulae**: `alloydb-auth-proxy`, `libcangjie`, `serde-generate`
