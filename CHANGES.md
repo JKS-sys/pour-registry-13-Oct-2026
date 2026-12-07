@@ -2,6 +2,13 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-07T08:27:04Z
+
+- Updated 64 formulae: `agent-deck` 1.16.43 → 1.16.44, `apko` 1.5.7 → 1.5.8, `apprise` 2.3.0 → 2.4.0, `b4n` 1.4.0 → 1.5.0, `bash-completion@2` 2.18.0 → 2.19.0, `bibtex-tidy` 1.16.0 → 1.16.1, `black` 26.10.1 → 26.12.0, `carapace` 1.8.5 → 1.8.6, `cargo-update` 22.1.6 → 22.1.7, `cliproxyapi` 8.1.16 → 8.1.17, `context7-mcp` 4.9.4 → 4.9.5, `dexter-lsp` 0.7.2 → 0.8.1, `dprint` 0.66.1 → 0.66.2, `eas-cli` 28.1.1 → 28.2.0, `exiftool` 13.65 → 13.66, `firefoxpwa` 2.20.1 → 2.21.0, `flex` 2.7.16 → 2.7.17, `gf` 2.10.6 → 2.10.7, `go-air` 1.67.4 → 1.67.5, `goaccess` 1.12 → 1.13, `gopass` 1.17.5 → 1.17.6, `gopass-jsonapi` 1.17.5 → 1.17.6, `haraka` 3.5.0 → 3.5.1, `helm` 4.3.2 → 4.3.3, `helm@3` 3.22.1 → 3.22.2 …
+- Updated 61 casks: `adobe-creative-cloud-cleaner-tool` 4.3.0.1437 → 4.3.0.1473, `alma` 0.4.1586 → 0.4.1745, `amethyst-nostr` 1.21.0 → 1.22.0, `amp-app` 1.0,1530 → 1.0,1540, `anytype@alpha` 0.57.12-alpha → 0.57.13-beta, `anytype@beta` 0.57.7 → 0.57.13-beta, `bytemail` 1.9.82 → 1.9.83, `capso` 1.2.11 → 1.2.12, `cloudroom` 191 → 192, `cog-app` 4039,cce8a52b6 → 4040,33adca1ff, `cra` 0.1.65 → 0.1.66, `cuadriver` 0.73.1 → 0.73.3, `cursorsense` 2.5.1 → 2.5.2, `db-browser-for-sqlcipher@nightly` 20261202 → 20261207, `db-browser-for-sqlite@nightly` 20261202 → 20261207, `discord@canary` 0.0.1626 → 0.0.1627, `diversion-app` 0.10.1 → 0.11.0, `electerm` 6.2.8 → 6.3.6, `firefox@nightly` 164.0a1,2026-12-06-09-04-51 → 164.0a1,2026-12-06-21-27-59, `font-mengshen-regular` 2.0.0,20261202-152845 → 2.0.2, `forel` 1.2.1 → 1.2.2, `free42-binary` 3.5.4 → 3.5.5, `free42-decimal` 3.5.4 → 3.5.5, `fsnotes` 7.6.2 → 7.6.4, `ghostty@tip` 19084,74e4dac60dde2b2f365b5067fad8c23933fba8ba → 19092,83fbe39d4102802cfdbb3aef79087174035a57b5 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-06T22:49:04Z
 
 - Updated 48 formulae: `algernon` 1.18.1 → 1.19.0, `bibtex-tidy` 1.15.1 → 1.16.0, `biosig` 4.0.4 → 4.0.5, `bitbucket-cli` 0.41.1 → 0.42.0, `chainloop-cli` 1.141.1 → 1.141.2, `collectd` 5.12.0_11 → 6.1.3, `concord` 2.7.3 → 2.7.4, `corepack` 0.36.0 → 0.37.0, `curl-impersonate` 2.4.0 → 2.4.1, `dbx-cli` 0.4.148 → 0.4.149, `deepline` 0.4.16 → 0.4.27, `dezoomify-cli` 26.12.5 → 26.12.6, `exploitdb` 2026-12-04 → 2026-12-06, `fallow` 3.53.0 → 3.54.0, `fastapi` 0.165.1 → 0.165.2, `fern-api` 5.239.1 → 5.241.0, `framework-tool-tui` 0.8.6 → 0.9.0, `glances` 4.5.9 → 5.0.0, `gomi` 1.14.0 → 1.14.1, `gprof2dot` 2025.4.14 → 2026.12.5, `hebcal` 5.18.0 → 5.19.0, `helmfile` 1.8.6 → 1.8.7, `hypopg` 1.4.5_1 → 1.4.6, `kuna` 1.1015 → 1.1016, `lbdb` 0.57 → 0.58 …
