@@ -2,6 +2,16 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-08T15:36:30Z
+
+- **De-registered 1 formulae**: `gx`
+- Updated 118 formulae: `amy` 1.21.0 → 1.22.0, `asc` 7.15.0 → 7.16.0, `auto-editor` 31.11.0 → 31.12.0, `aws-sdk-cpp` 1.11.945 → 1.11.946, `badkeys` 0.0.22 → 0.0.23, `baml` 0.4.0 → 0.4.1, `beets` 2.14.1 → 2.15.0, `blink1` 2.6.0 → 2.7.0, `cc-switch-cli` 5.11.4 → 5.12.0, `claude-carbon` 1.23.0 → 1.24.0, `cliproxyapi` 8.1.17 → 8.1.18, `confluence-markdown-exporter` 5.8.0 → 5.9.0, `conserver` 8.3.0 → 8.4.0, `context7-mcp` 4.9.6 → 4.9.7, `couchdb` 3.5.3 → 3.5.4, `croc` 11.6.8 → 11.7.2, `dbml-cli` 13.1.0 → 13.1.1, `depot` 2.103.39 → 2.103.40, `doctl` 2.15.0 → 2.15.1, `doltgres` 1.5.3 → 1.5.4, `dstask` 1.0.1 → 1.1.0, `duo_unix` 2.4.0 → 2.5.0, `easyengine` 4.15.0 → 4.16.0, `exploitdb` 2026-12-07 → 2026-12-08, `fetch-crl` 3.0.25 → 3.0.26 …
+- **Registered 6 casks**: `khua`, `little-snitch@6`, `mailx`, `paperback`, `programmabletooltip`, `qoder-cn`
+- **De-registered 1 casks**: `tip`
+- Updated 22 casks: `azure-cli` 2.94.0 → 2.94.1, `bibigpt` 4.859.0 → 4.864.0, `claude-code@latest` 2.1.337 → 2.1.339, `copilot-cli` 1.0.121 → 1.0.122, `curseforge` 1.328.0-43478 → 1.330.0-44587, `discord` 0.0.425 → 0.0.426, `discord@canary` 0.0.1627 → 0.0.1633, `djstudio@next` 5.0.14-beta.1 → 5.0.14-beta.2, `docker-desktop` 4.101.0,247714 → 4.102.0,247973, `dolphin@dev` 2609-356,3c,5d → 2609-358,99,22, `font-simple-icons` 16.39.0 → 16.40.0, `ghostty@tip` 19092,83fbe39d4102802cfdbb3aef79087174035a57b5 → 19110,c459db3f53ab2d94309434c4a67bfd0287844f14, `grok-build` 1.0.104 → 2.0.15, `hancom-word` 12.30.0.6544 → 12.30.0.6589, `little-snitch` 6.5 → 7.0, `pangolin` 0.15.0 → 0.16.0, `photocraft` 0.24.2 → 0.24.3, `rsyncui` 3.5.0 → 3.6.0, `teamviewer` 15.82.6 → 15.84.7, `trae-cn` 2.3.110868 → 2.3.113839, `uniclipboard` 1.6.2 → 2.3.0,10, `vectorcraft` 0.25.2 → 0.25.3
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-08T02:12:44Z
 
 - **Registered 5 formulae**: `claude-carbon`, `dnsweaver`, `glab-tui`, `revdiff`, `xnec2c`
