@@ -2,6 +2,15 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-08T02:12:44Z
+
+- **Registered 5 formulae**: `claude-carbon`, `dnsweaver`, `glab-tui`, `revdiff`, `xnec2c`
+- Updated 135 formulae: `algernon` 1.19.0 → 1.19.1, `appwrite` 28.19.0 → 29.0.0, `asc` 7.14.0 → 7.15.0, `auditbeat` 9.5.7 → 9.6.0, `awscli` 2.43.3 → 2.43.4, `benthos` 4.85.0 → 4.86.0, `bitbucket-cli` 0.42.0 → 0.42.1, `brogue` 1.15.1 → 1.16, `camlpdf` 2.9.3_1 → 2.9.4, `cargo-llvm-cov` 0.9.3 → 0.9.4, `cassandra-reaper` 5.1.0 → 5.2.0, `claws-mail` 4.4.0_4 → 4.4.1, `closure-compiler` 20261202 → 20261206, `collectd` 6.1.3 → 6.1.11, `comtrya` 0.9.2 → 0.13.0, `conduit` 0.22.2 → 0.22.3, `context7-mcp` 4.9.5 → 4.9.6, `cpdf` 2.9.3_1 → 2.9.4, `cpi` 2.2.4 → 2.2.5, `curl-impersonate` 2.4.1 → 2.4.2, `darcs` 2.18.5 → 2.18.6, `deepline` 0.4.27 → 0.4.31, `depot` 2.103.37 → 2.103.39, `descope` 0.8.18 → 0.9.0, `dezoomify-cli` 26.12.6 → 26.12.7 …
+- **Registered 6 casks**: `casement-home`, `cycliqplus`, `floe`, `jayjay`, `openworker`, `yosei`
+- Updated 22 casks: `amp-app` 1.0,1540 → 1.0,1550, `anydrag` 26.11.129 → 26.12.130, `appflowy` 0.15.1 → 0.15.2, `codebuddy-cn` 4.12.4.43368774,62ef1801 → 5.0.0.45707234,80058dbc, `duckduckgo` 1.218.0,888 → 1.219.0,895, `filmcraft` 0.21.0 → 0.21.1, `happ` 4.8.14 → 4.8.17, `hyperframes` 1543,21ea14caa → 1549,d16584cff, `magpie` 0.1.5850 → 0.1.5875, `motty` 0.4.65 → 0.4.66, `neon-vision-editor` 2.3.2 → 2.3.4, `postman` 12.39.6 → 12.40.0, `ray` 3.3.0 → 4.0.2, `reader` 0.1.3691 → 0.1.3693, `t3-code@nightly` 0.1.15-nightly.20261206.5838 → 0.1.15-nightly.20261207.5851, `telegram@beta` 13.4.0,283690 → 13.4.0,283692, `tuist` 4.218.10 → 4.219.0, `tungsten-edge` 0.19.0 → 0.19.1, `wd-security` 2.1.6.434 → 2.1.6.439, `webcatalog` 83.2.0 → 84.0.3, `wins` 3.6.1,59 → 4.0,60, `yuanbao` 2.95.1.611,15829874b6b55d9e3c28ff004950c709 → 2.96.0.604,51d9ac5d9ce57067ce614583b2f22eaa
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-07T08:27:04Z
 
 - Updated 64 formulae: `agent-deck` 1.16.43 → 1.16.44, `apko` 1.5.7 → 1.5.8, `apprise` 2.3.0 → 2.4.0, `b4n` 1.4.0 → 1.5.0, `bash-completion@2` 2.18.0 → 2.19.0, `bibtex-tidy` 1.16.0 → 1.16.1, `black` 26.10.1 → 26.12.0, `carapace` 1.8.5 → 1.8.6, `cargo-update` 22.1.6 → 22.1.7, `cliproxyapi` 8.1.16 → 8.1.17, `context7-mcp` 4.9.4 → 4.9.5, `dexter-lsp` 0.7.2 → 0.8.1, `dprint` 0.66.1 → 0.66.2, `eas-cli` 28.1.1 → 28.2.0, `exiftool` 13.65 → 13.66, `firefoxpwa` 2.20.1 → 2.21.0, `flex` 2.7.16 → 2.7.17, `gf` 2.10.6 → 2.10.7, `go-air` 1.67.4 → 1.67.5, `goaccess` 1.12 → 1.13, `gopass` 1.17.5 → 1.17.6, `gopass-jsonapi` 1.17.5 → 1.17.6, `haraka` 3.5.0 → 3.5.1, `helm` 4.3.2 → 4.3.3, `helm@3` 3.22.1 → 3.22.2 …
