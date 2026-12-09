@@ -2,6 +2,16 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-09T17:58:44Z
+
+- **Registered 1 formulae**: `leaker`
+- Updated 243 formulae: `aliyun-cli` 3.6.0 → 3.6.1, `amy` 1.22.1 → 1.22.2, `apko` 1.5.8 → 1.5.9, `apm` 0.39.4 → 0.40.0, `arcadedb` 26.11.1 → 26.12.1, `atuin` 18.26.0 → 18.27.0, `atuin-server` 18.26.0 → 18.27.0, `auth0` 1.40.0 → 1.41.0, `aws-elasticbeanstalk` 3.27.7 → 3.27.8, `aws-lc` 5.15.0 → 5.16.0, `aws-sdk-cpp` 1.11.946 → 1.11.947, `aws-vault` 7.19.3 → 7.19.4, `awscli` 2.43.4 → 2.43.5, `azurehound` 3.1.4 → 3.1.5, `baguette` 0.5.8 → 0.5.9, `balena-cli` 25.3.3 → 26.0.0, `baml` 0.4.1 → 0.4.2, `baresip` 4.13.0 → 4.14.0, `bee` 1.120 → 1.121, `bibtexconv` 2.2.5_1 → 2.2.6, `bitbucket-cli` 0.42.1 → 0.42.2, `borgmatic` 2.2.1 → 2.2.2, `bosh-cli` 7.11.3 → 7.11.4, `buildkite` 3.71.0 → 3.72.0, `cc-switch-cli` 5.12.0 → 5.12.1 …
+- **Registered 8 casks**: `capy`, `cmdr`, `etcher`, `ohmyshot`, `osmates`, `snowhush`, `yogurt`, `yuzeguitarist-deck`
+- **De-registered 1 casks**: `balenaetcher`
+- Updated 306 casks: `010-editor` 17.0.2 → 17.0.3, `adguard` 2.20.4.2641 → 2.20.5.2645, `adobe-acrobat-pro` 26.003.22182 → 26.003.22210, `adobe-acrobat-reader` 26.003.22110 → 26.003.22210, `advanced-renamer` 4.29 → 4.30, `alfred` 6.0.5,3238 → 6.0.6,3247, `alfred@prerelease` 6.0.5,3238 → 6.0.6,3247, `amazon-workspaces` 5.33.0.6168 → 5.33.1.6190, `amethyst-nostr` 1.22.1 → 1.22.2, `amical` 1.13.2 → 1.14.0, `amp-app` 1.0,1560 → 1.0,1580, `anarlog` 2.0.10 → 2.0.12, `antigravity` 2.38.0,4725664708952064 → 2.39.0,6460267027103744, `antigravity-cli` 1.5.26,5842117080252416 → 1.5.27,6126849739325440, `argo-books` 2.0.25 → 2.0.26, `artcraft-launcher` 0.20.7 → 0.20.9, `atlas-app` 0.5.3 → 0.6.0, `banking-4` 9.4.2,9830 → 9.5.0,9838, `beeper` 4.3.386 → 4.3.412, `bettertouchtool` 6.1223,2026120802 → 6.1225,2026120805, `bibigpt` 4.864.0 → 4.865.0, `bilibili` 1.21.0 → 1.21.1, `bitmuse` 1.6.10 → 1.6.14, `blave` 0.1.72 → 0.1.74, `blink1control` 2.4.1 → 2.5.0 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-09T01:54:48Z
 
 - Updated 30 formulae: `amy` 1.22.0 → 1.22.1, `asc` 7.16.0 → 7.16.1, `balena-cli` 25.3.2 → 25.3.3, `c-blosc2` 3.9.0 → 3.9.1, `cargo-generate` 0.26.0 → 0.26.1, `cozypkg` 1.7.4 → 1.7.5, `dart-sdk` 3.14.2 → 3.14.3, `dartaotruntime` 3.14.2 → 3.14.3, `dbhash` 3.54.1 → 3.55.0, `ddns-go` 6.18.0 → 6.18.1, `gammu` 1.45.2 → 1.45.3, `go-librespot` 0.10.7 → 0.10.8, `gravitino` 1.3.1 → 2.0.0, `hf-mcp-server` 0.5.4 → 0.5.5, `httpx2` 2.18.0 → 2.18.1, `kimi-code` 2.9.0 → 2.9.1, `lemon` 3.54.1 → 3.55.0, `phpunit` 13.5.1 → 13.5.2, `schemathesis` 4.35.0 → 4.35.1, `skillshare` 0.37.1 → 0.38.1, `spidermonkey` 153.8.0 → 153.9.0, `sqldiff` 3.54.1 → 3.55.0, `sqlite` 3.54.1 → 3.55.0, `sqlite-analyzer` 3.54.1 → 3.55.0, `sqlite-rsync` 3.54.1 → 3.55.0 …
