@@ -2,6 +2,13 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-09T01:54:48Z
+
+- Updated 30 formulae: `amy` 1.22.0 → 1.22.1, `asc` 7.16.0 → 7.16.1, `balena-cli` 25.3.2 → 25.3.3, `c-blosc2` 3.9.0 → 3.9.1, `cargo-generate` 0.26.0 → 0.26.1, `cozypkg` 1.7.4 → 1.7.5, `dart-sdk` 3.14.2 → 3.14.3, `dartaotruntime` 3.14.2 → 3.14.3, `dbhash` 3.54.1 → 3.55.0, `ddns-go` 6.18.0 → 6.18.1, `gammu` 1.45.2 → 1.45.3, `go-librespot` 0.10.7 → 0.10.8, `gravitino` 1.3.1 → 2.0.0, `hf-mcp-server` 0.5.4 → 0.5.5, `httpx2` 2.18.0 → 2.18.1, `kimi-code` 2.9.0 → 2.9.1, `lemon` 3.54.1 → 3.55.0, `phpunit` 13.5.1 → 13.5.2, `schemathesis` 4.35.0 → 4.35.1, `skillshare` 0.37.1 → 0.38.1, `spidermonkey` 153.8.0 → 153.9.0, `sqldiff` 3.54.1 → 3.55.0, `sqlite` 3.54.1 → 3.55.0, `sqlite-analyzer` 3.54.1 → 3.55.0, `sqlite-rsync` 3.54.1 → 3.55.0 …
+- Updated 269 casks: `adguard-vpn` 2.10.2.1164 → 2.11.0.1174, `adguard-vpn@nightly` 2.12.0.1172 → 2.12.0.1175, `aerial` 4.1.12 → 4.2.0, `aerial@beta` 4.1.12 → 4.2.0, `aigcpanel` 2.8.0 → 2.9.0, `akuity` 0.34.0-rl.1.0.20261203101915-fd07cff5bcca → 0.34.0-rl.1.0.20261208092031-8cc038844735, `alfaview` 9.30.5 → 9.31.3, `alma` 0.4.1745 → 0.4.1936, `almighty` 2.14.2 → 2.14.4, `altair-graphql-client` 8.5.12 → 8.5.13, `amethyst-nostr` 1.22.0 → 1.22.1, `amp-app` 1.0,1550 → 1.0,1560, `anarlog` 2.0.9 → 2.0.10, `android-studio` 2026.2.2.11,rabbit2-patch3 → 2026.2.3.6,rabbit3, `anomaly-hex` 3.6.1 → 3.7.0, `anomaly-spaceman` 0.3.10,2af9876fd5feb682f9891979cf5ab2867498e35147fc1a70552586441f7b969a → 0.3.11,ebeb0b8784d8b7da476fcacafd09ba4a75cb0d5dbf8c56152ce844b3d0c0c52f, `antigravity-cli` 1.5.25,4542227695927296 → 1.5.26,5842117080252416, `antigravity-ide` 2.9.0,4671306730438656 → 2.10.0,5643617398816768, `anydrag` 26.12.130 → 26.12.131, `audius` 1.5.182 → 1.5.186, `baidunetdisk` 8.10.5 → 8.11.2, `bettermacwidgets` 2.25.0 → 2.27.0, `bettertouchtool` 6.1216,2026120602 → 6.1223,2026120802, `bettertouchtool@alpha` 6.1215,2026120601 → 6.1223,2026120802, `bitmuse` 1.6.9 → 1.6.10 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-08T15:36:30Z
 
 - **De-registered 1 formulae**: `gx`
