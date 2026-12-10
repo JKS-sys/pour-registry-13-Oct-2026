@@ -2,6 +2,14 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-10T08:52:54Z
+
+- **Registered 1 formulae**: `workerd`
+- Updated 122 formulae: `agent-desktop` 1.4.0 → 1.4.1, `algernon` 1.19.1 → 1.19.2, `apko` 1.5.9 → 1.5.13, `arcane-cli` 3.2.1 → 3.3.0, `argocd` 3.6.4 → 3.6.6, `asc` 7.16.1 → 7.17.0, `astro` 1.48.0 → 1.48.1, `azure-dev` 1.40.1 → 1.40.2, `balena-cli` 26.0.0 → 26.0.1, `bumblebee` 0.2.0 → 0.2.1, `cargo-expand` 1.0.129 → 1.0.130, `ccusage` 20.1.2 → 20.1.3, `certbot` 5.10.0 → 5.11.0, `cfn-lint` 1.61.0 → 1.62.0, `classifier` 2.7.2 → 3.0.0, `closure-compiler` 20261207 → 20261208, `composer` 2.11.3 → 2.11.4, `context7-mcp` 4.9.7 → 4.9.8, `cozypkg` 1.7.5 → 1.8.0, `cql` 0.8.1 → 0.9.0, `crit` 0.25.0 → 0.25.1, `cymbal` 0.18.0 → 0.18.1, `d2` 0.10.1 → 0.11.0, `dasel` 3.11.2 → 3.12.0, `deepline` 0.4.47 → 0.4.61 …
+- Updated 153 casks: `1password@beta` 8.12.48-24.BETA → 8.12.50-18.BETA, `a-better-finder-attributes` 7.56 → 7.57, `agentsview` 0.50.0 → 0.51.0, `alma` 0.4.1936 → 0.4.2212, `amp-app` 1.0,1580 → 1.0,1590, `anki` 26.09.5 → 26.11, `anydesk` 9.8.1 → 9.8.2, `aphera` 1.10.0 → 1.11.0, `aptakube` 1.23.1 → 1.23.2, `arq` 7.53 → 7.53.1, `athas` 0.20.0 → 0.21.0, `bettermacwidgets` 2.27.0 → 2.28.0, `bettertouchtool` 6.1225,2026120805 → 6.1230,2026120904, `bettertouchtool@alpha` 6.1223,2026120802 → 6.1227,2026120901, `bibigpt` 4.865.0 → 4.869.0, `bloom` 1.5.54 → 1.6.0, `bloopemail` 1.7.86 → 1.7.87, `bootstrap-studio` 9.0.2 → 9.0.3, `brave-browser` 1.100.62.0,200.62 → 1.101.63.0,201.63, `brave-browser@nightly` 1.103.19.0,203.19 → 1.103.21.0,203.21, `brave-origin` 1.100.62.0,200.62 → 1.101.63.0,201.63, `brave-origin@nightly` 1.103.19.0,203.19 → 1.103.21.0,203.21, `butterkit` 3.3.11 → 3.4.01, `clamshell` 2.2.1,254 → 2.2.2,255, `claude` 18.57950.1,26d9be8bf6768a2be5278b66ded4d120ac7240a7 → 18.57950.2,a2c398029e0bbd446dd069781ec3fae5d4c37b59 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-09T17:58:44Z
 
 - **Registered 1 formulae**: `leaker`
