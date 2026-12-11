@@ -2,6 +2,16 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-11T05:56:44Z
+
+- **Registered 1 formulae**: `deckcraft-cli`
+- **De-registered 1 formulae**: `gnome-themes-extra`
+- Updated 182 formulae: `acme.sh` 3.1.7 → 3.1.8, `aliyun-cli` 3.6.1 → 3.6.2, `anubis` 1.28.2 → 1.29.0, `anycable-go` 1.6.22 → 1.6.23, `apify-cli` 1.14.0 → 1.15.0, `apko` 1.5.13 → 1.5.14, `appium` 4.0.2 → 4.1.0, `aws-sdk-cpp` 1.11.947 → 1.11.948, `aws-vault` 7.19.4 → 7.19.5, `azion` 4.28.0 → 4.29.0, `balena-cli` 26.0.1 → 26.0.2, `bbot` 3.1.0_1 → 3.1.0_2, `beads` 1.3.4 → 1.4.0, `bend` 2.0.40 → 2.0.41, `bitwarden-cli` 2026.11.1 → 2026.11.2, `blint` 4.1.1_1 → 4.1.1_2, `block-goose-cli` 1.62.0 → 1.63.0, `buildifier` 10.2.0 → 10.3.0, `buildkit` 0.35.1 → 0.35.2, `buildkitd` 0.35.1 → 0.35.2, `buildkite` 3.72.0 → 3.74.0, `buildozer` 10.2.0 → 10.3.0, `c-blosc2` 3.9.1 → 3.9.2, `c3c` 0.8.6 → 0.8.7, `cadence` 1.10.8 → 1.10.9 …
+- **Registered 3 casks**: `ellipsus`, `hark`, `punkto`
+- Updated 272 casks: `8bitdo-ultimate-software-v2` 1.0.22 → 1.0.23, `ableton-live-intro` 12.4.16 → 12.4.17, `ableton-live-lite` 12.4.16 → 12.4.17, `ableton-live-standard` 12.4.16 → 12.4.17, `ableton-live-suite` 12.4.16 → 12.4.17, `adobe-air` 51.4.1.2 → 51.5.1.2, `airbuild` 1.7.195 → 1.8.3.5, `almighty` 2.14.4 → 2.14.5, `altserver` 1.8.5 → 1.8.6, `amadine` 1.8.5 → 1.8.6, `amie` 260909.0.0 → 261210.0.0, `amp-app` 1.0,1590 → 1.0,1600, `anarlog` 2.0.12 → 2.0.13, `anomaly-hex` 3.7.0 → 3.8.0, `antigravity-cli` 1.5.27,6126849739325440 → 1.5.28,5974023193100288, `apifox` 2.8.55 → 2.8.57, `arc` 1.176.1,92241 → 1.177.0,92859, `arq` 7.53.1 → 7.53.2, `asana` 2.12.0 → 2.12.1, `aside` 2.0.2649.138 → 2.0.2650.118, `bb` 0.51.0 → 0.52.0, `bdash` 1.35.4 → 1.36.0, `beeper` 4.3.412 → 4.3.418, `betterzip` 6.1 → 6.2, `block-goose` 1.62.0 → 1.63.0 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-10T08:52:54Z
 
 - **Registered 1 formulae**: `workerd`
