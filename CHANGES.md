@@ -2,6 +2,14 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-12T01:35:47Z
+
+- **Registered 2 formulae**: `cli-printing-press`, `multiqc`
+- Updated 152 formulae: `addons-linter` 10.17.0 → 10.18.0, `agrum` 3.5.0 → 3.5.1, `alejandra` 4.1.0 → 5.0.0, `aliyun-cli` 3.6.2 → 3.6.3, `angular-cli` 22.3.0 → 22.3.1, `apko` 1.5.14 → 1.5.15, `arcane-cli` 3.3.0 → 3.3.1, `archi-steam-farm` 7.0.0.11 → 7.0.0.12, `asciidoctorj` 3.0.1_1 → 3.1.0, `aws-cdk` 2.1149.0 → 2.1150.0, `aws-sdk-cpp` 1.11.948 → 1.11.949, `awscli` 2.43.5 → 2.43.7, `azqr` 4.3.2 → 4.3.3, `azurehound` 3.1.5 → 3.1.6, `bazel-diff` 82.0.0 → 83.0.0, `bear` 4.3.0 → 4.3.1, `buildkite` 3.74.0 → 3.75.0, `cake` 7.0.0 → 7.1.0, `cf-terraforming` 0.32.0 → 0.33.0, `cliproxyapi` 8.1.20 → 8.1.21, `conda-zsh-completion` 0.11 → 0.13, `context7-mcp` 4.9.8 → 4.9.9, `ddns-go` 6.18.1 → 6.18.2, `deck` 1.24.6 → 1.24.8, `deepline` 0.4.61 → 0.4.71 …
+- Updated 226 casks: `1password-cli@beta` 2.45.0-beta.01 → 2.45.0-beta.02, `adguard-vpn@nightly` 2.12.0.1175 → 2.12.0.1177, `afterglow` 1.1 → 1.2, `airbuild` 1.8.3.5 → 1.8.4.4, `amical` 1.14.0 → 1.14.2, `android-studio-preview@canary` 2026.3.1.5,stingray1-canary5 → 2026.3.1.6,stingray1-canary6, `anomaly-hex` 3.8.0 → 3.8.1, `another-redis-desktop-manager` 1.7.4 → 1.7.6, `antconc` 4.4.2 → 4.4.3, `antigravity-cli` 1.5.28,5974023193100288 → 1.5.29,4984632496750592, `anythingllm` 1.20.0 → 1.21.0, `appflowy` 0.15.2 → 0.15.3, `audius` 1.5.186 → 1.5.187, `banking-4` 9.5.0,9838 → 9.5.1,9841, `bettertouchtool` 6.1230,2026120904 → 6.1232,2026121002, `bettertouchtool@alpha` 6.1227,2026120901 → 6.1232,2026121002, `bibigpt` 4.869.0 → 4.874.0, `bitmuse` 1.6.14 → 1.6.15, `bitwarden` 2026.11.0 → 2026.11.1, `bloopemail` 1.7.90 → 1.7.91, `boltai` 3.1.2 → 3.2.0, `brave-browser@nightly` 1.103.27.0,203.27 → 1.103.31.0,203.31, `brave-origin@nightly` 1.103.27.0,203.27 → 1.103.31.0,203.31, `buholaunchpad` 2.2.0 → 2.3.0, `burp-suite` 2026.11.3 → 2026.12.2 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-11T05:56:44Z
 
 - **Registered 1 formulae**: `deckcraft-cli`
