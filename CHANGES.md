@@ -2,6 +2,15 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-12T19:45:08Z
+
+- **Registered 3 formulae**: `cloudflare-cli`, `mddog`, `tgv`
+- Updated 212 formulae: `agda` 2.9.0 → 2.9.0_1, `agent-deck` 1.16.44 → 1.16.45, `aicommit2` 2.16.0 → 2.17.0, `aiven-client` 4.19.0 → 4.20.0, `alembic` 1.8.12 → 1.8.13, `aoe` 1.26.0 → 1.28.0, `apache-arrow` 26.0.1_4 → 26.0.1_5, `apm` 0.40.0 → 0.40.1, `atuin` 18.27.0 → 18.28.0, `atuin-server` 18.27.0 → 18.28.0, `autotrace` 0.31.14 → 0.40.1, `aws-c-auth` 1.1.0 → 1.2.0, `aws-c-http` 1.3.1 → 1.3.2, `aws-c-s3` 1.5.3 → 1.5.3_1, `aws-crt-cpp` 0.44.7 → 0.44.7_1, `aws-lc` 5.16.0 → 5.17.0, `aws-sam-cli` 1.174.1 → 1.174.1_1, `aws-sdk-cpp` 1.11.949 → 1.11.949_1, `awscli` 2.43.7 → 2.43.7_1, `awscurl` 0.45_3 → 0.45_4, `babel` 8.1.5 → 8.1.7, `balena-cli` 26.0.2 → 26.0.3, `bbtools` 40.06 → 40.07, `biome` 2.6.10 → 2.6.11, `bitbucket-cli` 0.42.2 → 0.42.3 …
+- **Registered 4 casks**: `claude-duet`, `interviewman`, `pickle-app`, `webspace`
+- Updated 138 casks: `agent-orchestrator` 0.15.10 → 0.16.0, `airi` 0.16.0 → 0.16.1, `alma` 0.4.2212 → 0.4.2550, `amp-app` 1.0,1600 → 1.0,1620, `android-cli` 1.1.17123800 → 1.1.17205650, `antigravity` 2.39.0,6460267027103744 → 2.40.0,5902526466359296, `antigravity-cli` 1.5.29,4984632496750592 → 1.5.30,6546581994995712, `apache-couchdb` 3.5.3 → 3.5.4-1, `athas` 0.21.0 → 0.21.1, `bibigpt` 4.874.0 → 4.875.0, `blave` 0.1.74 → 0.2.1, `blitz-gg` 3.0.36 → 3.0.37, `bramble` 0.25.1 → 0.26.0, `bytemail` 1.9.91 → 1.9.96, `cc-switch` 4.0.52 → 4.0.53, `chatgpt` 26.1209.22210 → 26.1209.32027, `chronoid` 1.0.109 → 1.0.111, `claudebar` 0.5.37 → 0.5.38, `clickhouse` 26.11.17.11-stable → 26.11.18.10-stable, `cloudroom` 199 → 200, `coconutbattery` 4.4.2,277 → 4.5.0,522, `codex` 0.177.1 → 0.177.3, `cog-app` 4051,06df3ab06 → 4059,cf56f277a, `conductor` 0.104.3,01M9BF4E7RKSMZEXBDWRKEX3Q0 → 0.105.0,01M9KKZX1QRNYXVWGDVBNA42EK, `copilot-cli@prerelease` 1.0.125-1 → 1.0.126-2 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-12T01:35:47Z
 
 - **Registered 2 formulae**: `cli-printing-press`, `multiqc`
