@@ -2,6 +2,15 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-13T08:41:02Z
+
+- **Registered 7 formulae**: `dogwood`, `effectcraft-cli`, `figcraft-cli`, `lux-cli`, `sleepytoken`, `soundcraft-cli`, `zensical`
+- Updated 93 formulae: `asc` 7.17.0 → 7.18.0, `ast-grep` 0.51.3 → 0.51.4, `atari800` 7.2.1 → 7.3.0, `aws-sam-cli` 1.174.1_1 → 1.175.0, `bacon` 3.26.0_1 → 3.27.0, `balena-cli` 26.0.3 → 26.3.0, `bibtexconv` 2.2.6 → 2.2.7, `bitcoin` 32.1 → 32.1_1, `bittensor` 11.3.8 → 11.3.11, `cahute` 0.6 → 0.7, `capnp` 1.5.0_1 → 1.6.0, `certgraph` 0.1.3 → 0.2.0, `cliproxyapi` 8.1.21 → 8.1.23, `codex-acp` 2.13.0 → 2.14.0, `contentful-cli` 4.0.14 → 4.0.18, `curl` 8.23.0 → 8.24.0, `darkice` 1.6_3 → 1.6_4, `diffoscope` 341 → 342, `dprint` 0.66.3 → 0.67.1, `dskditto` 0.8.0 → 0.10.0, `eas-cli` 28.2.0 → 28.3.0, `enchant` 2.8.21 → 2.8.22, `eslint` 10.16.0 → 10.17.0, `esphome` 2026.11.2 → 2026.11.3, `etcd-cpp-apiv3` 0.15.4_56 → 0.15.4_57 …
+- **Registered 5 casks**: `gwscli`, `kubetail-app`, `loomfy`, `lutris`, `runcat-neo`
+- Updated 63 casks: `airscroll` 1.3.3 → 1.3.4, `alma` 0.4.2550 → 0.4.2642, `anarlog` 2.0.13 → 2.0.14, `bettermacwidgets` 2.28.0 → 2.29.0, `bloom` 1.6.0 → 1.6.1, `bramble` 0.26.0 → 0.26.1, `calendr` 1.26.2 → 1.26.4, `calyx` 0.52.1 → 0.52.2, `chatgpt` 26.1209.32027 → 26.1209.41427, `claude-duet` 1.261211,48853914224 → 1.261212,49017686671, `clop` 3.8.6 → 3.8.7, `cloudroom` 200 → 201, `codex` 0.177.3 → 0.177.4, `colamd` 2.8.3 → 2.8.4, `craft-agents` 0.16.2 → 0.16.3, `db-browser-for-sqlcipher@nightly` 20261212 → 20261213, `db-browser-for-sqlite@nightly` 20261212 → 20261213, `diri` 2.0.1 → 2.0.3, `discord@canary` 0.0.1659 → 0.0.1660, `dolphin@dev` 2609-372,46,5f → 2609-374,bc,19, `firefox@nightly` 164.0a1,2026-12-12-09-16-10 → 164.0a1,2026-12-12-21-48-17, `fluxer` 2026.1206.41017 → 2026.1213.22759, `font-simple-icons` 16.40.0 → 16.41.0, `font-sketchybar-app-font` 3.0.47 → 3.0.48, `frescobaldi` 4.0.7 → 4.0.8 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-12T19:45:08Z
 
 - **Registered 3 formulae**: `cloudflare-cli`, `mddog`, `tgv`
