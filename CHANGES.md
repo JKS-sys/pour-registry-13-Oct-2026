@@ -2,6 +2,15 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-14T03:49:39Z
+
+- **Registered 3 formulae**: `acryl`, `google-colab-cli`, `rungvx`
+- Updated 148 formulae: `aide` 0.19.5 → 0.19.6, `arf` 0.7.2 → 0.7.3, `arturo` 0.10.0_2 → 0.11.0, `asc` 7.18.0 → 7.18.2, `atari800` 7.3.0 → 7.3.1, `atf` 0.27.0 → 0.27.1, `badread` 0.4.2 → 0.5.0, `bazarr` 1.6.2_1 → 1.6.3, `bitbucket-cli` 0.42.3 → 0.42.5, `bitcoin` 32.1_1 → 32.1_2, `bkmr` 8.10.1 → 8.11.3, `bump-my-version` 1.8.7 → 1.8.8, `cahute` 0.7 → 0.8, `capnp` 1.6.0 → 1.6.1, `cargo-zigbuild` 0.24.1 → 0.25.0, `chadwick` 0.11.0 → 0.12.0, `chapel` 2.10.0 → 2.11.0, `chdig` 26.11.1 → 26.12.1, `classifier` 3.1.0 → 3.2.1, `cln` 1.3.7 → 1.3.8, `codex-acp` 2.14.0 → 2.14.1, `davmail` 7.1.0 → 7.2.0, `deepline` 0.4.84 → 0.4.93, `dependency-check` 13.0.0 → 13.1.0, `diff-pdf` 0.5.3_1 → 0.5.3_2 …
+- **Registered 10 casks**: `ego-lite`, `font-google-sans-gurage`, `font-google-sans-khmer-loopless`, `font-google-sans-lao-loopless`, `font-google-sans-thai-loopless`, `font-metropolitan-line`, `font-sistype`, `protonplus`, `rscode`, `snug`
+- Updated 104 casks: `amp-app` 1.0,1620 → 1.0,1640, `anarlog` 2.0.14 → 2.0.15, `ardia` 0.2.50 → 0.2.51, `athas` 0.21.1 → 0.21.2, `bambu-studio` 02.09.02.62,20261124164959 → 02.09.02.65,20261207204539, `betterdisplay` 5.3.3 → 5.4.1, `bytemail` 1.9.96 → 2.0.0, `canario` 2026.11.22.44 → 2026.12.13.45, `canon-mg2500-driver` 16.91.0.0,05,0100011526,6 → 16.91.1.0,06,0100011526,6, `cap` 0.6.3,01M767RX4AACM4AZEHX8XXG1E3 → 0.7.0,01M9P3CMTHE5H1KYPCR1GTNBZ6, `cc-switch` 4.0.53 → 4.0.54, `clamshell` 2.2.2,255 → 2.2.3,256, `clickhouse` 26.11.18.10-stable → 26.11.19.9-stable, `codexbar` 0.86.0 → 0.87.0, `copilot-cli@prerelease` 1.0.126-2 → 1.0.126-3, `dayflow` 2.9.10 → 2.9.11, `dbx` 0.6.79 → 0.6.80, `default-folder-x` 6.3.4 → 6.3.5, `diri` 2.0.3 → 2.0.6, `displaybuddy` 3.9.9 → 3.10.0, `diversion` 1.6.1782 → 1.6.1831, `dockside` 2.9.45 → 2.9.46, `doubao` 2.39.20 → 2.39.22, `element@nightly` 2026121201 → 2026121301, `emacs-app@nightly` 2026-12-12_00-09-17,7911dd08041c7291db4eff3d9465b27fe158ac62 → 2026-12-13_00-09-19,ab5082fa325372b27f19c04536fd719b2fc3ed25 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-13T08:41:02Z
 
 - **Registered 7 formulae**: `dogwood`, `effectcraft-cli`, `figcraft-cli`, `lux-cli`, `sleepytoken`, `soundcraft-cli`, `zensical`
