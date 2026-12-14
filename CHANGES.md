@@ -2,6 +2,16 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-14T21:01:51Z
+
+- **Registered 1 formulae**: `cadcraft-cli`
+- Updated 121 formulae: `ahoy` 3.0.2 → 3.1.0, `aider` 0.86.2 → 0.86.2_1, `aliyun-cli` 3.6.3 → 3.6.4, `baguette` 0.5.9 → 0.6.0, `balena-cli` 26.3.0 → 26.3.1, `behaviortree.cpp` 4.11.1 → 4.11.2, `bitbucket-cli` 0.42.5 → 0.42.6, `buildkite` 3.75.0 → 3.77.0, `checkov` 3.4.14_1 → 3.4.15, `claude-code-templates` 1.33.1 → 1.34.2, `cliproxyapi` 8.1.23 → 8.1.25, `cmus` 2.13.0 → 2.13.1, `collectd` 6.1.11 → 6.2.0, `cookcli` 0.42.0 → 0.43.0, `copa` 0.15.0 → 0.15.1, `croc` 11.7.2 → 11.7.3, `dagu` 2.28.1 → 2.29.1, `dbx-cli` 0.4.151 → 0.4.152, `docker-machine` 0.16.2-gitlab.70 → 0.16.2-gitlab.71, `doctl` 2.17.0 → 2.18.0, `doggo` 1.4.2 → 1.5.0, `edencommon` 2026.12.07.00 → 2026.12.14.00, `edgevpn` 0.37.7 → 0.37.8, `enzyme` 0.0.314 → 0.0.315, `erlang-language-platform` 2026-11-30 → 2026-12-14 …
+- **Registered 4 casks**: `dante-virtual-soundcard`, `dawn`, `enviouswispr`, `meta-quest-virtual-display`
+- **De-registered 1 casks**: `meta-quest-remote-desktop`
+- Updated 224 casks: `adobe-creative-cloud` 6.11.0.478.6 → 6.11.1.1.9, `agentiloop-agent` 1.1.103.303 → 1.1.108.308, `airbuddy` 3.1,1055 → 3.2,1133, `airbuild` 1.8.4.4 → 1.8.4.11, `akuity` 0.34.0-rl.1.0.20261208092031-8cc038844735 → 0.34.0-rl.1.0.20261214061507-b8acde47c7a9, `alfred@prerelease` 6.0.6,3247 → 6.0.7,3248, `alma` 0.4.2642 → 0.4.2687, `amie` 261210.0.0 → 261214.0.0, `amore` 0.1,56 → 0.1,57, `anarlog` 2.0.15 → 2.0.16, `anka-build-cloud-controller` 1.52.2-4c2e03d0 → 1.52.3-5a9d8d20, `anka-build-cloud-registry` 1.52.2-4c2e03d0 → 1.52.3-5a9d8d20, `anytype@alpha` 0.57.13-beta → 0.57.14-beta, `anytype@beta` 0.57.13-beta → 0.57.14-beta, `apache-couchdb` 3.5.4-1 → 3.5.4-2, `banktivity` 10.2.2,440 → 10.3.0,447, `bettermacwidgets` 2.29.0 → 2.30.0, `bettertouchtool` 6.1232,2026121002 → 6.1234,2026121401, `bettertouchtool@alpha` 6.1232,2026121002 → 6.1234,2026121401, `bibigpt` 4.875.0 → 4.877.0, `bing-wallpaper` 2.0.31.0,48cd582b-e416-443f-896e-2fbb9ea511cb → 2.0.42.0,da92d490-3bb2-48ca-b4d2-e233ad1af2c9, `biscotti` 1.0.0 → 1.2.0, `bitbox` 4.53.0 → 4.53.2, `bitmuse` 1.6.15 → 1.6.16, `blocs` 7.0.2 → 7.0.3 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-14T03:49:39Z
 
 - **Registered 3 formulae**: `acryl`, `google-colab-cli`, `rungvx`
