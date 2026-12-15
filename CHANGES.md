@@ -2,6 +2,15 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-15T19:37:42Z
+
+- Updated 186 formulae: `acryl` 0.4.1 → 0.4.2, `agent-browser` 0.45.0 → 0.45.1, `aicommit2` 2.17.0 → 2.17.1, `aliyun-cli` 3.6.4 → 3.6.5, `alloydb-auth-proxy` 1.18.0 → 1.19.0, `apko` 1.5.15 → 1.5.17, `apm` 0.40.1 → 0.40.3, `armadillo` 15.8.0 → 15.8.1, `asc` 7.18.2 → 7.18.3, `aube` 2.11.3 → 2.12.0, `aws-sdk-cpp` 1.11.949_1 → 1.11.950, `awscli` 2.43.7_1 → 2.44.0, `badread` 0.5.0 → 0.6.0, `bazel-diff` 83.0.0 → 84.0.0, `beads_viewer` 0.29.1 → 0.30.0, `byobu` 7.24 → 7.25, `calm-cli` 1.74.4 → 1.75.0, `cargo-nextest` 0.9.152 → 0.9.154, `cdk8s` 2.207.93 → 2.207.94, `chainloop-cli` 1.141.2 → 1.142.0, `clang-format` 23.1.7 → 23.1.8, `cliproxyapi` 8.1.25 → 8.1.27, `code-cli` 1.150.0 → 1.151.0, `codec2` 1.2.0 → 1.3.0, `collectd` 6.2.0 → 6.3.0 …
+- **Registered 8 casks**: `auracle-x`, `chatterfly`, `decimator-ucp`, `enttec-emu`, `font-nerdwand-mono`, `ntfstool-pro`, `tally-arbiter`, `tavotto`
+- **De-registered 1 casks**: `ntfstool`
+- Updated 274 casks: `agentsview` 0.51.0 → 0.52.0, `airi` 0.16.1 → 0.16.2, `akuity` 0.34.0-rl.1.0.20261214061507-b8acde47c7a9 → 0.34.0-rl.1.0.20261215070345-cca540cf9ed5, `alma` 0.4.2687 → 0.4.2745, `almighty` 2.14.5 → 2.14.6, `alt-tab` 11.11.0 → 11.12.0, `amadeus-pro` 3.0.4 → 3.0.5, `amp-app` 1.0,1640 → 1.0,1660, `anarlog` 2.0.16 → 2.0.17, `android-studio-preview@beta` 2026.2.3.5,rabbit3-rc2 → 2026.3.1.7,stingray1-rc1, `antigravity` 2.40.0,5902526466359296 → 2.41.1,6030960702128128, `antigravity-cli` 1.5.30,6546581994995712 → 1.5.31,6688508300099584, `artcraft-launcher` 0.20.9 → 0.21.0, `astropad-studio` 5.5.3,5019 → 5.5.4,5046, `athas` 0.21.2 → 0.21.3, `audius` 1.5.187 → 1.5.188, `basecamp` 5.2.5 → 5.2.6, `bettertouchtool` 6.1234,2026121401 → 6.1235,2026121402, `bibigpt` 4.877.0 → 4.879.0, `bitmuse` 1.6.16 → 1.6.17, `blankie` 2.1.0 → 2.2.0, `bloopemail` 1.7.93 → 1.7.98, `box-drive` 2.56.271 → 2.56.281, `bramble` 0.26.1 → 0.27.0, `brave-browser@beta` 1.102.66.0,202.66 → 1.102.69.0,202.69 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-14T21:01:51Z
 
 - **Registered 1 formulae**: `cadcraft-cli`
