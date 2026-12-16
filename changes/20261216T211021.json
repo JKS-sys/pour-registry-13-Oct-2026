@@ -1,0 +1,1726 @@
+{
+ "synced_at": "2026-12-16T21:10:21Z",
+ "casks": {
+  "added": [
+   "backglow",
+   "editroom"
+  ],
+  "removed": [],
+  "updated": [
+   {
+    "from": "8.12.50-18.BETA",
+    "name": "1password@beta",
+    "to": "8.12.50-23.BETA"
+   },
+   {
+    "from": "12.36",
+    "name": "a-better-finder-rename",
+    "to": "12.37"
+   },
+   {
+    "from": "2.12.0.1177",
+    "name": "adguard-vpn@nightly",
+    "to": "2.12.0.1179"
+   },
+   {
+    "from": "2.21.0.2644",
+    "name": "adguard@nightly",
+    "to": "2.21.0.2648"
+   },
+   {
+    "from": "51.5.1.2",
+    "name": "adobe-air",
+    "to": "51.5.1.3"
+   },
+   {
+    "from": "3.3.3,5004",
+    "name": "affinity",
+    "to": "3.3.4,5118"
+   },
+   {
+    "from": "1.8.4.11",
+    "name": "airbuild",
+    "to": "1.8.5.3"
+   },
+   {
+    "from": "2.0.17",
+    "name": "anarlog",
+    "to": "2.0.18"
+   },
+   {
+    "from": "1.5.31,6688508300099584",
+    "name": "antigravity-cli",
+    "to": "1.5.32,6473668667244544"
+   },
+   {
+    "from": "1.7.6",
+    "name": "autoclip",
+    "to": "1.7.7"
+   },
+   {
+    "from": "3.0.1,9900",
+    "name": "backdrop",
+    "to": "3.1,9901"
+   },
+   {
+    "from": "9.5.1,9841",
+    "name": "banking-4",
+    "to": "9.5.1,9846"
+   },
+   {
+    "from": "1.13.0",
+    "name": "bazecor",
+    "to": "1.14.0"
+   },
+   {
+    "from": "2.2.13",
+    "name": "biscuit",
+    "to": "2.2.14"
+   },
+   {
+    "from": "1.6.17",
+    "name": "bitmuse",
+    "to": "1.6.19"
+   },
+   {
+    "from": "1.7.99",
+    "name": "bloopemail",
+    "to": "1.8.2"
+   },
+   {
+    "from": "1.101.63.0,201.63",
+    "name": "brave-browser",
+    "to": "1.101.66.0,201.66"
+   },
+   {
+    "from": "1.103.41.0,203.41",
+    "name": "brave-browser@nightly",
+    "to": "1.103.45.0,203.45"
+   },
+   {
+    "from": "1.103.41.0,203.41",
+    "name": "brave-origin@nightly",
+    "to": "1.103.45.0,203.45"
+   },
+   {
+    "from": "2026.12.3",
+    "name": "burp-suite",
+    "to": "2026.12.4"
+   },
+   {
+    "from": "2.0.2",
+    "name": "bytemail",
+    "to": "2.0.3"
+   },
+   {
+    "from": "0.7.0,01M9P3CMTHE5H1KYPCR1GTNBZ6",
+    "name": "cap",
+    "to": "0.7.1,01M9QZT5708FF35KMFS34QKJ8V"
+   },
+   {
+    "from": "1.45",
+    "name": "charmstone",
+    "to": "1.46"
+   },
+   {
+    "from": "26.1212.41730",
+    "name": "chatgpt",
+    "to": "26.1212.42035"
+   },
+   {
+    "from": "1.8.1",
+    "name": "clarify",
+    "to": "1.8.2"
+   },
+   {
+    "from": "1.261214,49429826181",
+    "name": "claude-duet",
+    "to": "1.261215,49672503812"
+   },
+   {
+    "from": "0.5.39",
+    "name": "claudebar",
+    "to": "0.5.40"
+   },
+   {
+    "from": "5.7.5,50705.0.2612010949",
+    "name": "cleanmymac",
+    "to": "5.7.7,50707.0.2612152006"
+   },
+   {
+    "from": "26.11.21.36-stable",
+    "name": "clickhouse",
+    "to": "26.11.22.26-stable"
+   },
+   {
+    "from": "0.0.51",
+    "name": "cline-app",
+    "to": "0.0.52"
+   },
+   {
+    "from": "0.65.2.2",
+    "name": "cmux",
+    "to": "2.0.0"
+   },
+   {
+    "from": "4064,89cc6f772",
+    "name": "cog-app",
+    "to": "4070,7832e7303"
+   },
+   {
+    "from": "1.0.127",
+    "name": "copilot-cli",
+    "to": "1.0.128"
+   },
+   {
+    "from": "1.0.128-0",
+    "name": "copilot-cli@prerelease",
+    "to": "1.0.128-2"
+   },
+   {
+    "from": "2026.5.3",
+    "name": "cotypist",
+    "to": "2026.6"
+   },
+   {
+    "from": "0.16.3",
+    "name": "craft-agents",
+    "to": "0.16.4"
+   },
+   {
+    "from": "1.330.1-44697",
+    "name": "curseforge",
+    "to": "1.341.0-45244"
+   },
+   {
+    "from": "2.0",
+    "name": "customshortcuts",
+    "to": "2.0.1"
+   },
+   {
+    "from": "7.86.1-1",
+    "name": "datadog-agent",
+    "to": "7.86.2-1"
+   },
+   {
+    "from": "0.2.0.556",
+    "name": "dawn",
+    "to": "0.2.0.558"
+   },
+   {
+    "from": "0.3.0-rc.2",
+    "name": "deepseek-harness",
+    "to": "0.3.0-rc.3"
+   },
+   {
+    "from": "6.4.0",
+    "name": "desktime",
+    "to": "6.5.1"
+   },
+   {
+    "from": "3.0",
+    "name": "dictionaries",
+    "to": "3.1"
+   },
+   {
+    "from": "9.0.15,60835758",
+    "name": "dingtalk",
+    "to": "9.0.18,61061623"
+   },
+   {
+    "from": "1.6.1893",
+    "name": "diversion",
+    "to": "1.6.1912"
+   },
+   {
+    "from": "5.0.14",
+    "name": "djstudio",
+    "to": "5.0.15"
+   },
+   {
+    "from": "5.0.14-beta.4",
+    "name": "djstudio@next",
+    "to": "5.5.0-beta.0"
+   },
+   {
+    "from": "0.36.0",
+    "name": "donut",
+    "to": "0.38.0"
+   },
+   {
+    "from": "4.13.8,5321",
+    "name": "downie",
+    "to": "4.13.9,5325"
+   },
+   {
+    "from": "3.7.2",
+    "name": "dropdmg",
+    "to": "3.7.3"
+   },
+   {
+    "from": "1.9.22",
+    "name": "eaglefiler",
+    "to": "1.9.23"
+   },
+   {
+    "from": "2.28.1",
+    "name": "easydict",
+    "to": "2.29.0"
+   },
+   {
+    "from": "2.0.1",
+    "name": "elasticvue",
+    "to": "2.0.2"
+   },
+   {
+    "from": "6.5.8",
+    "name": "electerm",
+    "to": "6.6.6"
+   },
+   {
+    "from": "2026121501",
+    "name": "element@nightly",
+    "to": "2026121601"
+   },
+   {
+    "from": "0.1.18",
+    "name": "ellipsus",
+    "to": "0.1.19"
+   },
+   {
+    "from": "2.10.0",
+    "name": "expo-orbit",
+    "to": "2.10.1"
+   },
+   {
+    "from": "1.34.0",
+    "name": "factory",
+    "to": "1.35.0"
+   },
+   {
+    "from": "0.20.0",
+    "name": "figcraft",
+    "to": "0.21.0"
+   },
+   {
+    "from": "2.5.4",
+    "name": "filo",
+    "to": "2.5.5"
+   },
+   {
+    "from": "163.0b4",
+    "name": "firefox@beta",
+    "to": "163.0b5"
+   },
+   {
+    "from": "163.0b4",
+    "name": "firefox@developer-edition",
+    "to": "163.0b5"
+   },
+   {
+    "from": "164.0a1,2026-12-15-21-10-48",
+    "name": "firefox@nightly",
+    "to": "164.0a1,2026-12-16-09-52-57"
+   },
+   {
+    "from": "1.6.14",
+    "name": "fluidvoice",
+    "to": "1.6.15"
+   },
+   {
+    "from": "7.2.66",
+    "name": "flutterflow",
+    "to": "7.2.67"
+   },
+   {
+    "from": "1.92.0",
+    "name": "font-lucide",
+    "to": "1.93.0"
+   },
+   {
+    "from": "16.0.0.3090",
+    "name": "fontcreator",
+    "to": "16.0.0.3091"
+   },
+   {
+    "from": "1.16.8",
+    "name": "fore-studio-vitals",
+    "to": "1.16.10"
+   },
+   {
+    "from": "4.7.8",
+    "name": "forklift",
+    "to": "4.7.9"
+   },
+   {
+    "from": "3.5.5e",
+    "name": "free42-binary",
+    "to": "3.5.5f"
+   },
+   {
+    "from": "3.5.5e",
+    "name": "free42-decimal",
+    "to": "3.5.5f"
+   },
+   {
+    "from": "2.2.0-0-nightly-2026-12-15",
+    "name": "freelens@nightly",
+    "to": "2.2.0-0-nightly-2026-12-16"
+   },
+   {
+    "from": "0.16.73",
+    "name": "freellmapi",
+    "to": "0.16.74"
+   },
+   {
+    "from": "1.6.8",
+    "name": "freeshow@beta",
+    "to": "1.6.9-beta.1"
+   },
+   {
+    "from": "4.0.0-0f104a18",
+    "name": "github",
+    "to": "4.0.1-53be01da"
+   },
+   {
+    "from": "160.0.8195.19",
+    "name": "google-chrome@beta",
+    "to": "161.0.8219.4"
+   },
+   {
+    "from": "2.2.5",
+    "name": "gpgfrontend",
+    "to": "2.2.6"
+   },
+   {
+    "from": "10.1.0.36",
+    "name": "grandtotal",
+    "to": "10.1.0.41"
+   },
+   {
+    "from": "7.934.3",
+    "name": "granola",
+    "to": "7.934.4"
+   },
+   {
+    "from": "1.0.4,rc.5",
+    "name": "hermes-desktop",
+    "to": "1.0.5,rc.1"
+   },
+   {
+    "from": "3.1.2,701",
+    "name": "hora-calendar",
+    "to": "3.1.3,707"
+   },
+   {
+    "from": "1759,2aa0f90ed",
+    "name": "hyperframes",
+    "to": "1779,359a2ec11"
+   },
+   {
+    "from": "1.59",
+    "name": "hyperkey",
+    "to": "1.60"
+   },
+   {
+    "from": "4.0.1.3,121326",
+    "name": "idrive",
+    "to": "4.0.1.4,121626"
+   },
+   {
+    "from": "1.4.21",
+    "name": "incident-io",
+    "to": "1.4.22"
+   },
+   {
+    "from": "3_7_20261215",
+    "name": "iterm2@nightly",
+    "to": "3_7_20261216"
+   },
+   {
+    "from": "2.43,2026111021",
+    "name": "jami",
+    "to": "2.43,2026121610"
+   },
+   {
+    "from": "4.27.2",
+    "name": "keet",
+    "to": "4.28.0"
+   },
+   {
+    "from": "0.1.72",
+    "name": "kettu",
+    "to": "0.1.78"
+   },
+   {
+    "from": "2026.50.2",
+    "name": "ladybird",
+    "to": "2026.51.0"
+   },
+   {
+    "from": "1.1.9",
+    "name": "langdock",
+    "to": "1.1.10"
+   },
+   {
+    "from": "0.30.1",
+    "name": "lattice",
+    "to": "0.31.0"
+   },
+   {
+    "from": "1.6.4",
+    "name": "launchie",
+    "to": "1.6.6"
+   },
+   {
+    "from": "2026.50.10",
+    "name": "lemonade-server",
+    "to": "2026.51.5"
+   },
+   {
+    "from": "1.12.10",
+    "name": "lexicon-dj",
+    "to": "1.12.11"
+   },
+   {
+    "from": "6.2",
+    "name": "lightkey",
+    "to": "6.2.1"
+   },
+   {
+    "from": "2025.12,6200",
+    "name": "linguax",
+    "to": "2025.12,6201"
+   },
+   {
+    "from": "0.19.12",
+    "name": "livebook",
+    "to": "0.19.13"
+   },
+   {
+    "from": "18.2.2",
+    "name": "macpilot",
+    "to": "18.2.5"
+   },
+   {
+    "from": "0.66.1",
+    "name": "maestri",
+    "to": "0.66.2"
+   },
+   {
+    "from": "0.9.3",
+    "name": "mailx",
+    "to": "0.9.4"
+   },
+   {
+    "from": "1.2.11",
+    "name": "manus-cue",
+    "to": "1.2.12"
+   },
+   {
+    "from": "1.0.484",
+    "name": "mathcha-notebook",
+    "to": "1.0.485"
+   },
+   {
+    "from": "6.4.2",
+    "name": "mattermost",
+    "to": "6.4.3"
+   },
+   {
+    "from": "26.11.2",
+    "name": "mend",
+    "to": "26.11.2-hf1"
+   },
+   {
+    "from": "5.1.3",
+    "name": "meteorologist",
+    "to": "5.1.4"
+   },
+   {
+    "from": "161.0.4467.0,1bb5e7b6-4378-4e1e-adb5-afaade43d102",
+    "name": "microsoft-edge@canary",
+    "to": "161.0.4468.0,6702b315-99cb-4816-a5fe-d2d549a576ee"
+   },
+   {
+    "from": "161.0.4451.0,e1422230-fdf8-4ba4-a312-1c6c04d591d0",
+    "name": "microsoft-edge@dev",
+    "to": "161.0.4465.0,c9043eed-b31e-40cb-93d4-ebb4c58dc351"
+   },
+   {
+    "from": "1.15",
+    "name": "middle",
+    "to": "1.16"
+   },
+   {
+    "from": "2026.12.500",
+    "name": "mindroom",
+    "to": "2026.12.520"
+   },
+   {
+    "from": "0.11.213",
+    "name": "miro",
+    "to": "0.11.215"
+   },
+   {
+    "from": "1.9.0",
+    "name": "mistral-vibe-app",
+    "to": "1.12.0"
+   },
+   {
+    "from": "1.54.0",
+    "name": "mongodb-compass",
+    "to": "1.54.1"
+   },
+   {
+    "from": "1.54.0",
+    "name": "mongodb-compass-isolated-edition",
+    "to": "1.54.1"
+   },
+   {
+    "from": "1.54.0",
+    "name": "mongodb-compass-readonly",
+    "to": "1.54.1"
+   },
+   {
+    "from": "1.54.0-beta.0",
+    "name": "mongodb-compass@beta",
+    "to": "1.54.1-beta.0"
+   },
+   {
+    "from": "0.4.82",
+    "name": "motty",
+    "to": "0.4.86"
+   },
+   {
+    "from": "1.4.6375",
+    "name": "nessie-app",
+    "to": "1.4.6436"
+   },
+   {
+    "from": "0.10.17",
+    "name": "nod",
+    "to": "0.11.0"
+   },
+   {
+    "from": "8.2.1",
+    "name": "numara",
+    "to": "8.2.2"
+   },
+   {
+    "from": "2.0.91.128",
+    "name": "nvidia-geforce-now",
+    "to": "2.0.91.130"
+   },
+   {
+    "from": "6.3.1",
+    "name": "omnioutliner",
+    "to": "6.4.1"
+   },
+   {
+    "from": "5.1.3",
+    "name": "onyx",
+    "to": "5.1.4"
+   },
+   {
+    "from": "2.10.1",
+    "name": "openchamber",
+    "to": "2.10.2"
+   },
+   {
+    "from": "2026.12.12",
+    "name": "openclaw",
+    "to": "2026.12.13"
+   },
+   {
+    "from": "1.36.0",
+    "name": "opendisplay",
+    "to": "1.37.1"
+   },
+   {
+    "from": "1.36.0",
+    "name": "opendisplay-receiver",
+    "to": "1.37.1"
+   },
+   {
+    "from": "1.0.385",
+    "name": "openframe-console",
+    "to": "1.0.398"
+   },
+   {
+    "from": "142.0.6098.32",
+    "name": "opera",
+    "to": "142.0.6098.45"
+   },
+   {
+    "from": "1.1.4,153",
+    "name": "orion",
+    "to": "1.1.5,154"
+   },
+   {
+    "from": "0.6.0",
+    "name": "osmates",
+    "to": "0.7.0"
+   },
+   {
+    "from": "7.25.7",
+    "name": "owlocr",
+    "to": "7.25.9"
+   },
+   {
+    "from": "2.5.3",
+    "name": "oxideterm",
+    "to": "2.5.4"
+   },
+   {
+    "from": "4.2.1",
+    "name": "p2p-kiwi",
+    "to": "4.2.3"
+   },
+   {
+    "from": "0.5.19,261113wtgdq1unn",
+    "name": "paper-design",
+    "to": "0.5.20,261216k8c31fnyo"
+   },
+   {
+    "from": "2.0.17",
+    "name": "paradev",
+    "to": "2.0.19"
+   },
+   {
+    "from": "0.5.6",
+    "name": "passenger-ide",
+    "to": "0.5.7"
+   },
+   {
+    "from": "3.7.13",
+    "name": "phtv",
+    "to": "3.7.16"
+   },
+   {
+    "from": "2.158.0,stable.1,8767596",
+    "name": "pitch",
+    "to": "2.158.0,stable.2,8772963"
+   },
+   {
+    "from": "4.50.20",
+    "name": "plexamp",
+    "to": "4.75.0"
+   },
+   {
+    "from": "1.5.5e",
+    "name": "plus42-binary",
+    "to": "1.5.5f"
+   },
+   {
+    "from": "1.5.5e",
+    "name": "plus42-decimal",
+    "to": "1.5.5f"
+   },
+   {
+    "from": "2.3.5,9817",
+    "name": "postico",
+    "to": "2.3.6,9828"
+   },
+   {
+    "from": "12.41.1",
+    "name": "postman",
+    "to": "12.41.2"
+   },
+   {
+    "from": "1.99.0",
+    "name": "postman-cli",
+    "to": "1.102.0"
+   },
+   {
+    "from": "3.5.2",
+    "name": "powerphotos",
+    "to": "3.6"
+   },
+   {
+    "from": "2.1.0",
+    "name": "pruneo",
+    "to": "2.1.2"
+   },
+   {
+    "from": "3.0.0-alpha15",
+    "name": "prusaslicer@preview",
+    "to": "3.0.0-beta1"
+   },
+   {
+    "from": "8.3.0,028",
+    "name": "qobuz",
+    "to": "8.4.0,027"
+   },
+   {
+    "from": "2.0.8",
+    "name": "raven-reader",
+    "to": "2.0.9"
+   },
+   {
+    "from": "4.0.2",
+    "name": "ray",
+    "to": "4.0.3"
+   },
+   {
+    "from": "3.8.15",
+    "name": "rcmd",
+    "to": "3.9.0"
+   },
+   {
+    "from": "3.33.3.141967",
+    "name": "readdle-spark",
+    "to": "3.34.0.142143"
+   },
+   {
+    "from": "0.1.3780",
+    "name": "reader",
+    "to": "0.1.3783"
+   },
+   {
+    "from": "2.0.5",
+    "name": "rectangle",
+    "to": "2.0.6"
+   },
+   {
+    "from": "26.6.29",
+    "name": "requestly",
+    "to": "26.12.16"
+   },
+   {
+    "from": "1.0.0,2275",
+    "name": "rex-app",
+    "to": "1.0.1,2429"
+   },
+   {
+    "from": "1.0.1,2422",
+    "name": "rex-app@snapshot",
+    "to": "1.0.2,2435"
+   },
+   {
+    "from": "1.36.0",
+    "name": "riverside-studio",
+    "to": "1.37.0"
+   },
+   {
+    "from": "1.9.10",
+    "name": "saega",
+    "to": "1.9.11"
+   },
+   {
+    "from": "0.61.1520",
+    "name": "scape",
+    "to": "0.61.1682"
+   },
+   {
+    "from": "3.2.0,754",
+    "name": "screenkite",
+    "to": "3.3.0,755"
+   },
+   {
+    "from": "10.12",
+    "name": "segger-jlink",
+    "to": "10.14"
+   },
+   {
+    "from": "4.2.3",
+    "name": "serial-studio",
+    "to": "4.2.4"
+   },
+   {
+    "from": "1.0.2072",
+    "name": "server-box",
+    "to": "1.0.2129"
+   },
+   {
+    "from": "1.4.2",
+    "name": "sidequest",
+    "to": "1.5.0"
+   },
+   {
+    "from": "5.0.556.001_M6R",
+    "name": "silhouette-studio",
+    "to": "5.0.574.001_M6R"
+   },
+   {
+    "from": "2.3.3",
+    "name": "snapzy",
+    "to": "2.3.4"
+   },
+   {
+    "from": "1.236.0,414",
+    "name": "sozoro",
+    "to": "1.237.0,415"
+   },
+   {
+    "from": "3.3.2",
+    "name": "spamsieve",
+    "to": "3.3.3"
+   },
+   {
+    "from": "1.8.1",
+    "name": "spencer",
+    "to": "1.8.2"
+   },
+   {
+    "from": "3.8.6.3",
+    "name": "splashtop-streamer",
+    "to": "3.8.6.6"
+   },
+   {
+    "from": "4.0.6,1132",
+    "name": "squash",
+    "to": "4.0.7,1133"
+   },
+   {
+    "from": "1.12.0",
+    "name": "status-trio",
+    "to": "1.13.0"
+   },
+   {
+    "from": "3.5.24,261211q7lihfl6l",
+    "name": "sunsama",
+    "to": "3.5.25,26121642u696a1c"
+   },
+   {
+    "from": "4.31.1,4707",
+    "name": "surfshark",
+    "to": "4.32.0,4801"
+   },
+   {
+    "from": "0.1.17-nightly.20261216.6303",
+    "name": "t3-code@nightly",
+    "to": "0.1.17-nightly.20261216.6329"
+   },
+   {
+    "from": "0.36.0",
+    "name": "tabularis",
+    "to": "0.37.0"
+   },
+   {
+    "from": "0.35.1-3,20261210-ae05e33",
+    "name": "tabularis@nightly",
+    "to": "0.37.1-1,20261216-4d81211"
+   },
+   {
+    "from": "1.0.0",
+    "name": "tavotto",
+    "to": "1.0.1"
+   },
+   {
+    "from": "15.84.8",
+    "name": "teamviewer",
+    "to": "15.85.3"
+   },
+   {
+    "from": "0.7.0",
+    "name": "telari",
+    "to": "0.7.1"
+   },
+   {
+    "from": "13.5.0,283817",
+    "name": "telegram@beta",
+    "to": "13.5.0,283824"
+   },
+   {
+    "from": "8.6,908.6.999",
+    "name": "textexpander",
+    "to": "8.7,908.7.999"
+   },
+   {
+    "from": "1.62.0,93607",
+    "name": "thebrowsercompany-dia",
+    "to": "1.62.1,93741"
+   },
+   {
+    "from": "163.0b3",
+    "name": "thunderbird@beta",
+    "to": "163.0b4"
+   },
+   {
+    "from": "164.0a1,2026-12-15-10-15-08",
+    "name": "thunderbird@daily",
+    "to": "164.0a1,2026-12-16-10-53-32"
+   },
+   {
+    "from": "2.48.0",
+    "name": "tidal",
+    "to": "2.49.0"
+   },
+   {
+    "from": "9.30.9",
+    "name": "tiger-trade",
+    "to": "9.31.3"
+   },
+   {
+    "from": "1.4.0",
+    "name": "tikz-editor",
+    "to": "1.4.1"
+   },
+   {
+    "from": "3.0.488",
+    "name": "tldv",
+    "to": "3.0.500"
+   },
+   {
+    "from": "0.44.0",
+    "name": "toolhive-studio",
+    "to": "0.44.1"
+   },
+   {
+    "from": "2.3.118016",
+    "name": "trae-cn",
+    "to": "2.3.118797"
+   },
+   {
+    "from": "26.11.2",
+    "name": "trezor-suite",
+    "to": "26.12.1"
+   },
+   {
+    "from": "10.1beta06,6640",
+    "name": "tunnelblick@beta",
+    "to": "10.1beta07,6650"
+   },
+   {
+    "from": "4.0.2,2026-12-15,e4834d15cd",
+    "name": "tuple",
+    "to": "4.0.3,2026-12-16,823976468d"
+   },
+   {
+    "from": "2.54.0",
+    "name": "ulaa",
+    "to": "2.54.1"
+   },
+   {
+    "from": "2.5.1,2",
+    "name": "uniclipboard",
+    "to": "2.5.2,1"
+   },
+   {
+    "from": "0.25.3",
+    "name": "vectorcraft",
+    "to": "0.26.0"
+   },
+   {
+    "from": "1.0.59",
+    "name": "vibe-island",
+    "to": "1.0.60"
+   },
+   {
+    "from": "0.31.1",
+    "name": "vicinae",
+    "to": "0.31.2"
+   },
+   {
+    "from": "2.3,451",
+    "name": "virtualbuddy@beta",
+    "to": "2.3,454"
+   },
+   {
+    "from": "18.1,20261101",
+    "name": "visual-paradigm",
+    "to": "18.1,20261213"
+   },
+   {
+    "from": "18.1,20261101",
+    "name": "visual-paradigm-ce",
+    "to": "18.1,20261213"
+   },
+   {
+    "from": "1.152.0-insider,1797361668021,f264d4e47f8fb017364ec6a1d0ec07d2b72f60fd",
+    "name": "visual-studio-code@insiders",
+    "to": "1.152.0-insider,1797440670188,86f21e2bcda198a999fc22383ce0ad879b07342e"
+   },
+   {
+    "from": "2.2.3",
+    "name": "visualdiffer",
+    "to": "2.2.4"
+   },
+   {
+    "from": "8.3.4191.57",
+    "name": "vivaldi",
+    "to": "8.3.4191.59"
+   },
+   {
+    "from": "8.4.4254.33",
+    "name": "vivaldi@snapshot",
+    "to": "8.4.4255.4"
+   },
+   {
+    "from": "27.1.14",
+    "name": "whatsapp",
+    "to": "27.1.19"
+   },
+   {
+    "from": "2.6.21",
+    "name": "willow-voice",
+    "to": "2.7.0"
+   },
+   {
+    "from": "1.6.1850",
+    "name": "wispr-flow",
+    "to": "1.6.1865"
+   },
+   {
+    "from": "2.6.0,28482",
+    "name": "wordpress-studio",
+    "to": "2.7.0,29149"
+   },
+   {
+    "from": "4.2",
+    "name": "xdeck",
+    "to": "4.3"
+   },
+   {
+    "from": "10.5.1.261113516",
+    "name": "yacreader",
+    "to": "10.6.0.261216547"
+   },
+   {
+    "from": "3.9.3,10846",
+    "name": "yandextelemost",
+    "to": "3.10.2,10858"
+   },
+   {
+    "from": "0.3.120",
+    "name": "yogurt",
+    "to": "0.3.121"
+   },
+   {
+    "from": "1.32.0",
+    "name": "zed",
+    "to": "1.33.0"
+   },
+   {
+    "from": "0.32.3",
+    "name": "zed-delta",
+    "to": "0.33.0"
+   },
+   {
+    "from": "1.33.0",
+    "name": "zed@preview",
+    "to": "1.34.0"
+   },
+   {
+    "from": "11.0-beta.12,e40f799ee",
+    "name": "zotero@beta",
+    "to": "11.0-beta.13,ef6c373e3"
+   }
+  ]
+ },
+ "formulae": {
+  "added": [
+   "cgreen",
+   "taxonkit"
+  ],
+  "removed": [],
+  "updated": [
+   {
+    "from": "2.17.1",
+    "name": "aicommit2",
+    "to": "2.17.2"
+   },
+   {
+    "from": "3.0.0",
+    "name": "apache-opennlp",
+    "to": "3.0.1"
+   },
+   {
+    "from": "0.40.3",
+    "name": "apm",
+    "to": "0.41.0"
+   },
+   {
+    "from": "7.18.3",
+    "name": "asc",
+    "to": "7.19.0"
+   },
+   {
+    "from": "0.19.2",
+    "name": "asccli",
+    "to": "0.19.3"
+   },
+   {
+    "from": "1.92.0",
+    "name": "autobrr",
+    "to": "1.93.0"
+   },
+   {
+    "from": "1.11.950",
+    "name": "aws-sdk-cpp",
+    "to": "1.11.951"
+   },
+   {
+    "from": "1.40.2",
+    "name": "azure-dev",
+    "to": "1.41.0"
+   },
+   {
+    "from": "8.1.7",
+    "name": "babel",
+    "to": "8.1.8"
+   },
+   {
+    "from": "1.10.1",
+    "name": "betterleaks",
+    "to": "2.0.2"
+   },
+   {
+    "from": "9.20.31",
+    "name": "bind",
+    "to": "9.20.32"
+   },
+   {
+    "from": "3.1.0",
+    "name": "cadical",
+    "to": "3.1.1"
+   },
+   {
+    "from": "5.2.0",
+    "name": "cassandra-reaper",
+    "to": "5.2.1"
+   },
+   {
+    "from": "2.207.94",
+    "name": "cdk8s",
+    "to": "2.207.95"
+   },
+   {
+    "from": "1.142.0",
+    "name": "chainloop-cli",
+    "to": "1.142.1"
+   },
+   {
+    "from": "14.4.1",
+    "name": "citus",
+    "to": "15.0.0"
+   },
+   {
+    "from": "1.6.0.20261116",
+    "name": "clickhouse-odbc",
+    "to": "1.7.0"
+   },
+   {
+    "from": "8.1.27",
+    "name": "cliproxyapi",
+    "to": "8.1.28"
+   },
+   {
+    "from": "2.15.0",
+    "name": "codex-acp",
+    "to": "2.16.0"
+   },
+   {
+    "from": "4.0.19",
+    "name": "contentful-cli",
+    "to": "4.0.20"
+   },
+   {
+    "from": "26.06.10",
+    "name": "core-lightning",
+    "to": "26.12"
+   },
+   {
+    "from": "1.37.0",
+    "name": "cri-tools",
+    "to": "1.38.0"
+   },
+   {
+    "from": "11.7.3",
+    "name": "croc",
+    "to": "11.7.4"
+   },
+   {
+    "from": "0.18.0",
+    "name": "cue",
+    "to": "0.18.1"
+   },
+   {
+    "from": "0.1.38",
+    "name": "cx",
+    "to": "0.1.39"
+   },
+   {
+    "from": "2.29.4",
+    "name": "dagu",
+    "to": "2.30.1"
+   },
+   {
+    "from": "26.12.9",
+    "name": "dezoomify-cli",
+    "to": "26.12.16"
+   },
+   {
+    "from": "0.16.0",
+    "name": "dockerize",
+    "to": "0.17.0"
+   },
+   {
+    "from": "3.67.1_22",
+    "name": "dvc",
+    "to": "3.67.1_23"
+   },
+   {
+    "from": "28.3.1",
+    "name": "eas-cli",
+    "to": "28.4.0"
+   },
+   {
+    "from": "0.2.5",
+    "name": "echtvar",
+    "to": "0.2.6"
+   },
+   {
+    "from": "6.0.0",
+    "name": "elvis",
+    "to": "6.0.1"
+   },
+   {
+    "from": "0.4.8",
+    "name": "ente-cli",
+    "to": "0.4.9"
+   },
+   {
+    "from": "1.4.608",
+    "name": "fabric-ai",
+    "to": "1.4.610"
+   },
+   {
+    "from": "0.20.0",
+    "name": "figcraft-cli",
+    "to": "0.21.0"
+   },
+   {
+    "from": "2.7.21",
+    "name": "flex",
+    "to": "2.7.22"
+   },
+   {
+    "from": "3.22.21",
+    "name": "flexget",
+    "to": "3.22.22"
+   },
+   {
+    "from": "13.14.0",
+    "name": "flyway",
+    "to": "13.15.0"
+   },
+   {
+    "from": "1.20.0",
+    "name": "forcecli",
+    "to": "1.21.0"
+   },
+   {
+    "from": "6.3.0",
+    "name": "fuseki",
+    "to": "6.4.0"
+   },
+   {
+    "from": "2.14.0",
+    "name": "gcli",
+    "to": "2.14.1"
+   },
+   {
+    "from": "3.0.2",
+    "name": "geoserver",
+    "to": "3.0.3"
+   },
+   {
+    "from": "1.2.0",
+    "name": "ggml",
+    "to": "1.3.0"
+   },
+   {
+    "from": "0.12.0",
+    "name": "git-pkgs-proxy",
+    "to": "0.13.0"
+   },
+   {
+    "from": "2.1.0",
+    "name": "gitea-cli",
+    "to": "2.2.0"
+   },
+   {
+    "from": "1.13.0",
+    "name": "gitea-mcp-server",
+    "to": "1.14.0"
+   },
+   {
+    "from": "6.2.0",
+    "name": "gitea-runner",
+    "to": "6.2.1"
+   },
+   {
+    "from": "19.6.2",
+    "name": "gitlab-runner",
+    "to": "19.7.0"
+   },
+   {
+    "from": "7.0.1",
+    "name": "gitversion",
+    "to": "7.0.2"
+   },
+   {
+    "from": "0.1.53",
+    "name": "gnhf",
+    "to": "0.1.54"
+   },
+   {
+    "from": "0.131",
+    "name": "got",
+    "to": "0.132"
+   },
+   {
+    "from": "2.2.4",
+    "name": "gsasl",
+    "to": "2.2.5"
+   },
+   {
+    "from": "5.19.0",
+    "name": "hebcal",
+    "to": "5.20.0"
+   },
+   {
+    "from": "1.15.1",
+    "name": "helm-docs",
+    "to": "1.16.0"
+   },
+   {
+    "from": "4.26.291",
+    "name": "inotify-tools",
+    "to": "4.26.298"
+   },
+   {
+    "from": "0.25.176",
+    "name": "jackett",
+    "to": "0.25.188"
+   },
+   {
+    "from": "6.3.0",
+    "name": "jena",
+    "to": "6.4.0"
+   },
+   {
+    "from": "4.0.711",
+    "name": "joern",
+    "to": "4.0.712"
+   },
+   {
+    "from": "2.10.0",
+    "name": "kimi-code",
+    "to": "2.10.1"
+   },
+   {
+    "from": "2.65.2",
+    "name": "kosli-cli",
+    "to": "2.65.3"
+   },
+   {
+    "from": "1.23.1",
+    "name": "kubectl-radar",
+    "to": "1.24.0"
+   },
+   {
+    "from": "0.34.100",
+    "name": "letta-code",
+    "to": "0.34.101"
+   },
+   {
+    "from": "1.7.5",
+    "name": "levelrail",
+    "to": "1.7.6"
+   },
+   {
+    "from": "12.11.3",
+    "name": "limine",
+    "to": "12.12.0"
+   },
+   {
+    "from": "23.1.7",
+    "name": "lit",
+    "to": "23.1.8"
+   },
+   {
+    "from": "1.14.0",
+    "name": "livekit",
+    "to": "1.14.1"
+   },
+   {
+    "from": "1.1.1",
+    "name": "llama.cpp",
+    "to": "1.2.0"
+   },
+   {
+    "from": "1.2.56",
+    "name": "mbt",
+    "to": "1.2.57"
+   },
+   {
+    "from": "1.8.33",
+    "name": "mcp-publisher",
+    "to": "1.8.34"
+   },
+   {
+    "from": "2.15.0_6",
+    "name": "mcpm",
+    "to": "2.15.0_7"
+   },
+   {
+    "from": "0.12.4",
+    "name": "merman-cli",
+    "to": "0.12.5"
+   },
+   {
+    "from": "0.65.10",
+    "name": "metabase",
+    "to": "0.66.1"
+   },
+   {
+    "from": "2026.12.9",
+    "name": "mise",
+    "to": "2026.12.10"
+   },
+   {
+    "from": "3.2.3",
+    "name": "mistral-vibe",
+    "to": "3.2.4"
+   },
+   {
+    "from": "3.0.0_16",
+    "name": "mk",
+    "to": "3.0.0_17"
+   },
+   {
+    "from": "12.1.1",
+    "name": "mmctl",
+    "to": "12.2.0"
+   },
+   {
+    "from": "0.27.0",
+    "name": "msgvault",
+    "to": "0.28.0"
+   },
+   {
+    "from": "2.5.1",
+    "name": "network-doctor",
+    "to": "2.5.2"
+   },
+   {
+    "from": "2.2.2",
+    "name": "newrelic-infra-agent",
+    "to": "2.3.0"
+   },
+   {
+    "from": "0.83.0",
+    "name": "nono",
+    "to": "0.84.0"
+   },
+   {
+    "from": "3.12.5",
+    "name": "nova-fairwinds",
+    "to": "3.13.0"
+   },
+   {
+    "from": "3.98.0",
+    "name": "oci-cli",
+    "to": "3.99.0"
+   },
+   {
+    "from": "0.0.37",
+    "name": "octl",
+    "to": "0.0.38"
+   },
+   {
+    "from": "2026.12.11",
+    "name": "openclaw-cli",
+    "to": "2026.12.12"
+   },
+   {
+    "from": "1.4.0",
+    "name": "oras",
+    "to": "1.5.0"
+   },
+   {
+    "from": "13.5.3",
+    "name": "phpunit",
+    "to": "13.5.4"
+   },
+   {
+    "from": "4.2.22",
+    "name": "pipdeptree",
+    "to": "4.2.23"
+   },
+   {
+    "from": "1.21.4",
+    "name": "pipx",
+    "to": "1.21.5"
+   },
+   {
+    "from": "3.2.2",
+    "name": "pixivbiu",
+    "to": "3.2.3"
+   },
+   {
+    "from": "9.9.0",
+    "name": "proj",
+    "to": "9.9.1"
+   },
+   {
+    "from": "7.41.0",
+    "name": "psalm",
+    "to": "7.42.0"
+   },
+   {
+    "from": "3.280.0",
+    "name": "pulumi",
+    "to": "3.281.0"
+   },
+   {
+    "from": "2.9.0",
+    "name": "pyenv",
+    "to": "2.9.1"
+   },
+   {
+    "from": "0.30.0",
+    "name": "qwen-code",
+    "to": "0.30.2"
+   },
+   {
+    "from": "5.89.3",
+    "name": "railway",
+    "to": "5.90.0"
+   },
+   {
+    "from": "1.1.8",
+    "name": "rapid-mlx",
+    "to": "1.1.9"
+   },
+   {
+    "from": "0.34.15",
+    "name": "rattler-index",
+    "to": "0.35.0"
+   },
+   {
+    "from": "2.92.0",
+    "name": "redocly-cli",
+    "to": "2.93.0"
+   },
+   {
+    "from": "21.2.0",
+    "name": "release-it",
+    "to": "21.3.0"
+   },
+   {
+    "from": "7.7.1",
+    "name": "rojo",
+    "to": "7.8.0"
+   },
+   {
+    "from": "4.71.0",
+    "name": "rollup",
+    "to": "4.71.1"
+   },
+   {
+    "from": "1.3.0",
+    "name": "rtk",
+    "to": "1.4.0"
+   },
+   {
+    "from": "48.0.0",
+    "name": "rulesync",
+    "to": "50.0.0"
+   },
+   {
+    "from": "0.41.10012026120704",
+    "name": "rungvx",
+    "to": "0.41.10032026120704"
+   },
+   {
+    "from": "1.19.0",
+    "name": "scala-cli",
+    "to": "1.20.0"
+   },
+   {
+    "from": "3.12.5",
+    "name": "scm-manager",
+    "to": "3.12.6"
+   },
+   {
+    "from": "3.8.0",
+    "name": "sipp",
+    "to": "3.8.1"
+   },
+   {
+    "from": "0.9.4",
+    "name": "skm",
+    "to": "0.9.5"
+   },
+   {
+    "from": "1.10.0",
+    "name": "sngrep",
+    "to": "1.10.1"
+   },
+   {
+    "from": "2.3.1",
+    "name": "sslh",
+    "to": "2.3.2"
+   },
+   {
+    "from": "7.10.2",
+    "name": "todoist-cli",
+    "to": "7.10.3"
+   },
+   {
+    "from": "4.69.0",
+    "name": "tox",
+    "to": "4.69.1"
+   },
+   {
+    "from": "0.8.8",
+    "name": "tun2proxy",
+    "to": "0.8.9"
+   },
+   {
+    "from": "0.25.3",
+    "name": "vectorcraft-cli",
+    "to": "0.26.0"
+   },
+   {
+    "from": "2.0.0",
+    "name": "vhs",
+    "to": "2.0.1"
+   },
+   {
+    "from": "21.18.0",
+    "name": "virtualenv",
+    "to": "21.18.1"
+   },
+   {
+    "from": "8.4.3",
+    "name": "vite",
+    "to": "8.4.4"
+   },
+   {
+    "from": "1.7.0",
+    "name": "vite-plus",
+    "to": "1.11.0"
+   },
+   {
+    "from": "1.4.363.0",
+    "name": "vulkan-volk",
+    "to": "1.4.370.0"
+   },
+   {
+    "from": "4.3.2_1",
+    "name": "wxpython",
+    "to": "4.4.0"
+   },
+   {
+    "from": "0.5.9",
+    "name": "zot",
+    "to": "0.5.10"
+   }
+  ]
+ }
+}

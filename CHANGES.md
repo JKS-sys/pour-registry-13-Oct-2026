@@ -2,6 +2,15 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-16T21:10:21Z
+
+- **Registered 2 formulae**: `cgreen`, `taxonkit`
+- Updated 121 formulae: `aicommit2` 2.17.1 → 2.17.2, `apache-opennlp` 3.0.0 → 3.0.1, `apm` 0.40.3 → 0.41.0, `asc` 7.18.3 → 7.19.0, `asccli` 0.19.2 → 0.19.3, `autobrr` 1.92.0 → 1.93.0, `aws-sdk-cpp` 1.11.950 → 1.11.951, `azure-dev` 1.40.2 → 1.41.0, `babel` 8.1.7 → 8.1.8, `betterleaks` 1.10.1 → 2.0.2, `bind` 9.20.31 → 9.20.32, `cadical` 3.1.0 → 3.1.1, `cassandra-reaper` 5.2.0 → 5.2.1, `cdk8s` 2.207.94 → 2.207.95, `chainloop-cli` 1.142.0 → 1.142.1, `citus` 14.4.1 → 15.0.0, `clickhouse-odbc` 1.6.0.20261116 → 1.7.0, `cliproxyapi` 8.1.27 → 8.1.28, `codex-acp` 2.15.0 → 2.16.0, `contentful-cli` 4.0.19 → 4.0.20, `core-lightning` 26.06.10 → 26.12, `cri-tools` 1.37.0 → 1.38.0, `croc` 11.7.3 → 11.7.4, `cue` 0.18.0 → 0.18.1, `cx` 0.1.38 → 0.1.39 …
+- **Registered 2 casks**: `backglow`, `editroom`
+- Updated 220 casks: `1password@beta` 8.12.50-18.BETA → 8.12.50-23.BETA, `a-better-finder-rename` 12.36 → 12.37, `adguard-vpn@nightly` 2.12.0.1177 → 2.12.0.1179, `adguard@nightly` 2.21.0.2644 → 2.21.0.2648, `adobe-air` 51.5.1.2 → 51.5.1.3, `affinity` 3.3.3,5004 → 3.3.4,5118, `airbuild` 1.8.4.11 → 1.8.5.3, `anarlog` 2.0.17 → 2.0.18, `antigravity-cli` 1.5.31,6688508300099584 → 1.5.32,6473668667244544, `autoclip` 1.7.6 → 1.7.7, `backdrop` 3.0.1,9900 → 3.1,9901, `banking-4` 9.5.1,9841 → 9.5.1,9846, `bazecor` 1.13.0 → 1.14.0, `biscuit` 2.2.13 → 2.2.14, `bitmuse` 1.6.17 → 1.6.19, `bloopemail` 1.7.99 → 1.8.2, `brave-browser` 1.101.63.0,201.63 → 1.101.66.0,201.66, `brave-browser@nightly` 1.103.41.0,203.41 → 1.103.45.0,203.45, `brave-origin@nightly` 1.103.41.0,203.41 → 1.103.45.0,203.45, `burp-suite` 2026.12.3 → 2026.12.4, `bytemail` 2.0.2 → 2.0.3, `cap` 0.7.0,01M9P3CMTHE5H1KYPCR1GTNBZ6 → 0.7.1,01M9QZT5708FF35KMFS34QKJ8V, `charmstone` 1.45 → 1.46, `chatgpt` 26.1212.41730 → 26.1212.42035, `clarify` 1.8.1 → 1.8.2 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-16T09:13:12Z
 
 - Updated 118 formulae: `aliyun-cli` 3.6.5 → 3.6.6, `apptainer` 1.6.0 → 1.6.1, `argocd` 3.6.6 → 3.6.7, `astyle` 3.6.29 → 3.6.30, `aws-crt-cpp` 0.44.7_1 → 0.44.8, `aws-lc` 5.17.0 → 5.18.0, `aws-vault` 7.19.5 → 7.19.6, `awscli` 2.44.0 → 2.44.1, `balena-cli` 26.3.1 → 26.3.3, `bitbucket-cli` 0.42.6 → 0.42.8, `claude-carbon` 1.25.0 → 1.26.0, `claude-code-templates` 1.34.2 → 1.34.3, `closure-compiler` 20261209 → 20261214, `cloud-sql-proxy` 2.28.2 → 2.28.3, `codeburn` 0.9.28 → 0.9.29, `coder` 2.39.6 → 2.39.7, `codex-acp` 2.14.1 → 2.15.0, `conduit` 0.22.3 → 0.23.0, `conserver` 8.4.1 → 8.4.2, `container` 1.7.1_3 → 1.8.0, `cpp-httplib` 0.70.0 → 0.71.0, `dbx-cli` 0.4.153 → 0.4.154, `deepline` 0.4.94 → 0.4.102, `depot` 2.103.49 → 2.103.53, `doltgres` 1.5.4 → 1.5.5 …
