@@ -2,6 +2,14 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-17T15:09:14Z
+
+- Updated 34 formulae: `aoe` 1.28.0 → 1.29.0, `aqua` 2.66.1 → 2.66.2, `aws-sdk-cpp` 1.11.951 → 1.11.952, `cdk8s` 2.207.95 → 2.207.96, `deepline` 0.4.102 → 0.4.112, `doctl` 2.18.0 → 2.19.0, `enzyme` 0.0.317 → 0.0.318, `faketty` 1.0.21 → 1.0.22, `flexget` 3.22.22 → 3.22.23, `flix` 0.81.0 → 0.82.0, `grails` 8.0.1 → 8.1.0, `helm-docs` 1.16.0 → 1.16.1, `jackett` 0.25.188 → 0.25.204, `jfrog-cli` 2.138.0 → 2.138.1, `kalign` 4.0.0 → 4.0.1, `keploy` 3.8.4 → 3.8.5, `libuninameslist` 20260918 → 20261216, `licensefinder` 7.2.1_1 → 7.2.3, `mactop` 2.1.6 → 2.1.7, `mddog` 1.15.2 → 1.16.0, `nano` 9.3 → 9.4, `pipenv` 2026.13.1 → 2026.14.0, `railway` 5.90.1 → 5.90.2, `redocly-cli` 2.93.0 → 2.94.0, `renovate` 45.35.2 → 45.38.0 …
+- **Registered 1 casks**: `vmpal`
+- Updated 75 casks: `adobe-dng-converter` 19.0 → 19.1, `amp-app` 1.0,1670 → 1.0,1680, `anytype@alpha` 0.57.14-beta → 0.58.0, `anytype@beta` 0.57.14-beta → 0.58.0, `argo-books` 2.0.26 → 2.0.27, `blood-on-the-clocktower-online` 3.58.3 → 3.58.4, `brave-origin@beta` 1.102.66.0,202.66 → 1.102.71.0,202.71, `busycal` 2026.4.8,2026-12-05-17-04-28 → 2026.4.9,2026-12-17-08-42-26, `cadcraft` 0.21.0 → 0.22.1, `capso` 1.2.12 → 1.2.13, `cardhop` 2.5.2 → 2.5.3,1435, `channel-works` 13.0.0 → 13.0.2, `copilot-language-server` 1.580.5 → 1.581.0, `dingtalk` 9.0.18,61061623 → 9.0.18,61232200, `discord@ptb` 0.0.278 → 0.0.279, `diversion` 1.6.1912 → 1.6.1945, `droid` 1.35.0 → 1.36.0, `easydict` 2.29.0 → 2.30.0, `ego-lite` 0.6.5.32 → 0.6.5.36, `element@nightly` 2026121601 → 2026121701, `expo-orbit` 2.10.2 → 2.10.3, `flightgear` 2024.1.7 → 2024.1.8, `font-lucide` 1.93.0 → 1.94.0, `fore-studio-vitals` 1.16.10 → 1.16.11, `ghostex` 13.5.0 → 13.6.0 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-17T06:01:13Z
 
 - **Registered 3 formulae**: `cve-lite-cli`, `runyte`, `terrahour`

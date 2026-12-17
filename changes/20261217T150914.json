@@ -1,0 +1,562 @@
+{
+ "synced_at": "2026-12-17T15:09:14Z",
+ "casks": {
+  "added": [
+   "vmpal"
+  ],
+  "removed": [],
+  "updated": [
+   {
+    "from": "19.0",
+    "name": "adobe-dng-converter",
+    "to": "19.1"
+   },
+   {
+    "from": "1.0,1670",
+    "name": "amp-app",
+    "to": "1.0,1680"
+   },
+   {
+    "from": "0.57.14-beta",
+    "name": "anytype@alpha",
+    "to": "0.58.0"
+   },
+   {
+    "from": "0.57.14-beta",
+    "name": "anytype@beta",
+    "to": "0.58.0"
+   },
+   {
+    "from": "2.0.26",
+    "name": "argo-books",
+    "to": "2.0.27"
+   },
+   {
+    "from": "3.58.3",
+    "name": "blood-on-the-clocktower-online",
+    "to": "3.58.4"
+   },
+   {
+    "from": "1.102.66.0,202.66",
+    "name": "brave-origin@beta",
+    "to": "1.102.71.0,202.71"
+   },
+   {
+    "from": "2026.4.8,2026-12-05-17-04-28",
+    "name": "busycal",
+    "to": "2026.4.9,2026-12-17-08-42-26"
+   },
+   {
+    "from": "0.21.0",
+    "name": "cadcraft",
+    "to": "0.22.1"
+   },
+   {
+    "from": "1.2.12",
+    "name": "capso",
+    "to": "1.2.13"
+   },
+   {
+    "from": "2.5.2",
+    "name": "cardhop",
+    "to": "2.5.3,1435"
+   },
+   {
+    "from": "13.0.0",
+    "name": "channel-works",
+    "to": "13.0.2"
+   },
+   {
+    "from": "1.580.5",
+    "name": "copilot-language-server",
+    "to": "1.581.0"
+   },
+   {
+    "from": "9.0.18,61061623",
+    "name": "dingtalk",
+    "to": "9.0.18,61232200"
+   },
+   {
+    "from": "0.0.278",
+    "name": "discord@ptb",
+    "to": "0.0.279"
+   },
+   {
+    "from": "1.6.1912",
+    "name": "diversion",
+    "to": "1.6.1945"
+   },
+   {
+    "from": "1.35.0",
+    "name": "droid",
+    "to": "1.36.0"
+   },
+   {
+    "from": "2.29.0",
+    "name": "easydict",
+    "to": "2.30.0"
+   },
+   {
+    "from": "0.6.5.32",
+    "name": "ego-lite",
+    "to": "0.6.5.36"
+   },
+   {
+    "from": "2026121601",
+    "name": "element@nightly",
+    "to": "2026121701"
+   },
+   {
+    "from": "2.10.2",
+    "name": "expo-orbit",
+    "to": "2.10.3"
+   },
+   {
+    "from": "2024.1.7",
+    "name": "flightgear",
+    "to": "2024.1.8"
+   },
+   {
+    "from": "1.93.0",
+    "name": "font-lucide",
+    "to": "1.94.0"
+   },
+   {
+    "from": "1.16.10",
+    "name": "fore-studio-vitals",
+    "to": "1.16.11"
+   },
+   {
+    "from": "13.5.0",
+    "name": "ghostex",
+    "to": "13.6.0"
+   },
+   {
+    "from": "162.0.8221.2",
+    "name": "google-chrome@canary",
+    "to": "162.0.8222.0"
+   },
+   {
+    "from": "1779,359a2ec11",
+    "name": "hyperframes",
+    "to": "1791,ee4a391db"
+   },
+   {
+    "from": "3_7_20261216",
+    "name": "iterm2@nightly",
+    "to": "3_7_20261217"
+   },
+   {
+    "from": "5.15",
+    "name": "jabref",
+    "to": "6.0"
+   },
+   {
+    "from": "2.2.1",
+    "name": "keymapp",
+    "to": "2.2.3"
+   },
+   {
+    "from": "0.123.0",
+    "name": "koharu",
+    "to": "0.123.1"
+   },
+   {
+    "from": "1.0.5",
+    "name": "maestro",
+    "to": "1.0.6"
+   },
+   {
+    "from": "6.4.0",
+    "name": "masscode",
+    "to": "6.5.0"
+   },
+   {
+    "from": "1.0.485",
+    "name": "mathcha-notebook",
+    "to": "1.0.486"
+   },
+   {
+    "from": "26304.1206.5384.1209",
+    "name": "microsoft-teams",
+    "to": "26334.2006.5488.1498"
+   },
+   {
+    "from": "2026.12.530",
+    "name": "mindroom",
+    "to": "2026.12.540"
+   },
+   {
+    "from": "0.4.86",
+    "name": "motty",
+    "to": "0.4.88"
+   },
+   {
+    "from": "1.1.18",
+    "name": "nani",
+    "to": "1.1.19"
+   },
+   {
+    "from": "0.12.320",
+    "name": "nebius",
+    "to": "0.12.321"
+   },
+   {
+    "from": "2.4.3",
+    "name": "neon-vision-editor",
+    "to": "2.5.1"
+   },
+   {
+    "from": "7.4b6",
+    "name": "netnewswire@beta",
+    "to": "7.4"
+   },
+   {
+    "from": "3.14.0",
+    "name": "nordlayer",
+    "to": "3.14.1"
+   },
+   {
+    "from": "20261216-0412-49715845848-1",
+    "name": "omniwm@canary",
+    "to": "20261217-0651-49994998920-1"
+   },
+   {
+    "from": "1.4.4",
+    "name": "open-science",
+    "to": "1.4.5"
+   },
+   {
+    "from": "2.5.1",
+    "name": "opencode-desktop",
+    "to": "2.6.0"
+   },
+   {
+    "from": "142.0.6098.36",
+    "name": "opera-gx",
+    "to": "142.0.6098.52"
+   },
+   {
+    "from": "1.0.22",
+    "name": "osaurus",
+    "to": "1.0.23"
+   },
+   {
+    "from": "29.0,2026111910",
+    "name": "oxygen-xml-developer",
+    "to": "29.0,2026121705"
+   },
+   {
+    "from": "29.0,2026111910",
+    "name": "oxygen-xml-editor",
+    "to": "29.0,2026121705"
+   },
+   {
+    "from": "2.158.0,stable.2,8772963",
+    "name": "pitch",
+    "to": "2.158.0,stable.3,8777406"
+   },
+   {
+    "from": "12.41.2",
+    "name": "postman",
+    "to": "12.41.3"
+   },
+   {
+    "from": "5.1.3",
+    "name": "programmabletooltip",
+    "to": "5.2.0"
+   },
+   {
+    "from": "0.3.4",
+    "name": "qmk-toolbox",
+    "to": "0.5.0"
+   },
+   {
+    "from": "21.0.0",
+    "name": "qt-creator",
+    "to": "21.0.1"
+   },
+   {
+    "from": "2.0.0",
+    "name": "quba",
+    "to": "2.1.0"
+   },
+   {
+    "from": "2.0.12",
+    "name": "raspberry-pi-imager",
+    "to": "2.1.0"
+   },
+   {
+    "from": "0.9.1088",
+    "name": "rive",
+    "to": "0.9.1224"
+   },
+   {
+    "from": "1.9.4",
+    "name": "robbietilton-compositor",
+    "to": "1.9.5"
+   },
+   {
+    "from": "2027.01.0-daily-62",
+    "name": "rstudio@daily",
+    "to": "2027.01.0-daily-69"
+   },
+   {
+    "from": "4.0.3",
+    "name": "shattered-pixel-dungeon",
+    "to": "4.0.4"
+   },
+   {
+    "from": "70.15.0",
+    "name": "singlebox",
+    "to": "70.18.0"
+   },
+   {
+    "from": "1.44.0",
+    "name": "skills-manager",
+    "to": "1.46.0"
+   },
+   {
+    "from": "0.1.17-nightly.20261217.6347",
+    "name": "t3-code@nightly",
+    "to": "0.1.17-nightly.20261217.6360"
+   },
+   {
+    "from": "0.37.1-1,20261216-4d81211",
+    "name": "tabularis@nightly",
+    "to": "0.37.1-2,20261217-4e0cb64"
+   },
+   {
+    "from": "2.3.106769",
+    "name": "trae",
+    "to": "2.3.119966"
+   },
+   {
+    "from": "2.13.0",
+    "name": "triggerflo",
+    "to": "2.14.0"
+   },
+   {
+    "from": "376.261210.1",
+    "name": "tuta-mail",
+    "to": "377.261215.0"
+   },
+   {
+    "from": "1.152.0-insider,1797440670188,86f21e2bcda198a999fc22383ce0ad879b07342e",
+    "name": "visual-studio-code@insiders",
+    "to": "1.152.0-insider,1797483861308,b0f8bd86f70cc8f5d3be4ccd232147f61a5a20b9"
+   },
+   {
+    "from": "1.6.95",
+    "name": "vmlx",
+    "to": "1.6.98"
+   },
+   {
+    "from": "5.1.0",
+    "name": "vrew",
+    "to": "5.1.1"
+   },
+   {
+    "from": "1.7.2",
+    "name": "wallspace",
+    "to": "2.0"
+   },
+   {
+    "from": "1.53.0",
+    "name": "yandex-cloud-cli",
+    "to": "1.54.0"
+   },
+   {
+    "from": "1.2.8",
+    "name": "yandex-document",
+    "to": "1.3.2"
+   },
+   {
+    "from": "5.131.0",
+    "name": "yandex-music",
+    "to": "5.132.0"
+   },
+   {
+    "from": "0.3.121",
+    "name": "yogurt",
+    "to": "0.3.122"
+   }
+  ]
+ },
+ "formulae": {
+  "added": [],
+  "removed": [],
+  "updated": [
+   {
+    "from": "1.28.0",
+    "name": "aoe",
+    "to": "1.29.0"
+   },
+   {
+    "from": "2.66.1",
+    "name": "aqua",
+    "to": "2.66.2"
+   },
+   {
+    "from": "1.11.951",
+    "name": "aws-sdk-cpp",
+    "to": "1.11.952"
+   },
+   {
+    "from": "2.207.95",
+    "name": "cdk8s",
+    "to": "2.207.96"
+   },
+   {
+    "from": "0.4.102",
+    "name": "deepline",
+    "to": "0.4.112"
+   },
+   {
+    "from": "2.18.0",
+    "name": "doctl",
+    "to": "2.19.0"
+   },
+   {
+    "from": "0.0.317",
+    "name": "enzyme",
+    "to": "0.0.318"
+   },
+   {
+    "from": "1.0.21",
+    "name": "faketty",
+    "to": "1.0.22"
+   },
+   {
+    "from": "3.22.22",
+    "name": "flexget",
+    "to": "3.22.23"
+   },
+   {
+    "from": "0.81.0",
+    "name": "flix",
+    "to": "0.82.0"
+   },
+   {
+    "from": "8.0.1",
+    "name": "grails",
+    "to": "8.1.0"
+   },
+   {
+    "from": "1.16.0",
+    "name": "helm-docs",
+    "to": "1.16.1"
+   },
+   {
+    "from": "0.25.188",
+    "name": "jackett",
+    "to": "0.25.204"
+   },
+   {
+    "from": "2.138.0",
+    "name": "jfrog-cli",
+    "to": "2.138.1"
+   },
+   {
+    "from": "4.0.0",
+    "name": "kalign",
+    "to": "4.0.1"
+   },
+   {
+    "from": "3.8.4",
+    "name": "keploy",
+    "to": "3.8.5"
+   },
+   {
+    "from": "20260918",
+    "name": "libuninameslist",
+    "to": "20261216"
+   },
+   {
+    "from": "7.2.1_1",
+    "name": "licensefinder",
+    "to": "7.2.3"
+   },
+   {
+    "from": "2.1.6",
+    "name": "mactop",
+    "to": "2.1.7"
+   },
+   {
+    "from": "1.15.2",
+    "name": "mddog",
+    "to": "1.16.0"
+   },
+   {
+    "from": "9.3",
+    "name": "nano",
+    "to": "9.4"
+   },
+   {
+    "from": "2026.13.1",
+    "name": "pipenv",
+    "to": "2026.14.0"
+   },
+   {
+    "from": "5.90.1",
+    "name": "railway",
+    "to": "5.90.2"
+   },
+   {
+    "from": "2.93.0",
+    "name": "redocly-cli",
+    "to": "2.94.0"
+   },
+   {
+    "from": "45.35.2",
+    "name": "renovate",
+    "to": "45.38.0"
+   },
+   {
+    "from": "1.49.0",
+    "name": "sandvault",
+    "to": "1.50.0"
+   },
+   {
+    "from": "0.13.4",
+    "name": "texmath",
+    "to": "0.13.5"
+   },
+   {
+    "from": "0.8.1",
+    "name": "tfsort",
+    "to": "0.9.0"
+   },
+   {
+    "from": "2.4.0",
+    "name": "tock",
+    "to": "2.5.0"
+   },
+   {
+    "from": "4.1.18",
+    "name": "trealla-prolog",
+    "to": "4.1.24"
+   },
+   {
+    "from": "0.3.10",
+    "name": "ucloud",
+    "to": "0.3.11"
+   },
+   {
+    "from": "3.4.1",
+    "name": "vue-language-server",
+    "to": "3.4.2"
+   },
+   {
+    "from": "1.20261214.1",
+    "name": "workerd",
+    "to": "1.20261216.1"
+   },
+   {
+    "from": "4.173.1_1",
+    "name": "wrangler",
+    "to": "4.174.0"
+   }
+  ]
+ }
+}
