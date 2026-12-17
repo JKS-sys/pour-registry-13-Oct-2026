@@ -2,6 +2,15 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-17T06:01:13Z
+
+- **Registered 3 formulae**: `cve-lite-cli`, `runyte`, `terrahour`
+- Updated 104 formulae: `acryl` 0.4.2 → 0.4.3, `alejandra` 5.0.0 → 6.0.1, `aliyun-cli` 3.6.6 → 3.6.7, `apko` 1.5.17 → 1.5.18, `apm` 0.41.0 → 0.42.0, `asc` 7.19.0 → 7.19.2, `aube` 2.12.0 → 2.12.1, `aws-c-auth` 1.2.0 → 1.2.1, `aws-c-common` 1.0.7 → 1.0.8, `aws-cdk` 2.1150.0 → 2.1151.0, `awscli` 2.44.1 → 2.44.2, `azcopy` 10.34.2 → 10.34.3, `bareos-client` 25.1.3 → 26.0.0, `basex` 13.1 → 13.2, `bazel-diff` 84.0.0 → 85.0.0, `bbrew` 2.3.2 → 2.3.3, `betterleaks` 2.0.2 → 2.0.3, `bmake` 20260912 → 20261212, `cdxgen` 13.9.0 → 13.10.0, `certbot` 5.11.0 → 5.12.0, `clippy` 1.10.1 → 1.11.0, `closure-compiler` 20261214 → 20261215, `cloudflared` 2026.12.0 → 2026.12.1, `context7-mcp` 4.9.9 → 4.9.11, `core-lightning` 26.12 → 26.12.1 …
+- **Registered 3 casks**: `inputconfig`, `omnigent`, `suzuri`
+- Updated 101 casks: `activitywatch@beta` 0.14.3 → 0.14.4b2, `activitywatch@experimental` 0.14.3 → 0.14.4b2, `akuity` 0.34.0-rl.1.0.20261215213529-70ffc056a4ee → 0.34.0-rl.1.0.20261216212329-bdf69356115e, `alma` 0.4.2768 → 0.4.2797, `amie` 261214.0.0 → 261216.0.0, `amp-app` 1.0,1660 → 1.0,1670, `apifox` 2.8.57 → 2.8.58, `arq` 7.53.2 → 7.54, `atomcode` 5.2.9 → 5.3.0, `bankid` 7.18.0 → 7.19.2, `bilibili` 1.21.1 → 1.21.2, `biscuit` 2.2.14 → 2.2.15, `bloopemail` 1.8.2 → 1.8.4, `brave-origin` 1.101.63.0,201.63 → 1.101.66.0,201.66, `bytemail` 2.0.3 → 2.0.5, `claude-code@latest` 2.1.348 → 2.1.351, `clop` 3.8.8 → 3.8.9, `cloudroom` 205 → 206, `cmtrace-open` 1.6.3 → 1.6.4, `commander` 0.7.1071 → 0.7.1075, `copilot-cli@prerelease` 1.0.128-2 → 1.0.129-2, `copilot-language-server` 1.580.4 → 1.580.5, `cra` 1.0.0 → 1.0.1, `crest-browser` 0.12.0 → 0.13.0, `dawn` 0.2.0.558 → 0.2.0.559 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-16T21:10:21Z
 
 - **Registered 2 formulae**: `cgreen`, `taxonkit`
