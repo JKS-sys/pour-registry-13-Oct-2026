@@ -2,6 +2,13 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-17T20:37:07Z
+
+- Updated 76 formulae: `apko` 1.5.18 → 1.5.21, `aptos` 9.6.0_1 → 9.7.0, `aws-elasticbeanstalk` 3.27.8 → 3.27.9, `aws-vault` 7.19.6 → 7.19.7, `balena-cli` 26.3.3 → 26.3.4, `cadcraft-cli` 0.21.0 → 0.22.1, `cdxgen` 13.10.0 → 13.10.1, `chsrc` 0.2.7 → 0.2.8, `cliproxyapi` 8.1.28 → 8.1.29, `cloudquery` 6.51.1 → 6.52.0, `clusterctl` 1.15.0 → 1.15.1, `cmigemo` 20110227 → 1.8.0, `codex-acp` 2.16.0 → 2.16.1, `context7-mcp` 4.9.11 → 4.9.13, `copa` 0.15.1 → 0.16.0, `cosign` 3.1.6 → 3.1.7, `ctx7` 0.13.4 → 0.13.5, `delly` 2.8.2 → 2.8.5, `dstack` 0.22.11 → 0.22.12, `fabric-ai` 1.4.610 → 1.4.612, `faker` 40.69.0 → 40.78.0, `fcgi` 2.4.7 → 2.4.11, `flex` 2.7.22 → 2.7.23, `fobis` 4.0.1 → 4.0.2, `foundry` 1.10.1 → 1.11.0 …
+- Updated 130 casks: `activitywatch@beta` 0.14.4b2 → 0.14.4b4, `activitywatch@experimental` 0.14.4b2 → 0.14.4b4, `adguard@nightly` 2.21.0.2648 → 2.21.0.2649, `airbuild` 1.8.5.3 → 1.8.6.2, `akiflow` 2.86.9,779a9203 → 2.88.5,9bf86f0a, `anarlog` 2.0.18 → 2.0.19, `anytype` 0.57.7 → 0.58.0, `apidog` 2.8.56 → 2.8.58, `apidog-europe` 2.8.56 → 2.8.58, `atok` 36.3 → 36.4, `audioroute` 1.3.3 → 1.3.4, `autoclip` 1.7.7 → 1.7.8, `batfi` 4.2.0 → 4.2.1, `beaver-notes` 5.0.1 → 5.0.2, `bettermacwidgets` 2.31.1 → 2.32.0, `bettertouchtool@alpha` 6.1234,2026121401 → 6.1238,2026121701, `betterzip` 6.2 → 6.2.1, `bibigpt` 4.879.0 → 4.884.0, `bloopemail` 1.8.4 → 1.8.5, `brave-browser@beta` 1.102.69.0,202.69 → 1.102.71.0,202.71, `btp` 2.116.3 → 2.124.0, `bytemail` 2.0.5 → 2.0.7, `camtasia` 2027.0.2 → 2027.0.3, `capacities` 1.75.1 → 1.75.2, `cc-switch` 4.0.56 → 4.0.57 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-17T15:09:14Z
 
 - Updated 34 formulae: `aoe` 1.28.0 → 1.29.0, `aqua` 2.66.1 → 2.66.2, `aws-sdk-cpp` 1.11.951 → 1.11.952, `cdk8s` 2.207.95 → 2.207.96, `deepline` 0.4.102 → 0.4.112, `doctl` 2.18.0 → 2.19.0, `enzyme` 0.0.317 → 0.0.318, `faketty` 1.0.21 → 1.0.22, `flexget` 3.22.22 → 3.22.23, `flix` 0.81.0 → 0.82.0, `grails` 8.0.1 → 8.1.0, `helm-docs` 1.16.0 → 1.16.1, `jackett` 0.25.188 → 0.25.204, `jfrog-cli` 2.138.0 → 2.138.1, `kalign` 4.0.0 → 4.0.1, `keploy` 3.8.4 → 3.8.5, `libuninameslist` 20260918 → 20261216, `licensefinder` 7.2.1_1 → 7.2.3, `mactop` 2.1.6 → 2.1.7, `mddog` 1.15.2 → 1.16.0, `nano` 9.3 → 9.4, `pipenv` 2026.13.1 → 2026.14.0, `railway` 5.90.1 → 5.90.2, `redocly-cli` 2.93.0 → 2.94.0, `renovate` 45.35.2 → 45.38.0 …
