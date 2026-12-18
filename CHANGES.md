@@ -2,6 +2,15 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-18T20:35:29Z
+
+- Updated 77 formulae: `appwrite` 29.0.0 → 29.0.1, `argo` 4.1.7 → 4.1.8, `asc` 7.20.0 → 7.21.0, `ascelerate` 0.37.0 → 0.38.0, `atuin` 18.28.0 → 18.29.0, `azion` 4.29.0 → 4.30.0, `bittensor` 11.3.11 → 11.3.14, `c-blosc2` 3.9.2 → 3.10.0, `chrome-devtools-mcp` 1.16.0 → 1.17.0, `cliproxyapi` 8.1.29 → 8.1.31, `cmctl` 2.6.2 → 2.7.0, `cve-lite-cli` 1.48.0 → 1.49.0, `deja-vu` 0.26.0 → 0.26.1, `delve` 1.27.2 → 1.28.0, `diffle` 0.5.6 → 0.5.7, `editorconfig-checker` 4.0.2 → 4.1.0, `enzyme` 0.0.318 → 0.0.319, `erpc` 0.6.0 → 0.7.0, `exploitdb` 2026-12-17 → 2026-12-18, `fabric-ai` 1.4.615 → 1.4.617, `fastapi` 0.168.1 → 0.168.2, `flex` 2.7.23 → 2.7.24, `freerdp` 3.34.2 → 3.35.0, `fresh-editor` 0.5.12 → 0.5.13, `gdown` 6.5.2_1 → 7.0.0 …
+- **Registered 1 casks**: `studiolink`
+- **De-registered 1 casks**: `studiolinkstandalone`
+- Updated 89 casks: `4k-video-downloader+` 26.4.1 → 26.4.2, `4k-youtube-to-mp3` 26.4.1 → 26.4.2, `adguard@nightly` 2.21.0.2649 → 2.21.0.2654, `airscroll` 1.3.4 → 1.4.0, `akuity` 0.34.0-rl.1.0.20261218033639-fa8e0956e389 → 0.34.0-rl.1.0.20261218132852-cee9379f6f9a, `bettercmdtab@beta` 26.8,20261129211504 → 26.8.1-beta.1,20261218111743, `calibre` 9.20.0 → 9.21.0, `cc-switch` 4.0.57 → 4.0.58, `chatterfly` 1.0.16.13666,2026121123 → 1.0.17.13685,2026121822, `clickhouse` 26.11.23.9-stable → 26.11.24.18-stable, `cmdr` 0.64.0 → 0.65.0, `cuadriver` 0.76.7 → 0.76.8, `datadog-agent` 7.86.2-1 → 7.86.3-1, `dawn` 0.2.0.559 → 0.2.0.561, `deepchat` 1.1.5 → 1.2.0, `deviceshelf` 1.9.97 → 1.9.98, `diri` 2.0.11 → 2.0.13, `djstudio@next` 5.5.0-beta.1 → 5.5.0-beta.2, `dockview` 2.6.8 → 2.6.9, `dropbox` 283.4.6223 → 283.4.6250, `ds4-control` 1.9.0 → 1.10.0, `electrum` 4.8.4 → 4.9.0, `eve-online` 1.17.12 → 1.17.13, `filepane` 2.0.19 → 2.0.20, `find-any-file` 2.6.1,423 → 2.7,442.2 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-18T15:04:30Z
 
 - **Registered 3 formulae**: `pyperf`, `python-sbom`, `texturecraft-cli`
