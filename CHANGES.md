@@ -2,6 +2,15 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-18T15:04:30Z
+
+- **Registered 3 formulae**: `pyperf`, `python-sbom`, `texturecraft-cli`
+- Updated 66 formulae: `arcane-cli` 3.3.1 → 3.4.0, `arxiv_latex_cleaner` 1.4.3 → 1.4.4, `asc` 7.19.2 → 7.20.0, `atuin-server` 18.28.0 → 18.29.0, `aws-sdk-cpp` 1.11.952 → 1.11.953, `bitbucket-cli` 0.42.8 → 0.43.0, `bqlog` 2.8.4 → 2.8.5, `buildkite` 3.77.0 → 3.78.0, `context7-mcp` 4.9.13 → 4.9.14, `crun` 1.31 → 1.32, `deepline` 0.4.112 → 0.4.118, `duck` 9.6.0.46406 → 9.7.0.46636, `esbmc` 8.8_1 → 8.9, `fabric-ai` 1.4.612 → 1.4.615, `fastfetch` 2.72.0 → 2.73.0, `fresh-editor` 0.5.11 → 0.5.12, `gam` 7.56.04 → 7.57.00, `gnupg` 2.5.24_1 → 2.5.24_2, `go-air` 1.67.7 → 1.68.0, `go-passbolt-cli` 0.5.3 → 0.5.4, `hopenpgp-tools` 0.26.5 → 0.26.6, `incus` 7.7 → 7.8, `jackett` 0.25.204 → 0.25.212, `ldcli` 3.16.0 → 4.0.2, `levelrail` 1.8.0 → 1.8.1 …
+- **Registered 1 casks**: `raycast-agents`
+- Updated 73 casks: `akuity` 0.34.0-rl.1.0.20261217143949-db619c1d5277 → 0.34.0-rl.1.0.20261218033639-fa8e0956e389, `arc` 1.178.1,93817 → 1.178.2,93916, `badgeify` 1.15.0 → 1.15.1, `bramble` 0.27.0 → 0.28.0, `buholaunchpad` 2.3.0 → 2.4.0, `bytemail` 2.0.7 → 2.0.9, `calyx` 0.53.0 → 0.53.1, `chatbox` 1.25.0 → 1.25.1, `cra` 1.0.1 → 1.0.2, `discord@ptb` 0.0.279 → 0.0.280, `display-pilot` 1.12.10.0,261013144420 → 1.12.19.0,261217170941, `dolphin@dev` 2609-384,31,61 → 2609-386,33,a3, `editroom` 1.3.10 → 1.3.11, `ego-lite` 0.6.5.36 → 0.6.5.39, `element@nightly` 2026121701 → 2026121801, `factory` 1.36.1 → 1.37.0, `fmail3` 3.1.2 → 3.1.3, `fontra-pak` 2026.10.2 → 2026.12.0, `freellmapi` 0.16.76 → 0.16.77, `gamemaker@beta` 2026.200.0.1236 → 2026.200.0.1239, `garmin-express` 8.0.0.0 → 8.0.1.0, `get-iplayer-automator` 1.29.10,202611111741 → 1.29.11,202612172213, `ghostex` 13.6.0 → 13.7.0, `google-chrome@canary` 162.0.8223.0 → 162.0.8224.0, `grok-bot` 1.12.1 → 1.13.1 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-18T05:31:10Z
 
 - Updated 118 formulae: `aliyun-cli` 3.6.7 → 3.6.8, `analog` 6.0.18 → 6.0.19, `angular-cli` 22.3.1 → 22.3.2, `annotsv` 3.5.10 → 3.5.11, `arduino-cli` 1.6.0 → 1.6.1, `aws-crt-cpp` 0.44.8 → 0.44.9, `awscli` 2.44.2 → 2.44.3, `azcopy` 10.34.3 → 10.34.4, `bkmr` 8.11.3 → 8.11.4, `block-goose-cli` 1.63.0 → 1.64.0, `calm-cli` 1.75.0 → 1.76.0, `chainloop-cli` 1.142.1 → 1.142.2, `charmcraft` 4.5.0_2 → 4.6.0, `closure-compiler` 20261215 → 20261216, `cloudflared` 2026.12.1 → 2026.12.2, `cminpack` 1.3.16 → 1.4.0, `cpp-httplib` 0.71.0 → 0.72.0, `devcontainer` 0.92.0 → 0.93.0, `dnscrypt-proxy` 2.1.21 → 2.1.22, `drydock` 1.4.2 → 1.4.3, `dxpy` 0.422.0_1 → 0.423.0, `eas-cli` 28.4.1 → 28.5.0, `easyengine` 4.16.0 → 4.16.1, `esphome` 2026.11.3 → 2026.12.1, `exploitdb` 2026-12-16 → 2026-12-17 …
