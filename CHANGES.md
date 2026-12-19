@@ -2,6 +2,15 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-19T14:16:33Z
+
+- **Registered 2 formulae**: `ast-bro`, `rclip`
+- Updated 65 formulae: `adrs` 0.14.0 → 0.14.1, `aliyun-cli` 3.6.8 → 3.7.0, `aqua` 2.66.2 → 2.66.4, `arcane-cli` 3.4.0 → 3.4.1, `arf` 0.7.3 → 0.7.4, `arkade` 0.12.2 → 0.12.3, `backlog-md` 1.57.4 → 2.0.0, `clippy` 1.11.0 → 1.12.2, `cmake` 4.5.1 → 4.5.2, `cmake-docs` 4.5.1 → 4.5.2, `code-cli` 1.151.0 → 1.151.1, `dart-sass` 2.1.0 → 2.2.0, `dcd` 0.19.4 → 0.19.5, `docker-agent` 1.171.0 → 1.172.0, `eprover` 3.5 → 3.5.16, `exploitdb` 2026-12-18 → 2026-12-19, `fabric-ai` 1.4.617 → 1.4.619, `fallow` 3.59.0 → 3.59.1, `fern-api` 5.252.2 → 5.252.5, `flix` 0.82.1 → 0.82.2, `foot` 1.28.0 → 1.29.0, `gam` 7.57.00 → 7.57.01, `glci` 0.8.0 → 0.9.0, `glib` 2.90.2 → 2.90.3, `go-parquet-tools` 1.58.5 → 1.58.6 …
+- **Registered 1 casks**: `chatcut`
+- Updated 73 casks: `akuity` 0.34.0-rl.1.0.20261218132852-cee9379f6f9a → 0.34.0-rl.1.0.20261219053314-a943f10a2b4f, `anomaly-hex` 3.9.0 → 3.9.1, `captains-deck` 1.5.10.4 → 1.5.11, `charles` 5.2.3 → 5.2.4, `chatgpt` 26.1215.40051 → 26.1215.41732, `clarify` 1.8.3 → 1.8.4, `claude-devtools` 0.5.0 → 0.6.0, `cog-app` 4070,7832e7303 → 4079,05cbbd470, `core-tunnel` 5.2.2,5011 → 5.2.3,5020, `daedalus-mainnet` 11.6.4,89331,38b31ecb8 → 11.7.0,89426,f4865ed42, `dcp-o-matic` 2.19.3 → 2.19.4, `dcp-o-matic-batch-converter` 2.19.3 → 2.19.4, `dcp-o-matic-combiner` 2.19.3 → 2.19.4, `dcp-o-matic-disk-writer` 2.19.3 → 2.19.4, `dcp-o-matic-editor` 2.19.3 → 2.19.4, `dcp-o-matic-encode-server` 2.19.3 → 2.19.4, `dcp-o-matic-kdm-creator` 2.19.3 → 2.19.4, `dcp-o-matic-player` 2.19.3 → 2.19.4, `dcp-o-matic-playlist-editor` 2.19.3 → 2.19.4, `dolphin@dev` 2609-386,33,a3 → 2609-391,1c,50, `droid` 1.37.0 → 1.38.0, `element@nightly` 2026121801 → 2026121901, `fluxer` 2026.1213.22759 → 2026.1219.40327, `freelens@nightly` 2.2.0-0-nightly-2026-12-18 → 2.2.0-0-nightly-2026-12-19, `gearboy` 3.8.23 → 3.8.24 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-19T05:23:12Z
 
 - Updated 68 formulae: `adrs` 0.13.1 → 0.14.0, `aoe` 1.29.0 → 1.30.0, `apko` 1.5.21 → 1.5.22, `arkade` 0.12.1 → 0.12.2, `asc` 7.21.0 → 7.21.1, `awscli` 2.44.3 → 2.44.5, `bazel-diff` 85.0.0 → 86.0.0, `bbot` 3.1.0_2 → 3.1.1, `bbrew` 2.3.3 → 2.4.0, `bitbucket-cli` 0.43.0 → 0.43.1, `cadence-workflow` 1.4.5 → 1.4.6, `cargo-zigbuild` 0.25.0 → 0.25.1, `certbot` 5.12.0 → 5.12.1, `cfn-lint` 1.63.0 → 1.64.0, `cloudflare-quiche` 0.30.1 → 0.30.2, `cloudformation-cli` 0.2.41_4 → 0.2.42, `dicebear` 11.2.0 → 11.2.1, `docutils` 0.23.1 → 0.23.2, `dolt` 2.8.4 → 2.8.6, `doltgres` 1.5.5 → 1.5.6, `enzyme` 0.0.319 → 0.0.320, `fastapi` 0.168.2 → 0.168.3, `firebase-cli` 16.0.0 → 16.0.1, `fnox` 1.53.0 → 1.54.0, `forcecli` 1.21.0 → 1.22.0 …
