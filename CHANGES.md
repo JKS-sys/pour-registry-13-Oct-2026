@@ -2,6 +2,14 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-19T05:23:12Z
+
+- Updated 68 formulae: `adrs` 0.13.1 → 0.14.0, `aoe` 1.29.0 → 1.30.0, `apko` 1.5.21 → 1.5.22, `arkade` 0.12.1 → 0.12.2, `asc` 7.21.0 → 7.21.1, `awscli` 2.44.3 → 2.44.5, `bazel-diff` 85.0.0 → 86.0.0, `bbot` 3.1.0_2 → 3.1.1, `bbrew` 2.3.3 → 2.4.0, `bitbucket-cli` 0.43.0 → 0.43.1, `cadence-workflow` 1.4.5 → 1.4.6, `cargo-zigbuild` 0.25.0 → 0.25.1, `certbot` 5.12.0 → 5.12.1, `cfn-lint` 1.63.0 → 1.64.0, `cloudflare-quiche` 0.30.1 → 0.30.2, `cloudformation-cli` 0.2.41_4 → 0.2.42, `dicebear` 11.2.0 → 11.2.1, `docutils` 0.23.1 → 0.23.2, `dolt` 2.8.4 → 2.8.6, `doltgres` 1.5.5 → 1.5.6, `enzyme` 0.0.319 → 0.0.320, `fastapi` 0.168.2 → 0.168.3, `firebase-cli` 16.0.0 → 16.0.1, `fnox` 1.53.0 → 1.54.0, `forcecli` 1.21.0 → 1.22.0 …
+- **Registered 1 casks**: `msty-handy`
+- Updated 120 casks: `altserver` 1.8.6 → 1.8.7, `amiberry` 8.5.0 → 8.6.0, `amp-app` 1.0,1690 → 1.0,1700, `anarlog` 2.0.19 → 2.0.20, `antigravity` 2.41.3,4519145484713984 → 2.42.0,6194469217894400, `antigravity-cli` 1.6.0,6289397793030144 → 1.6.1,5833254750781440, `anypointstudio` 7.29.2 → 7.29.3, `appvolume` 0.1.39 → 0.1.40, `aside` 2.0.2650.118 → 2.0.2651.161, `autoclip` 1.7.8 → 1.7.9, `bettertouchtool@alpha` 6.1238,2026121701 → 6.1241,2026121802, `bibigpt` 4.884.0 → 4.887.0, `blitz-gg` 3.0.39 → 3.0.40, `brave-browser` 1.101.66.0,201.66 → 1.101.67.0,201.67, `brave-origin` 1.101.66.0,201.66 → 1.101.67.0,201.67, `brave-origin@nightly` 1.103.49.0,203.49 → 1.104.4.0,204.4, `capso` 1.2.13 → 1.2.14, `capy` 0.12.1 → 0.13.1, `chatgpt` 26.1215.22330 → 26.1215.40051, `claude` 19.39161.1,9ab2d3fb0dee39a67278fb51fcc4e138527c5d7f → 19.39161.4,bdcc341237f0c18e7a65968e2f60a781969860d6, `claude-code` 2.1.345 → 2.1.352, `claude-code@latest` 2.1.352 → 2.1.353, `claude-duet` 1.261217,50165717354 → 1.261218,50395306924, `cloudroom` 208 → 210, `cmake-app` 4.5.1 → 4.5.2 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-18T20:35:29Z
 
 - Updated 77 formulae: `appwrite` 29.0.0 → 29.0.1, `argo` 4.1.7 → 4.1.8, `asc` 7.20.0 → 7.21.0, `ascelerate` 0.37.0 → 0.38.0, `atuin` 18.28.0 → 18.29.0, `azion` 4.29.0 → 4.30.0, `bittensor` 11.3.11 → 11.3.14, `c-blosc2` 3.9.2 → 3.10.0, `chrome-devtools-mcp` 1.16.0 → 1.17.0, `cliproxyapi` 8.1.29 → 8.1.31, `cmctl` 2.6.2 → 2.7.0, `cve-lite-cli` 1.48.0 → 1.49.0, `deja-vu` 0.26.0 → 0.26.1, `delve` 1.27.2 → 1.28.0, `diffle` 0.5.6 → 0.5.7, `editorconfig-checker` 4.0.2 → 4.1.0, `enzyme` 0.0.318 → 0.0.319, `erpc` 0.6.0 → 0.7.0, `exploitdb` 2026-12-17 → 2026-12-18, `fabric-ai` 1.4.615 → 1.4.617, `fastapi` 0.168.1 → 0.168.2, `flex` 2.7.23 → 2.7.24, `freerdp` 3.34.2 → 3.35.0, `fresh-editor` 0.5.12 → 0.5.13, `gdown` 6.5.2_1 → 7.0.0 …
