@@ -2,6 +2,15 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-19T19:51:48Z
+
+- **Registered 2 formulae**: `f5c`, `pynitrokey`
+- Updated 65 formulae: `acryl` 0.4.3 → 0.4.4, `agent-deck` 1.16.45 → 1.16.46, `aqua` 2.66.4 → 2.66.6, `arturo` 0.11.0 → 0.11.1, `asc` 7.21.1 → 7.21.2, `ast-bro` 4.11.0 → 4.12.0, `aws-sdk-cpp` 1.11.953 → 1.11.954, `backgroundremover` 0.4.5_3 → 0.4.5_4, `bazel` 9.3.3 → 9.4.0, `chisel-tunnel` 1.12.1 → 1.13.1, `cloudflare-cli` 1.1.0 → 1.2.0, `context7-mcp` 4.9.14 → 4.9.15, `cookcli` 0.43.0 → 0.43.1, `croaring` 5.6.1 → 5.7.0, `ctx7` 0.13.5 → 0.13.6, `ddns-go` 6.18.2 → 6.18.3, `deepline` 0.4.118 → 0.4.124, `fastfetch` 2.73.0 → 2.73.1, `gcsfuse` 4.1.0 → 4.1.1, `grokj2k` 22.0.0 → 22.1.0, `humanbound` 2.17.0 → 2.18.0, `immich-cli` 3.4.3 → 4.0.0, `infisical` 0.46.2 → 0.46.3, `instead` 3.6.0 → 3.6.1, `jcode` 1.11.2 → 1.11.7 …
+- **Registered 1 casks**: `strata-files`
+- Updated 50 casks: `agent-orchestrator` 0.16.1 → 0.16.2, `alma` 0.4.2802 → 0.4.2846, `amp-app` 1.0,1700 → 1.0,1710, `appgridmac` 1.2.17 → 1.2.18, `bloopemail` 1.8.5 → 1.8.11, `cc-switch` 4.0.58 → 4.0.59, `clickhouse` 26.11.24.18-stable → 26.11.25.11-stable, `cloudroom` 210 → 211, `cuadriver` 0.77.0 → 0.78.0, `dawn` 0.2.0.561 → 0.2.0.563, `desktop-composer` 1.2 → 1.3, `dockfix` 5.6.0 → 5.6.1, `dolphin@dev` 2609-391,1c,50 → 2609-396,9d,53, `firefox@nightly` 164.0a1,2026-12-18-21-38-29 → 164.0a1,2026-12-19-08-52-30, `font-chiron-hei-hk` 2.609 → 2.610, `font-chiron-sung-hk` 1.024 → 1.025, `font-sketchybar-app-font` 3.0.53 → 3.0.54, `freellmapi` 0.16.77 → 0.16.78, `hyperframes` 1841,6b14a35c0 → 1846,398fa1b72, `koharu` 0.125.0 → 0.126.0, `lap` 0.4.1 → 0.4.2, `linearmouse` 0.13.0 → 0.14.0, `linearmouse@beta` 0.14.0-beta.1 → 0.14.0, `magpie` 0.1.6750 → 0.1.6775, `mangodisk` 3.0.1 → 3.0.2 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-19T14:16:33Z
 
 - **Registered 2 formulae**: `ast-bro`, `rclip`
