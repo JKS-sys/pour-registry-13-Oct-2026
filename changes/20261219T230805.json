@@ -1,0 +1,205 @@
+{
+ "synced_at": "2026-12-19T23:08:05Z",
+ "casks": {
+  "added": [],
+  "removed": [],
+  "updated": [
+   {
+    "from": "211",
+    "name": "cloudroom",
+    "to": "212"
+   },
+   {
+    "from": "5.1.4,10065,6b1f1ee943",
+    "name": "companion",
+    "to": "5.1.5,10077,16804076de"
+   },
+   {
+    "from": "1.37.0",
+    "name": "factory",
+    "to": "1.38.0"
+   },
+   {
+    "from": "5.9.4",
+    "name": "geph",
+    "to": "5.9.5"
+   },
+   {
+    "from": "8.3.0",
+    "name": "gitify",
+    "to": "8.4.0"
+   },
+   {
+    "from": "1846,398fa1b72",
+    "name": "hyperframes",
+    "to": "1851,4d14063e2"
+   },
+   {
+    "from": "4.0.1.5,121826",
+    "name": "idrive",
+    "to": "4.0.1.6,121926"
+   },
+   {
+    "from": "1.3.1",
+    "name": "macsvg",
+    "to": "1.4.0"
+   },
+   {
+    "from": "0.1.6775",
+    "name": "magpie",
+    "to": "0.1.6800"
+   },
+   {
+    "from": "5.78.4,9b9ecba6-f6eb-444c-865a-fd682a9173de",
+    "name": "mongrel",
+    "to": "5.78.5,d0256841-5730-466f-af0c-b39a0646597b"
+   },
+   {
+    "from": "0.4.93",
+    "name": "motty",
+    "to": "0.4.94"
+   },
+   {
+    "from": "0.22.0",
+    "name": "paseo",
+    "to": "0.22.1"
+   },
+   {
+    "from": "2026.3739",
+    "name": "solar2d",
+    "to": "2026.3740"
+   },
+   {
+    "from": "1.0.2",
+    "name": "tavotto",
+    "to": "1.0.3"
+   },
+   {
+    "from": "69.4.0",
+    "name": "vercel",
+    "to": "69.5.1"
+   },
+   {
+    "from": "2.7.0",
+    "name": "willow-voice",
+    "to": "2.7.2"
+   },
+   {
+    "from": "3.1.1",
+    "name": "yesplaymusic",
+    "to": "3.2.0"
+   }
+  ]
+ },
+ "formulae": {
+  "added": [],
+  "removed": [],
+  "updated": [
+   {
+    "from": "6.0.19",
+    "name": "analog",
+    "to": "6.0.20"
+   },
+   {
+    "from": "0.42.0",
+    "name": "apm",
+    "to": "1.0.0"
+   },
+   {
+    "from": "0.5",
+    "name": "bootterm",
+    "to": "0.6"
+   },
+   {
+    "from": "342",
+    "name": "diffoscope",
+    "to": "343"
+   },
+   {
+    "from": "4.1.3",
+    "name": "gamdl",
+    "to": "5.0"
+   },
+   {
+    "from": "0.5.1",
+    "name": "gonzo",
+    "to": "0.5.2"
+   },
+   {
+    "from": "2.5.2",
+    "name": "html2markdown",
+    "to": "2.5.3"
+   },
+   {
+    "from": "0.34.105",
+    "name": "letta-code",
+    "to": "0.34.106"
+   },
+   {
+    "from": "5.71.0",
+    "name": "linode-cli",
+    "to": "5.72.0"
+   },
+   {
+    "from": "2026-02-08",
+    "name": "marksman",
+    "to": "2026-12-18"
+   },
+   {
+    "from": "0.16.1",
+    "name": "marmot",
+    "to": "0.16.3"
+   },
+   {
+    "from": "1.8.40",
+    "name": "mcp-publisher",
+    "to": "1.8.41"
+   },
+   {
+    "from": "9.19.3",
+    "name": "neonctl",
+    "to": "9.21.0"
+   },
+   {
+    "from": "2.1.2",
+    "name": "overturemaps",
+    "to": "2.2.0"
+   },
+   {
+    "from": "1.21.0",
+    "name": "pyqt-builder",
+    "to": "1.22.0"
+   },
+   {
+    "from": "5.0.2",
+    "name": "rollup",
+    "to": "5.0.4"
+   },
+   {
+    "from": "2.13.0",
+    "name": "salmon",
+    "to": "2.14.0"
+   },
+   {
+    "from": "1.51.0",
+    "name": "sandvault",
+    "to": "1.52.0"
+   },
+   {
+    "from": "0.21.0",
+    "name": "sccache",
+    "to": "0.22.0"
+   },
+   {
+    "from": "5.114.0",
+    "name": "webpack",
+    "to": "5.114.1"
+   },
+   {
+    "from": "0.3.4",
+    "name": "zerolang",
+    "to": "0.12.0"
+   }
+  ]
+ }
+}

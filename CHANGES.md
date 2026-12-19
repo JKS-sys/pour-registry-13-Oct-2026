@@ -2,6 +2,13 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-19T23:08:05Z
+
+- Updated 21 formulae: `analog` 6.0.19 → 6.0.20, `apm` 0.42.0 → 1.0.0, `bootterm` 0.5 → 0.6, `diffoscope` 342 → 343, `gamdl` 4.1.3 → 5.0, `gonzo` 0.5.1 → 0.5.2, `html2markdown` 2.5.2 → 2.5.3, `letta-code` 0.34.105 → 0.34.106, `linode-cli` 5.71.0 → 5.72.0, `marksman` 2026-02-08 → 2026-12-18, `marmot` 0.16.1 → 0.16.3, `mcp-publisher` 1.8.40 → 1.8.41, `neonctl` 9.19.3 → 9.21.0, `overturemaps` 2.1.2 → 2.2.0, `pyqt-builder` 1.21.0 → 1.22.0, `rollup` 5.0.2 → 5.0.4, `salmon` 2.13.0 → 2.14.0, `sandvault` 1.51.0 → 1.52.0, `sccache` 0.21.0 → 0.22.0, `webpack` 5.114.0 → 5.114.1, `zerolang` 0.3.4 → 0.12.0
+- Updated 17 casks: `cloudroom` 211 → 212, `companion` 5.1.4,10065,6b1f1ee943 → 5.1.5,10077,16804076de, `factory` 1.37.0 → 1.38.0, `geph` 5.9.4 → 5.9.5, `gitify` 8.3.0 → 8.4.0, `hyperframes` 1846,398fa1b72 → 1851,4d14063e2, `idrive` 4.0.1.5,121826 → 4.0.1.6,121926, `macsvg` 1.3.1 → 1.4.0, `magpie` 0.1.6775 → 0.1.6800, `mongrel` 5.78.4,9b9ecba6-f6eb-444c-865a-fd682a9173de → 5.78.5,d0256841-5730-466f-af0c-b39a0646597b, `motty` 0.4.93 → 0.4.94, `paseo` 0.22.0 → 0.22.1, `solar2d` 2026.3739 → 2026.3740, `tavotto` 1.0.2 → 1.0.3, `vercel` 69.4.0 → 69.5.1, `willow-voice` 2.7.0 → 2.7.2, `yesplaymusic` 3.1.1 → 3.2.0
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-19T19:51:48Z
 
 - **Registered 2 formulae**: `f5c`, `pynitrokey`
