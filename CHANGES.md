@@ -2,6 +2,16 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-20T20:08:16Z
+
+- **Registered 3 formulae**: `darkline-cli`, `seven-kingdoms-ambition`, `zshireki`
+- **De-registered 1 formulae**: `zsh-history-enquirer`
+- Updated 19 formulae: `asc` 7.21.2 → 7.21.3, `commitizen` 4.20.1 → 4.20.2, `dagu` 2.30.1 → 2.31.1, `deepline` 0.4.124 → 0.4.136, `flang` 23.1.7 → 23.1.8, `helix-db` 3.10.0 → 3.10.1, `lld` 23.1.7 → 23.1.8, `lldb` 23.1.7_1 → 23.1.8, `llvm` 23.1.7_1 → 23.1.8, `morphe` 2.7.0 → 2.8.0, `panache` 3.21.0 → 3.21.1, `pulumi` 3.281.0 → 3.282.0, `pydantic-ai-pax` 0.82.0 → 0.83.0, `schemathesis` 4.36.3 → 4.36.4, `swc` 1.16.31 → 1.16.32, `trealla-prolog` 4.1.35 → 4.1.39, `verovio` 6.4.1 → 6.5.0, `wasi-runtimes` 23.1.7 → 23.1.8, `zot` 0.5.11 → 0.5.12
+- **Registered 1 casks**: `mrbizarro-phosphene`
+- Updated 42 casks: `alma` 0.4.2846 → 0.4.2910, `amp-app` 1.0,1710 → 1.0,1720, `autoclip` 1.7.9 → 1.8.0, `bettermacwidgets` 2.32.0 → 2.33.0, `bibigpt` 4.887.0 → 4.889.0, `blave` 0.2.3 → 0.2.4, `bytemail` 2.0.9 → 2.0.10, `clickhouse` 26.12.1.2964-stable → 26.12.2.9-stable, `cloudroom` 212 → 213, `drivecraft` 0.28.0 → 0.29.0, `effectcraft` 0.26.0 → 0.27.0, `firefox@nightly` 164.0a1,2026-12-19-21-34-07 → 164.0a1,2026-12-20-09-44-23, `free42-binary` 3.5.5f → 3.5.6, `free42-decimal` 3.5.5f → 3.5.6, `itsytv` 1.11.1 → 1.11.2, `kettu` 0.1.85 → 0.1.86, `koharu` 0.127.0 → 0.127.1, `magpie` 0.1.6900 → 0.1.6925, `mcreator` 2026.3.49611 → 2026.3.51715, `meetingrecorder` 1.6.12 → 1.6.14, `mi` 3.10.1 → 3.10.2, `mi@beta` 3.10.1 → 3.10.2, `mixxx@snapshot` 2.7-alpha-471-g4e37c4fc6d → 2.7-alpha-473-ge3ea9ee3b4, `motty` 0.4.95 → 0.4.96, `omniwm` 0.9.5 → 0.9.6 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-20T14:37:27Z
 
 - **Registered 1 formulae**: `textql`

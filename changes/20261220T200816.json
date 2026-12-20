@@ -1,0 +1,328 @@
+{
+ "synced_at": "2026-12-20T20:08:16Z",
+ "casks": {
+  "added": [
+   "mrbizarro-phosphene"
+  ],
+  "removed": [],
+  "updated": [
+   {
+    "from": "0.4.2846",
+    "name": "alma",
+    "to": "0.4.2910"
+   },
+   {
+    "from": "1.0,1710",
+    "name": "amp-app",
+    "to": "1.0,1720"
+   },
+   {
+    "from": "1.7.9",
+    "name": "autoclip",
+    "to": "1.8.0"
+   },
+   {
+    "from": "2.32.0",
+    "name": "bettermacwidgets",
+    "to": "2.33.0"
+   },
+   {
+    "from": "4.887.0",
+    "name": "bibigpt",
+    "to": "4.889.0"
+   },
+   {
+    "from": "0.2.3",
+    "name": "blave",
+    "to": "0.2.4"
+   },
+   {
+    "from": "2.0.9",
+    "name": "bytemail",
+    "to": "2.0.10"
+   },
+   {
+    "from": "26.12.1.2964-stable",
+    "name": "clickhouse",
+    "to": "26.12.2.9-stable"
+   },
+   {
+    "from": "212",
+    "name": "cloudroom",
+    "to": "213"
+   },
+   {
+    "from": "0.28.0",
+    "name": "drivecraft",
+    "to": "0.29.0"
+   },
+   {
+    "from": "0.26.0",
+    "name": "effectcraft",
+    "to": "0.27.0"
+   },
+   {
+    "from": "164.0a1,2026-12-19-21-34-07",
+    "name": "firefox@nightly",
+    "to": "164.0a1,2026-12-20-09-44-23"
+   },
+   {
+    "from": "3.5.5f",
+    "name": "free42-binary",
+    "to": "3.5.6"
+   },
+   {
+    "from": "3.5.5f",
+    "name": "free42-decimal",
+    "to": "3.5.6"
+   },
+   {
+    "from": "1.11.1",
+    "name": "itsytv",
+    "to": "1.11.2"
+   },
+   {
+    "from": "0.1.85",
+    "name": "kettu",
+    "to": "0.1.86"
+   },
+   {
+    "from": "0.127.0",
+    "name": "koharu",
+    "to": "0.127.1"
+   },
+   {
+    "from": "0.1.6900",
+    "name": "magpie",
+    "to": "0.1.6925"
+   },
+   {
+    "from": "2026.3.49611",
+    "name": "mcreator",
+    "to": "2026.3.51715"
+   },
+   {
+    "from": "1.6.12",
+    "name": "meetingrecorder",
+    "to": "1.6.14"
+   },
+   {
+    "from": "3.10.1",
+    "name": "mi",
+    "to": "3.10.2"
+   },
+   {
+    "from": "3.10.1",
+    "name": "mi@beta",
+    "to": "3.10.2"
+   },
+   {
+    "from": "2.7-alpha-471-g4e37c4fc6d",
+    "name": "mixxx@snapshot",
+    "to": "2.7-alpha-473-ge3ea9ee3b4"
+   },
+   {
+    "from": "0.4.95",
+    "name": "motty",
+    "to": "0.4.96"
+   },
+   {
+    "from": "0.9.5",
+    "name": "omniwm",
+    "to": "0.9.6"
+   },
+   {
+    "from": "1.4.5",
+    "name": "open-science",
+    "to": "1.4.6"
+   },
+   {
+    "from": "1.5.5f",
+    "name": "plus42-binary",
+    "to": "1.5.6"
+   },
+   {
+    "from": "1.5.5f",
+    "name": "plus42-decimal",
+    "to": "1.5.6"
+   },
+   {
+    "from": "6.8",
+    "name": "proxygen-app",
+    "to": "7.0"
+   },
+   {
+    "from": "0.2.13",
+    "name": "quiet-md",
+    "to": "0.2.14"
+   },
+   {
+    "from": "2.3.0",
+    "name": "raven-reader",
+    "to": "2.4.0"
+   },
+   {
+    "from": "0.44.0",
+    "name": "screendrop",
+    "to": "0.45.0"
+   },
+   {
+    "from": "0.1.24",
+    "name": "shellrs",
+    "to": "0.1.25"
+   },
+   {
+    "from": "1.8.0",
+    "name": "slidepilot",
+    "to": "2.2"
+   },
+   {
+    "from": "5.0.0",
+    "name": "sonic-pi",
+    "to": "5.1.0"
+   },
+   {
+    "from": "1.239.0,418",
+    "name": "sozoro",
+    "to": "1.239.1,419"
+   },
+   {
+    "from": "3.1.4",
+    "name": "stats",
+    "to": "3.1.5"
+   },
+   {
+    "from": "0.8.2",
+    "name": "suzuri",
+    "to": "0.9.0"
+   },
+   {
+    "from": "0.7.1",
+    "name": "telari",
+    "to": "0.7.2"
+   },
+   {
+    "from": "164.0a1,2026-12-18-10-17-16",
+    "name": "thunderbird@daily",
+    "to": "164.0a1,2026-12-19-22-52-28"
+   },
+   {
+    "from": "1.89.0",
+    "name": "wizcli",
+    "to": "1.90.0"
+   },
+   {
+    "from": "4.15.0",
+    "name": "znote",
+    "to": "4.16.0"
+   }
+  ]
+ },
+ "formulae": {
+  "added": [
+   "darkline-cli",
+   "seven-kingdoms-ambition",
+   "zshireki"
+  ],
+  "removed": [
+   "zsh-history-enquirer"
+  ],
+  "updated": [
+   {
+    "from": "7.21.2",
+    "name": "asc",
+    "to": "7.21.3"
+   },
+   {
+    "from": "4.20.1",
+    "name": "commitizen",
+    "to": "4.20.2"
+   },
+   {
+    "from": "2.30.1",
+    "name": "dagu",
+    "to": "2.31.1"
+   },
+   {
+    "from": "0.4.124",
+    "name": "deepline",
+    "to": "0.4.136"
+   },
+   {
+    "from": "23.1.7",
+    "name": "flang",
+    "to": "23.1.8"
+   },
+   {
+    "from": "3.10.0",
+    "name": "helix-db",
+    "to": "3.10.1"
+   },
+   {
+    "from": "23.1.7",
+    "name": "lld",
+    "to": "23.1.8"
+   },
+   {
+    "from": "23.1.7_1",
+    "name": "lldb",
+    "to": "23.1.8"
+   },
+   {
+    "from": "23.1.7_1",
+    "name": "llvm",
+    "to": "23.1.8"
+   },
+   {
+    "from": "2.7.0",
+    "name": "morphe",
+    "to": "2.8.0"
+   },
+   {
+    "from": "3.21.0",
+    "name": "panache",
+    "to": "3.21.1"
+   },
+   {
+    "from": "3.281.0",
+    "name": "pulumi",
+    "to": "3.282.0"
+   },
+   {
+    "from": "0.82.0",
+    "name": "pydantic-ai-pax",
+    "to": "0.83.0"
+   },
+   {
+    "from": "4.36.3",
+    "name": "schemathesis",
+    "to": "4.36.4"
+   },
+   {
+    "from": "1.16.31",
+    "name": "swc",
+    "to": "1.16.32"
+   },
+   {
+    "from": "4.1.35",
+    "name": "trealla-prolog",
+    "to": "4.1.39"
+   },
+   {
+    "from": "6.4.1",
+    "name": "verovio",
+    "to": "6.5.0"
+   },
+   {
+    "from": "23.1.7",
+    "name": "wasi-runtimes",
+    "to": "23.1.8"
+   },
+   {
+    "from": "0.5.11",
+    "name": "zot",
+    "to": "0.5.12"
+   }
+  ]
+ }
+}
