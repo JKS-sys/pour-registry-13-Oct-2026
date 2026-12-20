@@ -2,6 +2,13 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-20T23:39:04Z
+
+- Updated 43 formulae: `alevin-fry` 0.19.0 → 0.20.0, `appstream` 1.2.3 → 1.2.4, `arcane-cli` 3.4.1 → 3.4.2, `arxiv_latex_cleaner` 1.4.4 → 1.4.5, `b4n` 1.5.0 → 1.6.0, `backlog-md` 2.0.0 → 2.0.2, `bgpq3` 0.1.38 → 0.1.39, `bkmr` 8.11.4 → 8.12.0, `bwm-ng` 0.6.3 → 0.7, `cargo-binstall` 1.30.0 → 1.31.0, `ccusage` 20.1.3 → 20.1.4, `chainloop-cli` 1.142.2 → 1.142.3, `clippy` 1.12.2 → 1.12.3, `cppcms` 2.0.2 → 2.0.3, `cx` 0.1.39 → 0.1.40, `dartsim` 6.20.5 → 6.20.6, `effectcraft-cli` 0.26.0 → 0.27.0, `fedify` 2.4.6 → 2.4.7, `flowrs` 0.18.1 → 0.18.2, `ipatool` 2.8.1 → 2.8.2, `jd` 2.5.0 → 2.5.1, `keep-sorted` 0.11.1 → 0.12.0, `keploy` 3.8.5 → 3.8.6, `mackup` 0.11.4 → 0.12.0, `markdown-oxide` 0.25.12 → 0.26.0 …
+- Updated 55 casks: `amp-app` 1.0,1720 → 1.0,1730, `aptible` 1.0.8 → 1.1.0, `batteries` 3.1.8 → 3.1.9, `cloudroom` 213 → 214, `comet` 158.0.8127.331 → 159.0.8154.481, `cuadriver` 0.79.3 → 0.81.1, `dawn` 0.2.0.563 → 0.2.0.564, `dbeaver-community` 26.3.0 → 26.3.1, `deviceshelf` 1.9.98 → 1.10.0, `devin-cli` 3000.17.20 → 3000.17.27, `diffcode` 0.39.0 → 0.48.0, `diri` 2.0.14 → 2.0.15, `emdash` 1.2.19 → 1.2.20, `enclave` 2026.6.3 → 2026.12.20, `equibop` 3.3.7 → 3.3.8, `flutterflow` 7.2.74 → 7.2.75, `fore-studio-vitals` 1.16.13 → 1.17, `franz` 6.13.0 → 6.13.1, `ghostex` 13.8.0 → 13.9.0, `google-chrome@canary` 162.0.8228.0 → 162.0.8229.0, `grandtotal` 10.1.1 → 10.1.1.1, `hagimimonitordirect` 1.8.5 → 1.8.6, `handbrake-app` 1.11.2 → 1.12.0, `hotovo-aider-desk` 0.96.0 → 0.97.0, `hyperframes` 1851,4d14063e2 → 1871,7b076d584 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-20T20:08:16Z
 
 - **Registered 3 formulae**: `darkline-cli`, `seven-kingdoms-ambition`, `zshireki`
