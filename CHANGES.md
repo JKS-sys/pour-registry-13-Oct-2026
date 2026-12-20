@@ -2,6 +2,15 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-20T05:13:01Z
+
+- **Registered 1 formulae**: `materialcraft-cli`
+- Updated 55 formulae: `acryl` 0.4.4 → 0.4.5, `ada-url` 4.1.1_1 → 4.1.1_2, `alejandra` 6.0.1 → 6.1.0, `asio` 1.38.2 → 1.40.0, `aube` 2.12.1 → 2.13.0, `auto-editor` 31.12.0 → 31.13.0, `cliproxyapi` 8.1.31 → 8.1.32, `croaring` 5.7.0 → 5.7.1, `cyphernetes` 0.18.2 → 1.0.0, `d2` 0.11.0 → 0.12.0, `dnscontrol` 5.12.0 → 5.13.0, `evince` 48.5 → 48.6, `joern` 4.0.714 → 4.0.715, `kube-ps1` 1.0.0 → 1.0.1, `ladybug` 0.23.1 → 0.24.0, `letta-code` 0.34.106 → 0.34.108, `libcbor` 0.15.1 → 0.15.2, `mago` 1.67.0 → 1.68.0, `merman-cli` 0.13.0 → 0.13.1, `merve` 1.2.3 → 1.2.3_1, `mise` 2026.12.13 → 2026.12.14, `mistral-vibe` 3.2.5 → 3.2.7, `moor` 2.19.10 → 2.20.0, `mpich` 5.0.2 → 5.0.3, `node` 26.15.1 → 26.15.1_1 …
+- **Registered 3 casks**: `darkline`, `parallel-code`, `patchy`
+- Updated 44 casks: `atomic-wallet` 2.106.12 → 2.106.13, `bramble` 0.28.0 → 0.29.0, `capso` 1.2.14 → 1.3.0, `chemdoodle` 13.0.0 → 13.0.1, `clamshell` 2.3.0,257 → 2.3.1,258, `clickhouse` 26.11.25.11-stable → 26.12.1.2964-stable, `cuadriver` 0.78.0 → 0.79.0, `diri` 2.0.13 → 2.0.14, `dockdoor` 1.42.5 → 1.42.6, `dockdoor-pro` 1.9.5 → 1.9.6, `dolphin@dev` 2609-396,9d,53 → 2609-398,b0,21, `equibop` 3.3.6 → 3.3.7, `firefox@nightly` 164.0a1,2026-12-19-08-52-30 → 164.0a1,2026-12-19-21-34-07, `flutterflow` 7.2.73 → 7.2.74, `google-chrome@canary` 162.0.8226.0 → 162.0.8227.0, `ibkr` 4.2d → 4.3d, `koharu` 0.126.0 → 0.126.1, `kugelblitz` 1.5.6 → 1.6, `lm-studio` 0.4.31,1 → 0.4.32,3, `lm-studio-bionic` 1.2.6,2 → 1.2.7,12, `macloggerdx@beta` 6.64b16 → 6.64b17, `magpie` 0.1.6800 → 0.1.6850, `mindroom` 2026.12.560 → 2026.12.570, `mixxx` 2.5.6 → 2.5.7, `mixxx@snapshot` 2.7-alpha-470-ge5dd8ca453 → 2.7-alpha-471-g4e37c4fc6d …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-19T23:08:05Z
 
 - Updated 21 formulae: `analog` 6.0.19 → 6.0.20, `apm` 0.42.0 → 1.0.0, `bootterm` 0.5 → 0.6, `diffoscope` 342 → 343, `gamdl` 4.1.3 → 5.0, `gonzo` 0.5.1 → 0.5.2, `html2markdown` 2.5.2 → 2.5.3, `letta-code` 0.34.105 → 0.34.106, `linode-cli` 5.71.0 → 5.72.0, `marksman` 2026-02-08 → 2026-12-18, `marmot` 0.16.1 → 0.16.3, `mcp-publisher` 1.8.40 → 1.8.41, `neonctl` 9.19.3 → 9.21.0, `overturemaps` 2.1.2 → 2.2.0, `pyqt-builder` 1.21.0 → 1.22.0, `rollup` 5.0.2 → 5.0.4, `salmon` 2.13.0 → 2.14.0, `sandvault` 1.51.0 → 1.52.0, `sccache` 0.21.0 → 0.22.0, `webpack` 5.114.0 → 5.114.1, `zerolang` 0.3.4 → 0.12.0
