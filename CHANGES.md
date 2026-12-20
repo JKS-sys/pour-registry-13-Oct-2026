@@ -2,6 +2,15 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-20T14:37:27Z
+
+- **Registered 1 formulae**: `textql`
+- Updated 46 formulae: `adrs` 0.14.1 → 0.15.0, `cdk8s` 2.207.96 → 2.207.97, `concord` 2.7.4 → 2.8.0, `dartsim` 6.20.4 → 6.20.5, `designcraft-cli` 0.22.0 → 0.23.0, `f3d` 4.0.1_1 → 4.0.1_2, `fabric-ai` 1.4.619 → 1.4.620, `fern-api` 5.252.5 → 5.254.0, `flow` 0.348.0 → 0.349.0, `fobis` 4.0.3 → 4.0.4, `fuc` 3.2.1 → 3.3.0, `gmsh` 5.0.0 → 5.0.0_1, `gopass` 1.18.0 → 1.18.1, `jackett` 0.25.221 → 0.25.225, `just` 1.59.0 → 1.60.0, `kor` 0.7.3 → 0.8.0, `libnghttp3` 1.19.0 → 1.20.0, `libngtcp2` 1.26.0 → 1.27.0, `libopenmpt` 0.8.10 → 0.8.11, `libtatsu` 1.1.1 → 1.2.0, `libuvc` 0.0.9 → 0.0.10, `msolve` 0.11.0 → 0.12.0, `neonctl` 9.21.0 → 9.22.2, `network-doctor` 2.5.2 → 2.6.0, `nift` 4.16.0 → 4.18.0 …
+- **Registered 4 casks**: `diffcode`, `drivecraft`, `tauon`, `yab`
+- Updated 55 casks: `agentiloop-agent` 1.1.108.308 → 1.1.112.312, `airdash` 2.0.158 → 3.0.0, `akuity` 0.34.0-rl.1.0.20261219053314-a943f10a2b4f → 0.34.0-rl.1.0.20261220023312-8aace59cfaf4, `ardia` 0.2.51 → 0.2.52, `baidunetdisk` 8.11.2 → 8.11.7, `bloopemail` 1.8.11 → 1.8.13, `capso` 1.3.0 → 1.4.0, `cherry-studio` 2.2.8 → 2.2.9, `clash-party` 2.0.5 → 2.0.6, `cuadriver` 0.79.0 → 0.79.3, `designcraft` 0.22.0 → 0.23.0, `diversion` 1.6.1945 → 1.6.1977, `element@nightly` 2026121901 → 2026122001, `enviouswispr` 2.6.3 → 2.6.4, `excalidrawz` 3.0.1 → 3.1.1, `freelens@nightly` 2.2.0-0-nightly-2026-12-19 → 2.2.0-0-nightly-2026-12-20, `freellmapi` 0.16.78 → 0.16.79, `ghostty@tip` 19184,18a63623ef8699cfe2c98e1c001935613c9d362d → 19196,ef34846e7d3b73c50fee4a9160528ffdc3df6539, `gloom` 0.21.3 → 0.21.4, `google-chrome@canary` 162.0.8227.0 → 162.0.8228.0, `grok-bot` 1.13.1 → 1.14.0, `hermes-desktop` 1.0.7,rc.1 → 1.0.8,rc.1, `iterm2@nightly` 3_7_20261219 → 3_7_20261220, `kiwidesk` 6.3.0 → 6.4.0, `koharu` 0.126.1 → 0.127.0 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-20T05:13:01Z
 
 - **Registered 1 formulae**: `materialcraft-cli`
