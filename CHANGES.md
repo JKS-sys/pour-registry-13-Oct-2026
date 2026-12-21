@@ -2,6 +2,15 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-21T17:57:45Z
+
+- **Registered 1 formulae**: `darnit`
+- Updated 92 formulae: `apache-arrow` 26.0.1_5 → 26.0.1_6, `apache-flink` 2.3.1 → 2.4.0, `asc` 7.21.3 → 7.21.4, `astgen` 3.57.0 → 3.58.0, `azqr` 4.3.3 → 4.4.0, `aztfexport` 0.21.0 → 0.21.1, `backlog-md` 2.0.3 → 2.0.4, `beads` 1.4.0 → 1.4.1, `berglas` 2.0.21 → 2.0.22, `c-blosc2` 3.10.0 → 3.10.1, `cdk8s` 2.207.97 → 2.207.98, `clippy` 1.12.3 → 1.13.0, `cloudquery` 6.52.0 → 6.52.1, `collectd` 6.3.0 → 6.4.0, `commitizen` 4.20.2 → 4.20.5, `cweb` 4.12.2 → 4.12.3, `cycode` 3.28.3 → 3.29.0, `darkline-cli` 1.3.1 → 1.4.0, `dbx-cli` 0.4.154 → 0.4.155, `ddcutil` 3.0.2 → 3.0.3, `dexter-lsp` 0.8.1 → 0.8.2, `doctl` 2.19.0 → 2.20.0, `docuum` 0.27.4 → 0.27.5, `erlang` 29.2 → 29.2.1, `erlang@28` 28.5.0.10 → 28.5.0.11 …
+- **Registered 4 casks**: `crossdesk`, `dbcode`, `fenn`, `stencil-tern`
+- Updated 76 casks: `amp-app` 1.0,1740 → 1.0,1750, `atv-remote` 2.2.1 → 2.3.1, `bambu-connect` 2.6.0-beta.0 → 2.7.1-beta.12, `beeper` 4.3.446 → 4.3.448, `bloom` 1.6.1 → 1.6.2, `canon-mg2500-driver` 16.91.1.0,06,0100011526,6 → 16.92.0.0,07,0100011526,6, `chatcut` 0.12.23 → 0.12.27, `cisdem-duplicate-finder` 7.0.0 → 7.0.1, `claude-duet` 1.261218,50395306924 → 1.261220,50675216645, `cog-app` 4079,05cbbd470 → 4084,c23434fe8, `copilot-cli@prerelease` 1.0.129-5 → 1.0.130-1, `craft-agents` 0.16.4 → 0.16.5, `crypt` 0.2.2,cb19452be727ac024d69b2cec85599d3a52b3cceee64fe309dfda1861f3374c5 → 0.2.3,c07a139967f217c4b5cf35e2eb9445a26166bf1dd0d5c9f1d1f53f3313d827f9, `cuadriver` 0.81.1 → 0.82.1, `darkline` 1.3.1 → 1.4.0, `diffcode` 0.48.0 → 0.49.0, `diversion` 1.6.1977 → 1.6.2014, `dockside` 2.9.48 → 2.9.49, `element@nightly` 2026122001 → 2026122101, `emclient@beta` 11.1.284 → 11.1.469, `emdash` 1.2.20 → 1.2.21, `emeet-studio` 2.0.8,20261208_103702 → 2.0.9,20261218_103505, `fore-studio-vitals` 1.17 → 1.17.1, `freelens@nightly` 2.2.0-0-nightly-2026-12-20 → 2.2.0-0-nightly-2026-12-21, `freellmapi` 0.16.79 → 0.16.80 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-21T05:49:34Z
 
 - Updated 34 formulae: `algernon` 1.19.2 → 1.19.3, `aliyun-cli` 3.7.0 → 3.7.1, `ansifilter` 2.24 → 2.25, `anubis` 1.29.0 → 1.29.1, `backlog-md` 2.0.2 → 2.0.3, `bazel-diff` 86.0.0 → 87.0.0, `bittensor` 11.3.14 → 11.3.15, `bkcrack` 1.8.1 → 1.8.2, `cliproxyapi` 8.1.32 → 8.1.33, `cryptominisat` 5.18.1 → 5.19.0, `darkline-cli` 1.2.0 → 1.3.1, `ghorg` 1.11.18 → 1.11.19, `go-camo` 3.1 → 3.2, `handbrake` 1.11.2_1 → 1.12.0, `letta-code` 0.34.108 → 0.34.110, `merve` 1.2.3_1 → 1.2.4, `meson` 1.12.1_1 → 1.13.0, `oh-my-agent` 27.7.0 → 27.7.1, `oxvg` 0.0.10 → 0.0.11, `pake` 3.22.0 → 3.23.0, `psalm` 7.45.2 → 7.46.0, `qpdf` 12.4.3 → 12.4.4, `qwen-code` 0.30.6 → 0.30.8, `rclip` 5.1.2 → 5.1.3, `rumdl` 0.4.2 → 0.4.3 …
