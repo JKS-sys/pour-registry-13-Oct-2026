@@ -1,0 +1,276 @@
+{
+ "synced_at": "2026-12-21T05:49:34Z",
+ "casks": {
+  "added": [
+   "atomic-chat",
+   "crypt",
+   "easyeda-pro",
+   "myagents",
+   "op-studio"
+  ],
+  "removed": [],
+  "updated": [
+   {
+    "from": "1.0,1730",
+    "name": "amp-app",
+    "to": "1.0,1740"
+   },
+   {
+    "from": "6.1241,2026121802",
+    "name": "bettertouchtool@alpha",
+    "to": "6.1244,2026122101"
+   },
+   {
+    "from": "1.4.0",
+    "name": "capso",
+    "to": "1.4.1"
+   },
+   {
+    "from": "214",
+    "name": "cloudroom",
+    "to": "215"
+   },
+   {
+    "from": "1.2.0",
+    "name": "darkline",
+    "to": "1.3.1"
+   },
+   {
+    "from": "32.8.8",
+    "name": "drawio",
+    "to": "33.0.6"
+   },
+   {
+    "from": "164.0a1,2026-12-20-09-44-23",
+    "name": "firefox@nightly",
+    "to": "164.0a1,2026-12-20-20-52-13"
+   },
+   {
+    "from": "0.1.86",
+    "name": "kettu",
+    "to": "0.1.88"
+   },
+   {
+    "from": "2.0.85",
+    "name": "loom",
+    "to": "2.0.88"
+   },
+   {
+    "from": "1.4.6437",
+    "name": "nessie-app",
+    "to": "1.4.6505"
+   },
+   {
+    "from": "1.0.3",
+    "name": "ob-xf",
+    "to": "1.1.0"
+   },
+   {
+    "from": "2.11.0",
+    "name": "openchamber",
+    "to": "2.11.1"
+   },
+   {
+    "from": "0.1.3819",
+    "name": "reader",
+    "to": "0.1.3820"
+   },
+   {
+    "from": "2.3.29",
+    "name": "shade",
+    "to": "2.3.30"
+   },
+   {
+    "from": "0.1.18-nightly.20261220.6533",
+    "name": "t3-code@nightly",
+    "to": "0.1.18-nightly.20261220.6546"
+   },
+   {
+    "from": "0.3.10",
+    "name": "velaterm",
+    "to": "0.3.11"
+   },
+   {
+    "from": "4.3.2612110552",
+    "name": "workflowy",
+    "to": "4.3.2612201844"
+   }
+  ]
+ },
+ "formulae": {
+  "added": [],
+  "removed": [],
+  "updated": [
+   {
+    "from": "1.19.2",
+    "name": "algernon",
+    "to": "1.19.3"
+   },
+   {
+    "from": "3.7.0",
+    "name": "aliyun-cli",
+    "to": "3.7.1"
+   },
+   {
+    "from": "2.24",
+    "name": "ansifilter",
+    "to": "2.25"
+   },
+   {
+    "from": "1.29.0",
+    "name": "anubis",
+    "to": "1.29.1"
+   },
+   {
+    "from": "2.0.2",
+    "name": "backlog-md",
+    "to": "2.0.3"
+   },
+   {
+    "from": "86.0.0",
+    "name": "bazel-diff",
+    "to": "87.0.0"
+   },
+   {
+    "from": "11.3.14",
+    "name": "bittensor",
+    "to": "11.3.15"
+   },
+   {
+    "from": "1.8.1",
+    "name": "bkcrack",
+    "to": "1.8.2"
+   },
+   {
+    "from": "8.1.32",
+    "name": "cliproxyapi",
+    "to": "8.1.33"
+   },
+   {
+    "from": "5.18.1",
+    "name": "cryptominisat",
+    "to": "5.19.0"
+   },
+   {
+    "from": "1.2.0",
+    "name": "darkline-cli",
+    "to": "1.3.1"
+   },
+   {
+    "from": "1.11.18",
+    "name": "ghorg",
+    "to": "1.11.19"
+   },
+   {
+    "from": "3.1",
+    "name": "go-camo",
+    "to": "3.2"
+   },
+   {
+    "from": "1.11.2_1",
+    "name": "handbrake",
+    "to": "1.12.0"
+   },
+   {
+    "from": "0.34.108",
+    "name": "letta-code",
+    "to": "0.34.110"
+   },
+   {
+    "from": "1.2.3_1",
+    "name": "merve",
+    "to": "1.2.4"
+   },
+   {
+    "from": "1.12.1_1",
+    "name": "meson",
+    "to": "1.13.0"
+   },
+   {
+    "from": "27.7.0",
+    "name": "oh-my-agent",
+    "to": "27.7.1"
+   },
+   {
+    "from": "0.0.10",
+    "name": "oxvg",
+    "to": "0.0.11"
+   },
+   {
+    "from": "3.22.0",
+    "name": "pake",
+    "to": "3.23.0"
+   },
+   {
+    "from": "7.45.2",
+    "name": "psalm",
+    "to": "7.46.0"
+   },
+   {
+    "from": "12.4.3",
+    "name": "qpdf",
+    "to": "12.4.4"
+   },
+   {
+    "from": "0.30.6",
+    "name": "qwen-code",
+    "to": "0.30.8"
+   },
+   {
+    "from": "5.1.2",
+    "name": "rclip",
+    "to": "5.1.3"
+   },
+   {
+    "from": "0.4.2",
+    "name": "rumdl",
+    "to": "0.4.3"
+   },
+   {
+    "from": "0.1.39",
+    "name": "rustfs-cli",
+    "to": "0.1.40"
+   },
+   {
+    "from": "1.52.0",
+    "name": "sandvault",
+    "to": "1.53.0"
+   },
+   {
+    "from": "2.4.1_2",
+    "name": "stp",
+    "to": "2.4.1_3"
+   },
+   {
+    "from": "0.5.8",
+    "name": "tex-fmt",
+    "to": "0.6.0"
+   },
+   {
+    "from": "8.0.0",
+    "name": "todoist-cli",
+    "to": "8.0.2"
+   },
+   {
+    "from": "0.16.2",
+    "name": "vsview",
+    "to": "0.17.0"
+   },
+   {
+    "from": "51.0.2",
+    "name": "wasmtime",
+    "to": "52.0.0"
+   },
+   {
+    "from": "2.4",
+    "name": "wego",
+    "to": "3.0"
+   },
+   {
+    "from": "0.14.0",
+    "name": "zerolang",
+    "to": "0.14.1"
+   }
+  ]
+ }
+}

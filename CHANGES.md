@@ -2,6 +2,14 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-21T05:49:34Z
+
+- Updated 34 formulae: `algernon` 1.19.2 → 1.19.3, `aliyun-cli` 3.7.0 → 3.7.1, `ansifilter` 2.24 → 2.25, `anubis` 1.29.0 → 1.29.1, `backlog-md` 2.0.2 → 2.0.3, `bazel-diff` 86.0.0 → 87.0.0, `bittensor` 11.3.14 → 11.3.15, `bkcrack` 1.8.1 → 1.8.2, `cliproxyapi` 8.1.32 → 8.1.33, `cryptominisat` 5.18.1 → 5.19.0, `darkline-cli` 1.2.0 → 1.3.1, `ghorg` 1.11.18 → 1.11.19, `go-camo` 3.1 → 3.2, `handbrake` 1.11.2_1 → 1.12.0, `letta-code` 0.34.108 → 0.34.110, `merve` 1.2.3_1 → 1.2.4, `meson` 1.12.1_1 → 1.13.0, `oh-my-agent` 27.7.0 → 27.7.1, `oxvg` 0.0.10 → 0.0.11, `pake` 3.22.0 → 3.23.0, `psalm` 7.45.2 → 7.46.0, `qpdf` 12.4.3 → 12.4.4, `qwen-code` 0.30.6 → 0.30.8, `rclip` 5.1.2 → 5.1.3, `rumdl` 0.4.2 → 0.4.3 …
+- **Registered 5 casks**: `atomic-chat`, `crypt`, `easyeda-pro`, `myagents`, `op-studio`
+- Updated 17 casks: `amp-app` 1.0,1730 → 1.0,1740, `bettertouchtool@alpha` 6.1241,2026121802 → 6.1244,2026122101, `capso` 1.4.0 → 1.4.1, `cloudroom` 214 → 215, `darkline` 1.2.0 → 1.3.1, `drawio` 32.8.8 → 33.0.6, `firefox@nightly` 164.0a1,2026-12-20-09-44-23 → 164.0a1,2026-12-20-20-52-13, `kettu` 0.1.86 → 0.1.88, `loom` 2.0.85 → 2.0.88, `nessie-app` 1.4.6437 → 1.4.6505, `ob-xf` 1.0.3 → 1.1.0, `openchamber` 2.11.0 → 2.11.1, `reader` 0.1.3819 → 0.1.3820, `shade` 2.3.29 → 2.3.30, `t3-code@nightly` 0.1.18-nightly.20261220.6533 → 0.1.18-nightly.20261220.6546, `velaterm` 0.3.10 → 0.3.11, `workflowy` 4.3.2612110552 → 4.3.2612201844
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-20T23:39:04Z
 
 - Updated 43 formulae: `alevin-fry` 0.19.0 → 0.20.0, `appstream` 1.2.3 → 1.2.4, `arcane-cli` 3.4.1 → 3.4.2, `arxiv_latex_cleaner` 1.4.4 → 1.4.5, `b4n` 1.5.0 → 1.6.0, `backlog-md` 2.0.0 → 2.0.2, `bgpq3` 0.1.38 → 0.1.39, `bkmr` 8.11.4 → 8.12.0, `bwm-ng` 0.6.3 → 0.7, `cargo-binstall` 1.30.0 → 1.31.0, `ccusage` 20.1.3 → 20.1.4, `chainloop-cli` 1.142.2 → 1.142.3, `clippy` 1.12.2 → 1.12.3, `cppcms` 2.0.2 → 2.0.3, `cx` 0.1.39 → 0.1.40, `dartsim` 6.20.5 → 6.20.6, `effectcraft-cli` 0.26.0 → 0.27.0, `fedify` 2.4.6 → 2.4.7, `flowrs` 0.18.1 → 0.18.2, `ipatool` 2.8.1 → 2.8.2, `jd` 2.5.0 → 2.5.1, `keep-sorted` 0.11.1 → 0.12.0, `keploy` 3.8.5 → 3.8.6, `mackup` 0.11.4 → 0.12.0, `markdown-oxide` 0.25.12 → 0.26.0 …
