@@ -14,10 +14,10 @@ Re-indexed every four hours · additions and removals logged · one 4.7 MB file<
 | | |
 |---|---|
 | Formulae registered | **8,802** |
-| Casks registered | **7,965** |
-| Last sync | `2026-12-22T02:11:43Z` |
+| Casks registered | **7,971** |
+| Last sync | `2026-12-22T11:43:34Z` |
 | Index size | 4.8 MB (gzip) |
-| SHA-256 | `aaf807c69b77262d…` |
+| SHA-256 | `595461f1a7402e28…` |
 <!-- stats:end -->
 
 

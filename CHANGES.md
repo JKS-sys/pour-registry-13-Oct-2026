@@ -2,6 +2,14 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-22T11:43:34Z
+
+- Updated 59 formulae: `aliyun-cli` 3.7.1 → 3.7.2, `asc` 7.21.4 → 7.21.5, `auth0` 1.41.0 → 1.42.0, `autobrr` 1.93.0 → 1.94.0, `aws-sdk-cpp` 1.11.954 → 1.11.955, `blint` 4.1.1_2 → 4.2.0, `borgmatic` 2.2.2 → 2.2.3, `bosh-cli` 7.11.4 → 7.11.5, `cdxgen` 13.10.1 → 13.11.0, `cliproxyapi` 8.1.33 → 8.1.35, `cp2k` 2026.2 → 2026.2_1, `darkline-cli` 1.4.0 → 1.5.0, `dart-sass` 2.2.0 → 2.3.0, `dbcsr` 2.10.0 → 2.11.1, `debianutils` 5.24 → 5.25, `dufs` 0.47.0 → 0.48.0, `esphome` 2026.12.1 → 2026.12.2, `exploitdb` 2026-12-21 → 2026-12-22, `flit` 4.2.0 → 4.2.0_1, `flow` 0.349.0 → 0.350.0, `fvm` 4.3.2_1 → 4.3.3, `ghc@9.12` 9.12.4 → 9.12.5, `haskell-language-server` 2.15.0.0_1 → 2.15.0.0_2, `kingfisher` 2.23.0 → 2.24.0, `libkiwix` 14.2.1_1 → 15.0.0 …
+- **Registered 6 casks**: `betterwispr`, `doubao-cli`, `gp-connect`, `magnitude`, `pi-roam`, `removemacai`
+- Updated 84 casks: `activitywatch@beta` 0.14.4 → 0.14.5, `akuity` 0.34.0-rl.1.0.20261221171926-1f3dd905ae1a → 0.34.0-rl.1.0.20261221223120-8d5f362479bc, `almighty` 2.14.6 → 2.14.7, `amp-app` 1.0,1750 → 1.0,1760, `appgridmac` 1.2.18 → 1.2.19, `audius` 1.5.190 → 1.5.192, `autoclip` 1.8.0 → 1.8.1, `blave` 0.2.4 → 0.2.5, `blitz-gg` 3.0.40 → 3.0.41, `canva` 1.130.0 → 1.130.1, `claude-code@latest` 2.1.354 → 2.1.355, `cloudroom` 215 → 216, `conductor` 0.107.0,01MA5HZPTFDZ9T29C0XPG5PCZT → 0.107.1,01MAD69XV4ZGVFNRETD4JCBGN0, `copilot-cli@prerelease` 1.0.130-1 → 1.0.130-3, `cuadriver` 0.83.0 → 0.84.0, `darkline` 1.5.0 → 1.5.1, `db-browser-for-sqlcipher@nightly` 20261219 → 20261222, `db-browser-for-sqlite@nightly` 20261219 → 20261222, `devin-cli` 3000.17.27 → 3000.18.2, `diffcode` 0.49.0 → 0.51.0, `discord@canary` 0.0.1677 → 0.0.1678, `dockdoor` 1.42.6 → 1.42.7, `dot` 2.4.3 → 2.4.4, `doubao` 2.40.20 → 2.41.16, `droid` 1.38.1 → 1.39.0 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-22T02:11:43Z
 
 - **Registered 1 formulae**: `tokedex`
