@@ -2,6 +2,15 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-22T02:11:43Z
+
+- **Registered 1 formulae**: `tokedex`
+- Updated 83 formulae: `adaptivecpp` 25.10.0_1 → 26.10.0, `alevin-fry` 0.20.0 → 0.21.0, `apko` 1.5.22 → 1.5.24, `aws-lc` 5.18.0 → 5.19.0, `awscli` 2.44.5 → 2.44.6, `backlog-md` 2.0.4 → 2.0.5, `badkeys` 0.0.23 → 0.0.24, `beads` 1.4.1 → 1.4.2, `biosig` 4.0.5 → 4.0.6, `chawan` 0.5.4 → 0.5.5, `croc` 11.7.4 → 11.7.5, `dagger` 0.21.12 → 1.0.0, `deepline` 0.4.136 → 0.4.139, `deja-vu` 0.26.1 → 0.26.2, `dprint` 0.67.1 → 0.67.2, `epinio` 1.14.4 → 1.14.5, `faac` 3.1 → 3.1.1, `fabric-ai` 1.4.622 → 1.4.623, `fish` 4.9.3 → 4.10.0, `fisher` 4.4.8 → 5.0.0, `flyctl` 0.5.38 → 0.5.39, `git` 2.56.1 → 2.98.0, `git-annex` 10.20261215 → 10.20261221, `git-credential-libsecret` 2.56.1 → 2.98.0, `git-gui` 2.56.1 → 2.98.0 …
+- **Registered 2 casks**: `hermes-conduit`, `mcpsafari`
+- Updated 154 casks: `activitywatch` 0.14.4 → 0.14.5, `activitywatch@experimental` 0.14.4 → 0.14.5, `akuity` 0.34.0-rl.1.0.20261220023312-8aace59cfaf4 → 0.34.0-rl.1.0.20261221171926-1f3dd905ae1a, `alma` 0.4.2910 → 0.4.2950, `beatunes` 6.0.3 → 6.0.4, `beekeeper-studio` 6.3.5 → 6.3.6, `bettertouchtool` 6.1239,2026121702 → 6.1247,2026122104, `blocs` 7.0.3 → 7.0.4, `bloom` 1.6.2 → 1.6.3, `boltai` 3.2.0 → 3.2.1, `brave-browser@nightly` 1.103.49.0,203.49 → 1.104.10.0,204.10, `brave-origin@nightly` 1.104.4.0,204.4 → 1.104.10.0,204.10, `capacities` 1.75.2 → 1.75.3, `cc-switch` 4.0.59 → 4.0.60, `chatgpt` 26.1215.41732 → 26.1215.61830, `cherry-studio` 2.2.9 → 2.2.10, `claude` 19.39161.4,bdcc341237f0c18e7a65968e2f60a781969860d6 → 19.39161.7,8886f361d995f1da5d3c7526d77094a0002371a4, `claude-code@latest` 2.1.353 → 2.1.354, `clementine` 1.4.10 → 1.4.11, `clickhouse` 26.12.2.9-stable → 26.12.3.7-stable, `cloudflare-warp@beta` 2026.9.2663.1 → 2026.10.2792.1, `coderabbit` 1.0.0 → 1.20261221.1, `coin-wallet` 6.34.0 → 6.35.0, `cra` 1.0.2 → 1.0.3, `crypt` 0.2.3,c07a139967f217c4b5cf35e2eb9445a26166bf1dd0d5c9f1d1f53f3313d827f9 → 0.2.7,71e5c80c5df65a6b8d9f6fa5dcd2e71a4c2d798341fdd8b098a5724b6bd89b1b …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-21T17:57:45Z
 
 - **Registered 1 formulae**: `darnit`
