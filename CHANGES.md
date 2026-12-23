@@ -2,6 +2,17 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-23T11:34:53Z
+
+- **Registered 1 formulae**: `hisat2`
+- **De-registered 1 formulae**: `vue-cli`
+- Updated 88 formulae: `agent-manager` 0.50.0 → 0.51.0, `apache-pulsar` 5.0.1 → 5.0.2, `aqua` 2.66.6 → 2.66.7, `asc` 7.21.5 → 7.21.6, `aws-c-io` 1.1.4 → 1.1.5, `aws-sdk-cpp` 1.11.955 → 1.11.956, `biome` 2.6.11 → 2.6.12, `bittensor` 11.3.15 → 11.3.16, `cliproxyapi` 8.1.35 → 8.1.36, `clojure` 1.12.8.1686 → 1.12.8.1691, `cloudflare-cli` 1.2.0 → 1.3.0, `coder` 2.39.7 → 2.39.8, `commitizen` 4.20.6 → 4.21.0, `containerd` 2.4.3 → 2.4.4, `darkline-cli` 1.5.4 → 1.5.7, `dekit` 0.12.0 → 0.12.1, `dnsrobocert` 3.28.0_2 → 3.28.0_3, `engram` 3.8.0 → 3.9.0, `ethereum` 1.17.11 → 1.17.12, `evince` 48.6 → 48.7, `fabric-ai` 1.4.624 → 1.4.625, `fast_float` 9.0.1 → 9.0.2, `fastmcp` 4.2.10 → 4.2.11, `flexget` 3.22.23 → 3.22.24, `gam` 7.57.02 → 7.57.03 …
+- **Registered 2 casks**: `font-mengshen-serif`, `freebuff`
+- **De-registered 2 casks**: `fleet`, `font-mengshen-regular`
+- Updated 98 casks: `agentsview` 0.52.0 → 0.53.0, `ai-studio` 2026.1.1 → 2609.0000.0002, `airstats` 1.7 → 1.7.1, `akuity` 0.34.0-rl.1.0.20261221223120-8d5f362479bc → 0.34.0-rl.1.0.20261222205933-49cb2eaf16d9, `almighty` 2.14.7 → 2.14.8, `amp-app` 1.0,1780 → 1.0,1790, `android-commandlinetools` 15859902 → 17093898, `android-performance-analyzer` 0.9.0 → 1.0.0,stable-spin2, `antigravity` 2.42.0,6194469217894400 → 2.43.0,5263520628080640, `appflowy` 0.15.3 → 0.16.0, `audius` 1.5.192 → 1.5.195, `beeper` 4.3.448 → 4.3.462, `brewy` 0.27.0 → 0.27.1, `chatgpt` 26.1218.42203 → 26.1218.51550, `cherry-studio` 2.2.10 → 2.2.11, `claude-code@latest` 2.1.356 → 2.1.357, `claude-duet` 1.261220,50675216645 → 1.261222,51208940362, `codex` 0.179.0 → 0.180.0, `codexbar` 0.88.0 → 0.88.1, `comet` 159.0.8154.481 → 159.0.8154.572, `copilot-cli@prerelease` 1.0.130-4 → 1.0.130-6, `dawn` 0.2.0.567 → 0.2.0.568, `devin-desktop` 3.14.30833,a165b2eb0a68542b92a3c89cc68b4700e819a409 → 3.18.2,b22fc24837bd3ed25768af47d2f58185381c8a81-887903dced41ffffabf212a429614bf2, `devin-desktop@next` 3.14.31833+next.a165b2eb0a,a165b2eb0a68542b92a3c89cc68b4700e819a409 → 3.18.1002+next.b22fc24837,b22fc24837bd3ed25768af47d2f58185381c8a81-fa63c0a45038ba97438a008084bceab3, `diffcode` 0.54.1 → 0.55.0 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-23T00:32:03Z
 
 - Updated 50 formulae: `aerleon` 1.18.0 → 1.19.0, `ascelerate` 0.38.0 → 0.39.0, `awscli` 2.44.6 → 2.44.7, `baguette` 0.6.0 → 0.6.1, `balena-cli` 26.3.4 → 26.3.5, `castxml` 0.8.0 → 0.9.0, `cloud-sql-proxy` 2.28.3 → 2.28.4, `cozypkg` 1.8.0 → 1.8.1, `darkline-cli` 1.5.2 → 1.5.4, `deepline` 0.4.139 → 0.4.151, `deno` 2.9.9 → 2.9.10, `dolt` 2.8.6 → 2.9.0, `doltgres` 1.5.6 → 1.6.0, `ejabberd` 26.09 → 26.12, `fabric-ai` 1.4.623 → 1.4.624, `fastapi` 0.168.3 → 0.168.4, `flow` 0.350.0 → 0.351.0, `flyctl` 0.5.39 → 0.5.40, `gomi` 1.14.1 → 1.14.2, `goreleaser` 2.20.6 → 2.20.7, `html2text` 2.4.0 → 2.5.0, `immich-cli` 4.0.0 → 4.0.1, `iproute2` 7.3.0 → 7.4.0, `mbt` 1.2.68 → 1.2.70, `mddog` 2.0.0 → 2.0.1 …
