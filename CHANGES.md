@@ -2,6 +2,13 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-23T19:04:39Z
+
+- Updated 54 formulae: `aliyun-cli` 3.7.2 → 3.7.3, `apko` 1.5.24 → 1.5.25, `bettercap` 2.42.0 → 2.43.0, `bitbucket-cli` 0.43.1 → 0.44.0, `blocky` 0.38.0 → 0.39.0, `cdk8s` 2.207.99 → 2.207.100, `cellpose` 4.2.1.1_1 → 4.3, `chainloop-cli` 1.142.3 → 1.142.4, `context7-mcp` 4.9.15 → 4.9.17, `ctx7` 0.13.6 → 0.13.7, `darkline-cli` 1.5.7 → 1.5.8, `docker-agent` 1.172.0 → 1.174.0, `ente-cli` 0.4.9 → 0.4.10, `fern-api` 5.255.0 → 5.257.0, `gallery-dl` 1.32.22 → 1.32.23, `gcsfuse` 4.1.1 → 4.2.0, `genext2fs` 1.6.3 → 1.7.1, `jackett` 0.25.242 → 0.25.257, `kata` 0.27.0 → 0.28.0, `keploy` 3.8.7 → 3.8.9, `krakend` 3.0.7 → 3.0.8, `levelrail` 1.8.2 → 2.0.0, `lfk` 0.19.29 → 0.19.30, `logdy` 0.20.2 → 0.21.0, `lout` 3.43.7 → 3.43.8 …
+- Updated 133 casks: `a-better-finder-attributes` 7.57 → 7.58, `adguard` 2.20.5.2645 → 2.20.6.2652, `adguard-vpn` 2.11.0.1174 → 2.11.2.1184, `adguard-vpn@nightly` 2.12.0.1179 → 2.12.0.1182, `alma` 0.4.2950 → 0.4.2993, `amie` 261216.0.0 → 261223.1.0, `amp-app` 1.0,1790 → 1.0,1800, `anarlog` 2.0.20 → 2.0.21, `antigravity-cli` 1.6.2,5702762789470208 → 1.6.3,6436761342181376, `autoclip` 1.8.1 → 1.8.2, `betterdisplay` 5.4.1 → 5.4.2, `bloopemail` 1.8.15 → 1.8.18, `boltai` 3.2.1 → 3.2.2, `bytemail` 2.0.11 → 2.0.13, `camunda-modeler` 5.54.0 → 5.55.0, `captains-deck` 1.5.11 → 1.5.12, `cc-switch` 4.0.60 → 4.0.61, `clash-mi` 1.0.34.2003 → 1.0.35.3002, `clawd-on-desk` 1.8.0 → 1.8.1, `clickhouse` 26.12.4.14-stable → 26.12.5.12-stable, `clion` 2026.3.2,263.9005.81 → 2026.3.2.1,263.9005.122, `cog-app` 4084,c23434fe8 → 4091,0b5535997, `copilot-language-server` 1.582.0 → 1.583.0, `couchbase-server-enterprise` 8.0.4 → 8.0.5, `cra` 1.0.3 → 1.0.4 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-23T11:34:53Z
 
 - **Registered 1 formulae**: `hisat2`
