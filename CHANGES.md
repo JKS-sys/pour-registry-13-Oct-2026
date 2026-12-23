@@ -2,6 +2,14 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-23T00:32:03Z
+
+- Updated 50 formulae: `aerleon` 1.18.0 → 1.19.0, `ascelerate` 0.38.0 → 0.39.0, `awscli` 2.44.6 → 2.44.7, `baguette` 0.6.0 → 0.6.1, `balena-cli` 26.3.4 → 26.3.5, `castxml` 0.8.0 → 0.9.0, `cloud-sql-proxy` 2.28.3 → 2.28.4, `cozypkg` 1.8.0 → 1.8.1, `darkline-cli` 1.5.2 → 1.5.4, `deepline` 0.4.139 → 0.4.151, `deno` 2.9.9 → 2.9.10, `dolt` 2.8.6 → 2.9.0, `doltgres` 1.5.6 → 1.6.0, `ejabberd` 26.09 → 26.12, `fabric-ai` 1.4.623 → 1.4.624, `fastapi` 0.168.3 → 0.168.4, `flow` 0.350.0 → 0.351.0, `flyctl` 0.5.39 → 0.5.40, `gomi` 1.14.1 → 1.14.2, `goreleaser` 2.20.6 → 2.20.7, `html2text` 2.4.0 → 2.5.0, `immich-cli` 4.0.0 → 4.0.1, `iproute2` 7.3.0 → 7.4.0, `mbt` 1.2.68 → 1.2.70, `mddog` 2.0.0 → 2.0.1 …
+- **Registered 3 casks**: `fritax-2025`, `loopcraft`, `paperweight`
+- Updated 82 casks: `airbuild` 1.8.7.12 → 1.8.7.20, `airsync` 4.2.0 → 4.3.0, `amp-app` 1.0,1770 → 1.0,1780, `artcraft-launcher` 0.21.0 → 0.21.1, `audioroute` 1.3.4 → 1.3.5, `backblaze-downloader` 9.2.2.878 → 10.0.4.1082, `basecamp` 5.2.6 → 5.2.7, `bloopemail` 1.8.13 → 1.8.15, `brave-browser` 1.101.67.0,201.67 → 1.101.68.0,201.68, `brave-browser@nightly` 1.104.10.0,204.10 → 1.104.14.0,204.14, `brave-origin` 1.101.67.0,201.67 → 1.101.68.0,201.68, `brave-origin@nightly` 1.104.10.0,204.10 → 1.104.14.0,204.14, `capso` 1.4.1 → 1.4.2, `chatgpt` 26.1215.61830 → 26.1218.42203, `claude` 19.39161.7,8886f361d995f1da5d3c7526d77094a0002371a4 → 19.56994.1,2725f49e33ce3f892f8eaae5d66e86c1209260b5, `claude-code@latest` 2.1.355 → 2.1.356, `cleanmymac` 5.7.7,50707.0.2612152006 → 5.8.0,50800.0.2612221313, `clickhouse` 26.12.3.7-stable → 26.12.4.14-stable, `clop` 3.8.10 → 3.8.11, `copilot-cli@prerelease` 1.0.130-3 → 1.0.130-4, `darkline` 1.5.2 → 1.5.5, `dawn` 0.2.0.566 → 0.2.0.567, `dropbox@beta` 284.3.5266 → 284.3.5285, `emacs-app@pretest` 31.2-rc1 → 31.2-rc2, `emailchemy` 15.1 → 15.2 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-22T19:24:16Z
 
 - Updated 98 formulae: `asimov` 0.12.0 → 0.13.0, `bee` 1.121 → 1.122, `bkmr` 8.12.0 → 8.13.0, `calm-cli` 1.76.0 → 1.76.1, `cargo-chef` 0.1.78 → 0.1.79, `cdk8s` 2.207.98 → 2.207.99, `claude-carbon` 1.26.0 → 1.27.0, `coconut` 3.3.1 → 3.4.0, `comby` 1.8.1_1 → 1.9.0, `commitizen` 4.20.5 → 4.20.6, `conan` 2.35.0 → 2.36.0, `cycode` 3.29.0 → 3.29.1, `darkline-cli` 1.5.0 → 1.5.2, `dart-sdk` 3.14.4 → 3.14.5, `dartaotruntime` 3.14.4 → 3.14.5, `esbonio` 2.1.0 → 2.1.0_1, `fabric-installer` 1.1.2 → 2.0.1, `fern-api` 5.254.0 → 5.255.0, `flex` 2.7.24 → 2.7.25, `flowrs` 0.18.2 → 0.18.3, `gam` 7.57.01 → 7.57.02, `geographiclib` 2.7 → 2.8, `github-mcp-server` 2.4.1 → 2.4.2, `glab` 1.140.0 → 1.141.0, `go-feature-flag-relay-proxy` 1.59.1 → 1.60.0 …
