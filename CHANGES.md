@@ -2,6 +2,15 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-24T00:27:48Z
+
+- Updated 82 formulae: `apko` 1.5.25 → 1.5.26, `asc` 7.21.6 → 7.22.0, `atmos` 1.235.1 → 1.236.0, `aws-c-http` 1.3.2 → 1.3.3, `awscli` 2.44.7 → 2.44.8, `bashunit` 0.53.0 → 0.54.0, `cloudformation-cli` 0.2.42 → 0.2.43, `codecov-cli` 11.3.2 → 11.4.0, `codex-acp` 2.16.1 → 2.17.0, `confluence-markdown-exporter` 5.9.0 → 5.10.0, `context7-mcp` 4.9.17 → 4.9.19, `ctx7` 0.13.7 → 0.13.8, `curl-impersonate` 2.4.2 → 2.5.0, `cx` 0.1.40 → 0.1.41, `darkline-cli` 1.5.8 → 1.5.10, `djlint` 1.54.9 → 1.54.10, `easyrpg-player` 0.8.1.1_3 → 0.8.2, `exploitdb` 2026-12-22 → 2026-12-23, `flex` 2.7.25 → 2.7.26, `flowrs` 0.18.3 → 0.18.4, `flyctl` 0.5.40 → 0.5.41, `foxglove-cli` 2.2.0 → 2.3.0, `fvm` 4.3.3 → 4.4.0, `git-pkgs` 0.22.0 → 0.23.0, `git-pkgs-brief` 0.16.0 → 0.17.0 …
+- **Registered 3 casks**: `nomachine-player`, `omlx`, `skyfall`
+- **De-registered 1 casks**: `nomachine-enterprise-client`
+- Updated 86 casks: `adapter` 2.1.6 → 3.2.1, `aerial` 4.2.0 → 4.2.1, `aerial@beta` 4.2.0 → 4.2.1, `airi` 0.16.2 → 0.17.0, `akiflow` 2.88.5,9bf86f0a → 2.88.9,0e061240, `amp-app` 1.0,1800 → 1.0,1810, `attachecase` 4.2.1 → 5.5.5, `backglow` 1.2.2 → 1.3.1, `bibigpt` 4.889.0 → 4.895.0, `bramble` 0.29.0 → 0.29.1, `capso` 1.4.2 → 1.4.3, `cloudroom` 217 → 218, `codexbar` 0.88.1 → 0.88.2, `comfy` 1.3.0,261215j6adxhuvh → 1.4.0,2612235e8f4sqz4, `crypt` 0.3.1,19c20bea94b01ba7c1717c19db013d8049dcd2208b2e196131bee1cf37e10fe1 → 0.3.2,fe166a4d7bb63b100a0d65d7770a450b4df30d5ddc013340049b48175837d5f6, `crypto-native-app-ng` 26.2.20745 → 26.2.20788, `cursor-cli` 2026.12.15-99da7c2 → 2026.12.23-045d656, `darkline` 1.5.9 → 1.5.11, `discord@canary` 0.0.1680 → 0.0.1681, `diversion` 1.6.2090 → 1.6.2124, `dockdoor-pro` 1.9.6 → 1.9.7, `dorico` 6.2.31,27a07da9-fcfa-41e3-939e-e39e7ecf1d8c → 6.2.51,d7d2d509-1c48-437d-8d45-94d34e6f286f, `electrum-ltc` 4.2.2.1 → 4.8.3, `emdash` 1.2.22 → 1.2.23, `fore-studio-vitals` 1.18.3 → 1.18.5 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-23T19:04:39Z
 
 - Updated 54 formulae: `aliyun-cli` 3.7.2 → 3.7.3, `apko` 1.5.24 → 1.5.25, `bettercap` 2.42.0 → 2.43.0, `bitbucket-cli` 0.43.1 → 0.44.0, `blocky` 0.38.0 → 0.39.0, `cdk8s` 2.207.99 → 2.207.100, `cellpose` 4.2.1.1_1 → 4.3, `chainloop-cli` 1.142.3 → 1.142.4, `context7-mcp` 4.9.15 → 4.9.17, `ctx7` 0.13.6 → 0.13.7, `darkline-cli` 1.5.7 → 1.5.8, `docker-agent` 1.172.0 → 1.174.0, `ente-cli` 0.4.9 → 0.4.10, `fern-api` 5.255.0 → 5.257.0, `gallery-dl` 1.32.22 → 1.32.23, `gcsfuse` 4.1.1 → 4.2.0, `genext2fs` 1.6.3 → 1.7.1, `jackett` 0.25.242 → 0.25.257, `kata` 0.27.0 → 0.28.0, `keploy` 3.8.7 → 3.8.9, `krakend` 3.0.7 → 3.0.8, `levelrail` 1.8.2 → 2.0.0, `lfk` 0.19.29 → 0.19.30, `logdy` 0.20.2 → 0.21.0, `lout` 3.43.7 → 3.43.8 …
