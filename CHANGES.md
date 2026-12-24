@@ -2,6 +2,16 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-24T11:37:49Z
+
+- **Registered 1 formulae**: `anicraft-cli`
+- Updated 87 formulae: `airtable-mcp-server` 1.14.0 → 2.0.0, `aliyun-cli` 3.7.3 → 3.7.4, `all-smi` 0.29.1 → 0.31.1, `autotrace` 0.40.1 → 0.50.0, `aws-cdk` 2.1151.0 → 2.1152.0, `aws-sam-cli` 1.175.0 → 1.176.0, `aws-sdk-cpp` 1.11.956 → 1.11.957, `backlog-md` 2.0.5 → 2.0.6, `bittensor` 11.3.16 → 11.3.17, `cdk8s` 2.207.100 → 2.207.101, `chainloop-cli` 1.142.4 → 1.143.0, `claude-code-templates` 1.34.3 → 1.35.0, `coder` 2.39.8 → 2.39.9, `confluence-markdown-exporter` 5.10.0 → 5.10.1, `copier` 9.19.1 → 9.19.2, `coreutils` 9.12_1 → 9.13, `cve-lite-cli` 1.49.0 → 1.50.0, `darkice` 1.6_4 → 1.7, `darkline-cli` 1.5.10 → 1.5.11, `deepline` 0.4.151 → 0.4.167, `depot` 2.103.54 → 2.103.55, `djlint` 1.54.10 → 1.54.11, `dolt` 2.9.0 → 2.9.1, `doltgres` 1.6.0 → 1.6.1, `droast` 1.9.0 → 1.10.0 …
+- **Registered 1 casks**: `omni`
+- **De-registered 10 casks**: `apptivate`, `font-andagii`, `font-humor-sans`, `iceberg`, `id3-editor`, `quicklook-json`, `save-hollywood`, `terminology`, `unexpectedly`, `xact`
+- Updated 87 casks: `akuity` 0.34.0-rl.1.0.20261222205933-49cb2eaf16d9 → 0.34.0-rl.1.0.20261224003750-7ffd8281b382, `antigravity` 2.43.0,5263520628080640 → 2.43.1,4643048328658944, `antigravity-cli` 1.6.3,6436761342181376 → 1.6.4,4620199824064512, `archivewebpage` 0.17.3 → 0.17.4, `artcraft-launcher` 0.21.1 → 0.21.2, `blave` 0.2.5 → 0.2.7, `chatterfly` 1.0.17.13685,2026121822 → 1.0.18.13697,2026122410, `claude-code@latest` 2.1.357 → 2.1.358, `cog-app` 4091,0b5535997 → 4097,bdcdfa5ea, `dolphin@dev` 2609-407,f8,1b → 2609-443,4f,57, `droid` 1.40.0 → 1.41.0, `easyeda-pro` 4.1.128 → 4.1.140, `editroom` 1.5.1 → 1.6, `emdash` 1.2.23 → 1.2.24, `factory` 1.40.0 → 1.41.0, `firefox@nightly` 164.0a1,2026-12-23-09-36-33 → 164.0a1,2026-12-23-21-26-55, `flutterflow` 7.2.77 → 7.2.78, `font-eb-garamond` 0.016 → latest, `fritax-2025` 25.3.32 → 25.3.33, `gcloud-cli` 596.0.1 → 596.0.2, `gloom` 0.21.6 → 0.21.7, `grandtotal` 10.1.1.1 → 10.1.1.2, `grok-bot` 1.15.0 → 1.15.1, `hermes-conduit` 1.2.3 → 1.2.4, `hol-guard` 3.0.155 → 3.0.156 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-24T00:27:48Z
 
 - Updated 82 formulae: `apko` 1.5.25 → 1.5.26, `asc` 7.21.6 → 7.22.0, `atmos` 1.235.1 → 1.236.0, `aws-c-http` 1.3.2 → 1.3.3, `awscli` 2.44.7 → 2.44.8, `bashunit` 0.53.0 → 0.54.0, `cloudformation-cli` 0.2.42 → 0.2.43, `codecov-cli` 11.3.2 → 11.4.0, `codex-acp` 2.16.1 → 2.17.0, `confluence-markdown-exporter` 5.9.0 → 5.10.0, `context7-mcp` 4.9.17 → 4.9.19, `ctx7` 0.13.7 → 0.13.8, `curl-impersonate` 2.4.2 → 2.5.0, `cx` 0.1.40 → 0.1.41, `darkline-cli` 1.5.8 → 1.5.10, `djlint` 1.54.9 → 1.54.10, `easyrpg-player` 0.8.1.1_3 → 0.8.2, `exploitdb` 2026-12-22 → 2026-12-23, `flex` 2.7.25 → 2.7.26, `flowrs` 0.18.3 → 0.18.4, `flyctl` 0.5.40 → 0.5.41, `foxglove-cli` 2.2.0 → 2.3.0, `fvm` 4.3.3 → 4.4.0, `git-pkgs` 0.22.0 → 0.23.0, `git-pkgs-brief` 0.16.0 → 0.17.0 …
