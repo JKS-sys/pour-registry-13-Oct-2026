@@ -2,6 +2,13 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-24T18:51:59Z
+
+- Updated 54 formulae: `all-smi` 0.31.1 → 0.31.2, `basedpyright` 1.40.2 → 1.40.3, `calm-cli` 1.76.1 → 1.77.0, `clickhouse-sql-parser` 0.5.7 → 0.5.8, `cliproxyapi` 8.1.36 → 8.1.37, `commitizen` 4.21.0 → 4.21.1, `ddns-go` 6.18.3 → 6.18.4, `deja-vu` 0.26.2 → 0.26.3, `dispenso` 1.7.0 → 1.8.0, `docmd` 0.10.3 → 0.11.0, `dovi_tool` 2.3.4 → 2.3.5, `emeraldian` 0.10.2 → 0.10.3, `exploitdb` 2026-12-23 → 2026-12-24, `fern-api` 5.257.0 → 5.258.0, `flowrs` 0.18.4 → 0.18.5, `futhark` 0.30.1 → 1.0.1, `genext2fs` 1.7.3 → 1.7.4, `gopass` 1.18.2 → 1.18.3, `hf-mcp-server` 0.5.8 → 0.5.9, `hopenpgp-tools` 0.26.7 → 0.27.0, `hugo` 0.173.0 → 0.173.1, `jfrog-cli` 2.138.1 → 2.139.0, `joern` 4.0.717 → 4.0.718, `kimi-code` 2.10.2 → 2.11.0, `kuna` 1.1023 → 1.1024 …
+- Updated 107 casks: `adguard` 2.20.6.2652 → 2.20.6.2655, `airbuild` 1.8.7.20 → 1.8.8.2, `airi` 0.17.0 → 0.17.1, `alma` 0.4.2993 → 0.4.3025, `amadine` 1.8.6 → 1.8.7, `amp-app` 1.0,1810 → 1.0,1820, `ardia` 0.2.52 → 0.2.53, `bettertouchtool@alpha` 6.1250,2026122201 → 6.1254,2026122401, `bitmuse` 1.6.19 → 1.6.21, `blave` 0.2.7 → 0.2.8, `bloopemail` 1.8.18 → 1.8.19, `calyx` 0.53.1 → 0.54.0, `capso` 1.4.3 → 1.4.4, `captains-deck` 1.5.12 → 1.5.13.1, `capy` 0.13.2 → 0.13.3, `chatcut` 0.12.28 → 0.12.29, `claudebar` 0.5.40 → 0.5.41, `clickhouse` 26.12.5.12-stable → 26.12.6.9-stable, `cloudroom` 218 → 219, `codexbar` 0.88.2 → 0.88.3, `cog-app` 4097,bdcdfa5ea → 4098,35feb9726, `crosspaste` 2.3.2.2845 → 3.0.0.3190, `darkline` 1.5.11 → 1.5.12, `dataflare` 3.2.6 → 3.2.9, `dawn` 0.2.0.568 → 0.2.0.571 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-24T11:37:49Z
 
 - **Registered 1 formulae**: `anicraft-cli`
