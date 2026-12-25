@@ -1,0 +1,389 @@
+{
+ "synced_at": "2026-12-25T18:46:13Z",
+ "casks": {
+  "added": [],
+  "removed": [],
+  "updated": [
+   {
+    "from": "1.0,1830",
+    "name": "amp-app",
+    "to": "1.0,1840"
+   },
+   {
+    "from": "5.3.0",
+    "name": "atomcode",
+    "to": "5.3.1"
+   },
+   {
+    "from": "4.895.0",
+    "name": "bibigpt",
+    "to": "4.898.0"
+   },
+   {
+    "from": "0.29.1",
+    "name": "bramble",
+    "to": "0.30.0"
+   },
+   {
+    "from": "2.0.13",
+    "name": "bytemail",
+    "to": "2.1.0"
+   },
+   {
+    "from": "1.1.1",
+    "name": "caldera-amp",
+    "to": "1.2.0"
+   },
+   {
+    "from": "1.25.1",
+    "name": "chatbox",
+    "to": "1.25.2"
+   },
+   {
+    "from": "2.2.11",
+    "name": "cherry-studio",
+    "to": "2.2.12"
+   },
+   {
+    "from": "26.12.6.9-stable",
+    "name": "clickhouse",
+    "to": "26.12.7.8-stable"
+   },
+   {
+    "from": "1.5.16",
+    "name": "darkline",
+    "to": "1.5.17"
+   },
+   {
+    "from": "0.2.0.572",
+    "name": "dawn",
+    "to": "0.2.0.573"
+   },
+   {
+    "from": "2609b",
+    "name": "dolphin",
+    "to": "2612"
+   },
+   {
+    "from": "2026122401",
+    "name": "element@nightly",
+    "to": "2026122501"
+   },
+   {
+    "from": "4.4.26",
+    "name": "extradock",
+    "to": "4.4.28"
+   },
+   {
+    "from": "164.0a1,2026-12-24-19-03-53",
+    "name": "firefox@nightly",
+    "to": "164.0a1,2026-12-25-09-36-54"
+   },
+   {
+    "from": "5.4.4",
+    "name": "flowdown",
+    "to": "6.0.1"
+   },
+   {
+    "from": "2.0.13",
+    "name": "flrig",
+    "to": "2.1.00"
+   },
+   {
+    "from": "0.16.84",
+    "name": "freellmapi",
+    "to": "0.16.85"
+   },
+   {
+    "from": "4.7.0",
+    "name": "ghost-downloader",
+    "to": "4.7.1"
+   },
+   {
+    "from": "1.8",
+    "name": "gitx",
+    "to": "1.9"
+   },
+   {
+    "from": "4.53.2",
+    "name": "gologin",
+    "to": "4.61.0"
+   },
+   {
+    "from": "162.0.8237.0",
+    "name": "google-chrome@canary",
+    "to": "162.0.8238.0"
+   },
+   {
+    "from": "1972,e76f63925",
+    "name": "hyperframes",
+    "to": "1985,82fb4b35e"
+   },
+   {
+    "from": "6.1,2026,12",
+    "name": "ibabel",
+    "to": "6.1.1,2026,12"
+   },
+   {
+    "from": "2026.1224.24",
+    "name": "ideashell-cn",
+    "to": "2026.1225.19"
+   },
+   {
+    "from": "4.0.1.6,121926",
+    "name": "idrive",
+    "to": "4.0.1.7,122526"
+   },
+   {
+    "from": "3_7_20261224",
+    "name": "iterm2@nightly",
+    "to": "3_7_20261225"
+   },
+   {
+    "from": "1.0.74",
+    "name": "jlcone",
+    "to": "1.0.75"
+   },
+   {
+    "from": "0.33.0",
+    "name": "kaku",
+    "to": "0.34.0"
+   },
+   {
+    "from": "0.124.0",
+    "name": "lody",
+    "to": "0.125.1"
+   },
+   {
+    "from": "0.1.1-nightly.20261224.51526445406.1.gd09ce4e774e9",
+    "name": "loopcraft",
+    "to": "0.1.1-nightly.20261225.51739432259.1.gb8c44d83bc36"
+   },
+   {
+    "from": "0.1.7575",
+    "name": "magpie",
+    "to": "0.1.7650"
+   },
+   {
+    "from": "0.9.11",
+    "name": "mailx",
+    "to": "0.9.12"
+   },
+   {
+    "from": "2026.12.680",
+    "name": "mindroom",
+    "to": "2026.12.690"
+   },
+   {
+    "from": "0.5.7",
+    "name": "motty",
+    "to": "0.5.8"
+   },
+   {
+    "from": "3.1.4",
+    "name": "ok-json",
+    "to": "3.2"
+   },
+   {
+    "from": "0.9.6",
+    "name": "omniwm",
+    "to": "0.9.7"
+   },
+   {
+    "from": "1.13.1",
+    "name": "openclip",
+    "to": "1.13.2"
+   },
+   {
+    "from": "0.5.9",
+    "name": "passenger-ide",
+    "to": "0.5.10"
+   },
+   {
+    "from": "2.159.0,stable.3,8788366",
+    "name": "pitch",
+    "to": "2.159.0,stable.4,8788978"
+   },
+   {
+    "from": "4.75.1",
+    "name": "plexamp",
+    "to": "5.0.1"
+   },
+   {
+    "from": "7.0",
+    "name": "proxygen-app",
+    "to": "7.1"
+   },
+   {
+    "from": "2.196.0.56000",
+    "name": "qqlive",
+    "to": "2.197.0.56010"
+   },
+   {
+    "from": "7.7.0.839,3004627",
+    "name": "quarkclouddrive",
+    "to": "7.7.5.841,3004627"
+   },
+   {
+    "from": "0.2.16",
+    "name": "quiet-md",
+    "to": "0.2.17"
+   },
+   {
+    "from": "5.3.0",
+    "name": "radial",
+    "to": "5.4.0"
+   },
+   {
+    "from": "1.5.1",
+    "name": "riverscript",
+    "to": "1.5.2"
+   },
+   {
+    "from": "2.2",
+    "name": "robbietilton-compositor",
+    "to": "2.2.1"
+   },
+   {
+    "from": "0.61.1690",
+    "name": "scape",
+    "to": "0.61.1828"
+   },
+   {
+    "from": "0.1.25",
+    "name": "shellrs",
+    "to": "0.1.26"
+   },
+   {
+    "from": "1.49.0",
+    "name": "skills-manager",
+    "to": "1.50.0"
+   },
+   {
+    "from": "4.5.0",
+    "name": "snapline",
+    "to": "4.5.1"
+   },
+   {
+    "from": "0.16.0",
+    "name": "snowhush",
+    "to": "0.17.0"
+   },
+   {
+    "from": "2.16.5",
+    "name": "snug",
+    "to": "2.17.0"
+   },
+   {
+    "from": "0.72.0",
+    "name": "solidcraft",
+    "to": "0.72.1"
+   },
+   {
+    "from": "1.241.1,423",
+    "name": "sozoro",
+    "to": "1.242.0,424"
+   },
+   {
+    "from": "2.36.14",
+    "name": "spokenly",
+    "to": "2.36.16"
+   },
+   {
+    "from": "0.9.1",
+    "name": "strata-files",
+    "to": "0.9.2"
+   },
+   {
+    "from": "0.1.18-nightly.20261225.6761",
+    "name": "t3-code@nightly",
+    "to": "0.1.18-nightly.20261225.6787"
+   },
+   {
+    "from": "0.38.1-1,20261224-db1ecbc",
+    "name": "tabularis@nightly",
+    "to": "0.38.1-2,20261225-73d640b"
+   },
+   {
+    "from": "2.0.6,1379",
+    "name": "tageditor",
+    "to": "2.0.6,1380"
+   },
+   {
+    "from": "10.4.1",
+    "name": "termius@beta",
+    "to": "10.5.0"
+   },
+   {
+    "from": "164.0a1,2026-12-24-10-31-22",
+    "name": "thunderbird@daily",
+    "to": "164.0a1,2026-12-25-10-41-31"
+   },
+   {
+    "from": "2.0.4,1379",
+    "name": "to-audio-converter",
+    "to": "2.0.4,1380"
+   },
+   {
+    "from": "2.14.0",
+    "name": "triggerflo",
+    "to": "2.15.0"
+   },
+   {
+    "from": "3.1.0",
+    "name": "updf",
+    "to": "3.1.1"
+   },
+   {
+    "from": "8.0.2",
+    "name": "utools",
+    "to": "8.1.1"
+   },
+   {
+    "from": "0.150",
+    "name": "vmpal",
+    "to": "0.152"
+   },
+   {
+    "from": "0.12.2",
+    "name": "vorta",
+    "to": "0.12.3"
+   },
+   {
+    "from": "0.15.8",
+    "name": "wailbrew",
+    "to": "1.0.0"
+   },
+   {
+    "from": "2.02.2612010",
+    "name": "wechatwebdevtools",
+    "to": "2.02.2612020"
+   },
+   {
+    "from": "18.0.5",
+    "name": "wondershare-uniconverter",
+    "to": "18.0.10"
+   },
+   {
+    "from": "4.3.2612201844",
+    "name": "workflowy",
+    "to": "4.3.2612241227"
+   },
+   {
+    "from": "1.58.0",
+    "name": "yandex-cloud-cli",
+    "to": "1.59.0"
+   },
+   {
+    "from": "0.3.124",
+    "name": "yogurt",
+    "to": "0.3.125"
+   }
+  ]
+ },
+ "formulae": {
+  "added": [],
+  "removed": [],
+  "updated": []
+ }
+}

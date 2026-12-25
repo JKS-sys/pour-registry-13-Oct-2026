@@ -2,6 +2,12 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-25T18:46:13Z
+
+- Updated 75 casks: `amp-app` 1.0,1830 → 1.0,1840, `atomcode` 5.3.0 → 5.3.1, `bibigpt` 4.895.0 → 4.898.0, `bramble` 0.29.1 → 0.30.0, `bytemail` 2.0.13 → 2.1.0, `caldera-amp` 1.1.1 → 1.2.0, `chatbox` 1.25.1 → 1.25.2, `cherry-studio` 2.2.11 → 2.2.12, `clickhouse` 26.12.6.9-stable → 26.12.7.8-stable, `darkline` 1.5.16 → 1.5.17, `dawn` 0.2.0.572 → 0.2.0.573, `dolphin` 2609b → 2612, `element@nightly` 2026122401 → 2026122501, `extradock` 4.4.26 → 4.4.28, `firefox@nightly` 164.0a1,2026-12-24-19-03-53 → 164.0a1,2026-12-25-09-36-54, `flowdown` 5.4.4 → 6.0.1, `flrig` 2.0.13 → 2.1.00, `freellmapi` 0.16.84 → 0.16.85, `ghost-downloader` 4.7.0 → 4.7.1, `gitx` 1.8 → 1.9, `gologin` 4.53.2 → 4.61.0, `google-chrome@canary` 162.0.8237.0 → 162.0.8238.0, `hyperframes` 1972,e76f63925 → 1985,82fb4b35e, `ibabel` 6.1,2026,12 → 6.1.1,2026,12, `ideashell-cn` 2026.1224.24 → 2026.1225.19 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-25T11:36:43Z
 
 - Updated 1 formulae: `inotify-tools` 4.26.310 → 4.26.312
