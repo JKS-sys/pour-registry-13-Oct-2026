@@ -2,6 +2,13 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-25T11:36:43Z
+
+- Updated 1 formulae: `inotify-tools` 4.26.310 → 4.26.312
+- Updated 72 casks: `amp-app` 1.0,1820 → 1.0,1830, `blave` 0.2.8 → 0.2.9, `capso` 1.4.4 → 1.4.5, `captains-deck` 1.5.13.1 → 1.5.14, `cloudroom` 220 → 221, `copilot-cli@prerelease` 1.0.130-7 → 1.0.130-9, `darkline` 1.5.12 → 1.5.16, `db-browser-for-sqlcipher@nightly` 20261222 → 20261225, `db-browser-for-sqlite@nightly` 20261222 → 20261225, `dbx` 0.6.84 → 0.6.85, `devin-cli` 3000.18.2 → 3000.18.13, `devin-desktop` 3.18.2,b22fc24837bd3ed25768af47d2f58185381c8a81-887903dced41ffffabf212a429614bf2 → 3.18.13,ff4183aacc5a3ecc18c8e9f9a1e94136878b822a-960dfbb97cdd712c2dc19fc0635548f3, `devin-desktop@next` 3.18.1002+next.b22fc24837,b22fc24837bd3ed25768af47d2f58185381c8a81-fa63c0a45038ba97438a008084bceab3 → 3.18.1013+next.ff4183aacc,ff4183aacc5a3ecc18c8e9f9a1e94136878b822a-6dc3a81fdb01c1850a965dea44a8f4aa, `diffcode` 0.60.0 → 0.61.0, `dockdoor-pro` 1.9.7 → 1.9.8, `dolphin@dev` 2609-443,4f,57 → 2612-1,e9,fe, `droid` 1.41.0 → 1.42.0, `emdash` 1.2.24 → 1.2.25, `factory` 1.41.0 → 1.42.0, `firefox@nightly` 164.0a1,2026-12-24-09-37-46 → 164.0a1,2026-12-24-19-03-53, `fore-studio-vitals` 1.18.6 → 1.18.8, `freebuff` 0.0.212 → 0.0.213, `ghostex` 14.1.0 → 14.2.0, `grandtotal` 10.1.1.2 → 10.1.1.4, `hermes-conduit` 1.2.4 → 1.2.5 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-25T00:19:48Z
 
 - Updated 43 formulae: `bloaty` 1.1_56 → 1.1_57, `brpc` 1.18.0_2 → 1.18.0_3, `concord` 2.8.0 → 2.8.1, `et` 7.1.1_1 → 7.1.1_2, `etcd-cpp-apiv3` 0.15.4_57 → 0.15.4_58, `fastnetmon` 1.2.10 → 1.2.10_1, `grpc` 1.86.1 → 1.86.1_1, `hdf5` 2.3.0 → 2.3.1, `hdf5-mpi` 2.3.0 → 2.3.1, `katago` 1.19.0 → 1.19.0_1, `libphonenumber` 9.0.46 → 9.0.46_1, `libpulsar` 4.2.0_7 → 4.2.0_8, `mavsdk` 4.6.0 → 4.6.0_1, `mosh` 1.4.0_44 → 1.4.0_45, `mysql` 26.10.0.1_1 → 26.10.0.1_2, `mysql@9.7` 9.7.4.1_1 → 9.7.4.1_2, `nanopb` 0.4.9.3 → 0.4.9.3_1, `ncnn` 20261020_1 → 20261020_2, `netdata` 2.13.1_1 → 2.13.1_2, `ola` 0.10.9_19 → 0.10.9_20, `onnx` 1.24.0 → 1.24.0_1, `onnxruntime` 1.32.0_2 → 1.32.0_3, `opencv` 5.1.0_5 → 5.1.0_6, `opentelemetry-cpp` 1.30.0_3 → 1.30.0_4, `openvino` 2026.5.1_1 → 2026.5.1_2 …
