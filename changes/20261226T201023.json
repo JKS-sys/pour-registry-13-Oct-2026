@@ -1,0 +1,259 @@
+{
+ "synced_at": "2026-12-26T20:10:23Z",
+ "casks": {
+  "added": [],
+  "removed": [],
+  "updated": [
+   {
+    "from": "02.09.02.62,20261124164959",
+    "name": "bambu-studio@beta",
+    "to": "02.09.02.65,20261207204539"
+   },
+   {
+    "from": "2.1.1",
+    "name": "bytemail",
+    "to": "2.1.2"
+   },
+   {
+    "from": "0.14.0",
+    "name": "capy",
+    "to": "0.14.1"
+   },
+   {
+    "from": "4.0.62",
+    "name": "cc-switch",
+    "to": "4.0.63"
+   },
+   {
+    "from": "1.0.4",
+    "name": "cra",
+    "to": "1.0.5"
+   },
+   {
+    "from": "1.5.22",
+    "name": "darkline",
+    "to": "1.6.0"
+   },
+   {
+    "from": "0.2.0.578",
+    "name": "dawn",
+    "to": "0.2.0.579"
+   },
+   {
+    "from": "0.20.0",
+    "name": "deckcraft",
+    "to": "0.21.0"
+   },
+   {
+    "from": "0.66.0",
+    "name": "diffcode",
+    "to": "0.67.0"
+   },
+   {
+    "from": "2612-78,e9,7a",
+    "name": "dolphin@dev",
+    "to": "2612-80,c9,c4"
+   },
+   {
+    "from": "0.33.0",
+    "name": "drivecraft",
+    "to": "0.34.1"
+   },
+   {
+    "from": "164.0a1,2026-12-25-21-38-27",
+    "name": "firefox@nightly",
+    "to": "164.0a1,2026-12-26-09-43-50"
+   },
+   {
+    "from": "6.0.1",
+    "name": "flowdown",
+    "to": "6.0.3"
+   },
+   {
+    "from": "3.0.57",
+    "name": "font-sketchybar-app-font",
+    "to": "3.0.58"
+   },
+   {
+    "from": "1.18.9",
+    "name": "fore-studio-vitals",
+    "to": "1.19"
+   },
+   {
+    "from": "0.16.86",
+    "name": "freellmapi",
+    "to": "0.16.87"
+   },
+   {
+    "from": "0.15.549",
+    "name": "genoffice",
+    "to": "0.15.893"
+   },
+   {
+    "from": "2008,3287f1549",
+    "name": "hyperframes",
+    "to": "2014,b5e3d8051"
+   },
+   {
+    "from": "2.4.6",
+    "name": "iloader",
+    "to": "2.4.7"
+   },
+   {
+    "from": "0.34.0",
+    "name": "kaku",
+    "to": "0.35.0"
+   },
+   {
+    "from": "1.6.7",
+    "name": "launchie",
+    "to": "1.7.0"
+   },
+   {
+    "from": "0.7.4-beta",
+    "name": "localsr",
+    "to": "0.8.0-beta"
+   },
+   {
+    "from": "2.23.2",
+    "name": "macskk",
+    "to": "2.23.3"
+   },
+   {
+    "from": "0.3.53",
+    "name": "magnitude",
+    "to": "0.3.54"
+   },
+   {
+    "from": "0.1.7725",
+    "name": "magpie",
+    "to": "0.1.7750"
+   },
+   {
+    "from": "5.0.4",
+    "name": "marginnote",
+    "to": "5.0.5"
+   },
+   {
+    "from": "1.4.0",
+    "name": "mindwtr",
+    "to": "1.4.1"
+   },
+   {
+    "from": "1.26.0",
+    "name": "mole-app",
+    "to": "1.26.2"
+   },
+   {
+    "from": "1.6.2",
+    "name": "monologue",
+    "to": "1.6.3"
+   },
+   {
+    "from": "0.5.9",
+    "name": "motty",
+    "to": "0.5.10"
+   },
+   {
+    "from": "1.1.1",
+    "name": "ob-xf",
+    "to": "1.1.2"
+   },
+   {
+    "from": "3.7.21",
+    "name": "phtv",
+    "to": "3.7.22"
+   },
+   {
+    "from": "0.1.3845",
+    "name": "reader",
+    "to": "0.1.3846"
+   },
+   {
+    "from": "1.5.0",
+    "name": "removemacai",
+    "to": "1.5.1"
+   },
+   {
+    "from": "0.5.32",
+    "name": "rio",
+    "to": "0.6.0"
+   },
+   {
+    "from": "3056.0.0",
+    "name": "rooftop",
+    "to": "3581.0.0"
+   },
+   {
+    "from": "1.151.0.5",
+    "name": "rscode",
+    "to": "1.151.0.6"
+   },
+   {
+    "from": "4.0.1,760",
+    "name": "screenkite",
+    "to": "4.0.2,761"
+   },
+   {
+    "from": "1.19.4",
+    "name": "seam-app",
+    "to": "1.19.5"
+   },
+   {
+    "from": "70.19.1",
+    "name": "singlebox",
+    "to": "70.20.0"
+   },
+   {
+    "from": "1.9.4",
+    "name": "soundanchor",
+    "to": "1.9.6"
+   },
+   {
+    "from": "1.13.1",
+    "name": "status-trio",
+    "to": "1.13.2"
+   },
+   {
+    "from": "1.4.0",
+    "name": "surge-xt",
+    "to": "1.4.1"
+   },
+   {
+    "from": "0.1.19-nightly.20261226.6820",
+    "name": "t3-code@nightly",
+    "to": "0.1.19-nightly.20261226.6833"
+   },
+   {
+    "from": "164.0a1,2026-12-25-10-41-31",
+    "name": "thunderbird@daily",
+    "to": "164.0a1,2026-12-25-22-52-29"
+   },
+   {
+    "from": "1.7.0",
+    "name": "whichspace",
+    "to": "1.7.2"
+   },
+   {
+    "from": "26.12.1.2531,125327",
+    "name": "yandex",
+    "to": "26.12.1.2546,125582"
+   },
+   {
+    "from": "0.9.32",
+    "name": "yosei",
+    "to": "0.9.33"
+   },
+   {
+    "from": "3.36.0",
+    "name": "zush",
+    "to": "3.36.1"
+   }
+  ]
+ },
+ "formulae": {
+  "added": [],
+  "removed": [],
+  "updated": []
+ }
+}

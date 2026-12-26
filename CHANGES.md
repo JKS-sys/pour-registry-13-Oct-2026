@@ -2,6 +2,12 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-26T20:10:23Z
+
+- Updated 49 casks: `bambu-studio@beta` 02.09.02.62,20261124164959 → 02.09.02.65,20261207204539, `bytemail` 2.1.1 → 2.1.2, `capy` 0.14.0 → 0.14.1, `cc-switch` 4.0.62 → 4.0.63, `cra` 1.0.4 → 1.0.5, `darkline` 1.5.22 → 1.6.0, `dawn` 0.2.0.578 → 0.2.0.579, `deckcraft` 0.20.0 → 0.21.0, `diffcode` 0.66.0 → 0.67.0, `dolphin@dev` 2612-78,e9,7a → 2612-80,c9,c4, `drivecraft` 0.33.0 → 0.34.1, `firefox@nightly` 164.0a1,2026-12-25-21-38-27 → 164.0a1,2026-12-26-09-43-50, `flowdown` 6.0.1 → 6.0.3, `font-sketchybar-app-font` 3.0.57 → 3.0.58, `fore-studio-vitals` 1.18.9 → 1.19, `freellmapi` 0.16.86 → 0.16.87, `genoffice` 0.15.549 → 0.15.893, `hyperframes` 2008,3287f1549 → 2014,b5e3d8051, `iloader` 2.4.6 → 2.4.7, `kaku` 0.34.0 → 0.35.0, `launchie` 1.6.7 → 1.7.0, `localsr` 0.7.4-beta → 0.8.0-beta, `macskk` 2.23.2 → 2.23.3, `magnitude` 0.3.53 → 0.3.54, `magpie` 0.1.7725 → 0.1.7750 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-26T14:56:48Z
 
 - **Registered 4 casks**: `druva-insync`, `empryo`, `githalo`, `rooftop`
