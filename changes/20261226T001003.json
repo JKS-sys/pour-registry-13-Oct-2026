@@ -1,0 +1,254 @@
+{
+ "synced_at": "2026-12-26T00:10:03Z",
+ "casks": {
+  "added": [],
+  "removed": [],
+  "updated": [
+   {
+    "from": "0.4.3025",
+    "name": "alma",
+    "to": "0.4.3068"
+   },
+   {
+    "from": "2.0.21",
+    "name": "anarlog",
+    "to": "2.0.22"
+   },
+   {
+    "from": "0.17.4",
+    "name": "archivewebpage",
+    "to": "0.17.5"
+   },
+   {
+    "from": "2.7.3",
+    "name": "atomic-chat",
+    "to": "3.0.0"
+   },
+   {
+    "from": "1.8.2",
+    "name": "autoclip",
+    "to": "1.8.3"
+   },
+   {
+    "from": "1.104.14.0,204.14",
+    "name": "brave-browser@nightly",
+    "to": "1.104.26.0,204.26"
+   },
+   {
+    "from": "1.104.14.0,204.14",
+    "name": "brave-origin@nightly",
+    "to": "1.104.26.0,204.26"
+   },
+   {
+    "from": "2.1.0",
+    "name": "bytemail",
+    "to": "2.1.1"
+   },
+   {
+    "from": "1.5.14",
+    "name": "captains-deck",
+    "to": "1.5.15"
+   },
+   {
+    "from": "0.13.3",
+    "name": "capy",
+    "to": "0.13.4"
+   },
+   {
+    "from": "4.0.61",
+    "name": "cc-switch",
+    "to": "4.0.62"
+   },
+   {
+    "from": "0.65.0",
+    "name": "cmdr",
+    "to": "0.66.0"
+   },
+   {
+    "from": "1.0.130-9",
+    "name": "copilot-cli@prerelease",
+    "to": "1.0.130-10"
+   },
+   {
+    "from": "1.5.17",
+    "name": "darkline",
+    "to": "1.5.18"
+   },
+   {
+    "from": "0.61.0",
+    "name": "diffcode",
+    "to": "0.64.0"
+   },
+   {
+    "from": "2612-1,e9,fe",
+    "name": "dolphin@dev",
+    "to": "2612-45,e1,cc"
+   },
+   {
+    "from": "0.31.0",
+    "name": "drivecraft",
+    "to": "0.32.0"
+   },
+   {
+    "from": "1.18.8",
+    "name": "fore-studio-vitals",
+    "to": "1.18.9"
+   },
+   {
+    "from": "0.16.85",
+    "name": "freellmapi",
+    "to": "0.16.86"
+   },
+   {
+    "from": "0.48.0",
+    "name": "gg",
+    "to": "0.48.1"
+   },
+   {
+    "from": "162.0.8238.0",
+    "name": "google-chrome@canary",
+    "to": "162.0.8239.0"
+   },
+   {
+    "from": "1985,82fb4b35e",
+    "name": "hyperframes",
+    "to": "1998,bd1f2fcee"
+   },
+   {
+    "from": "4.3.0",
+    "name": "jbrowse",
+    "to": "4.3.1"
+   },
+   {
+    "from": "0.3.52",
+    "name": "magnitude",
+    "to": "0.3.53"
+   },
+   {
+    "from": "0.1.7650",
+    "name": "magpie",
+    "to": "0.1.7675"
+   },
+   {
+    "from": "0.2.12",
+    "name": "mdhero",
+    "to": "0.2.13"
+   },
+   {
+    "from": "9.4.1",
+    "name": "netron",
+    "to": "9.4.2"
+   },
+   {
+    "from": "3.9.2",
+    "name": "only-switch",
+    "to": "3.10.0"
+   },
+   {
+    "from": "2.3.1,25406",
+    "name": "orbstack",
+    "to": "2.3.1,25428"
+   },
+   {
+    "from": "0.8.0",
+    "name": "osmates",
+    "to": "0.9.0"
+   },
+   {
+    "from": "2.5.7",
+    "name": "oxideterm",
+    "to": "2.6.0"
+   },
+   {
+    "from": "1.10.0,202612211633",
+    "name": "pi-roam",
+    "to": "1.12.0,202612251826"
+   },
+   {
+    "from": "5.0.1",
+    "name": "plexamp",
+    "to": "5.0.2"
+   },
+   {
+    "from": "0.5.12",
+    "name": "pluralplay-flclashx",
+    "to": "0.5.13"
+   },
+   {
+    "from": "4.38.2,1797588256024",
+    "name": "popo",
+    "to": "4.39.0,1798180797988"
+   },
+   {
+    "from": "0.1.3843",
+    "name": "reader",
+    "to": "0.1.3844"
+   },
+   {
+    "from": "4.0.0,759",
+    "name": "screenkite",
+    "to": "4.0.1,760"
+   },
+   {
+    "from": "1.50.0",
+    "name": "skills-manager",
+    "to": "1.51.0"
+   },
+   {
+    "from": "0.3.3",
+    "name": "skyfall",
+    "to": "0.4.0"
+   },
+   {
+    "from": "2.36.16",
+    "name": "spokenly",
+    "to": "2.36.17"
+   },
+   {
+    "from": "0.11.12",
+    "name": "supacode",
+    "to": "0.11.13"
+   },
+   {
+    "from": "27.1.3",
+    "name": "supaterm",
+    "to": "27.1.4"
+   },
+   {
+    "from": "0.1.18-nightly.20261225.6787",
+    "name": "t3-code@nightly",
+    "to": "0.1.18-nightly.20261225.6800"
+   },
+   {
+    "from": "0.108.1",
+    "name": "trilium-notes",
+    "to": "0.109.0"
+   },
+   {
+    "from": "2.7.0,9",
+    "name": "uniclipboard",
+    "to": "2.8.0,5"
+   },
+   {
+    "from": "1.6.103",
+    "name": "vmlx",
+    "to": "1.6.104"
+   },
+   {
+    "from": "85.4.1",
+    "name": "webcatalog",
+    "to": "85.5.0"
+   },
+   {
+    "from": "3.35.1",
+    "name": "zush",
+    "to": "3.36.0"
+   }
+  ]
+ },
+ "formulae": {
+  "added": [],
+  "removed": [],
+  "updated": []
+ }
+}

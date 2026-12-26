@@ -2,6 +2,12 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-26T00:10:03Z
+
+- Updated 48 casks: `alma` 0.4.3025 → 0.4.3068, `anarlog` 2.0.21 → 2.0.22, `archivewebpage` 0.17.4 → 0.17.5, `atomic-chat` 2.7.3 → 3.0.0, `autoclip` 1.8.2 → 1.8.3, `brave-browser@nightly` 1.104.14.0,204.14 → 1.104.26.0,204.26, `brave-origin@nightly` 1.104.14.0,204.14 → 1.104.26.0,204.26, `bytemail` 2.1.0 → 2.1.1, `captains-deck` 1.5.14 → 1.5.15, `capy` 0.13.3 → 0.13.4, `cc-switch` 4.0.61 → 4.0.62, `cmdr` 0.65.0 → 0.66.0, `copilot-cli@prerelease` 1.0.130-9 → 1.0.130-10, `darkline` 1.5.17 → 1.5.18, `diffcode` 0.61.0 → 0.64.0, `dolphin@dev` 2612-1,e9,fe → 2612-45,e1,cc, `drivecraft` 0.31.0 → 0.32.0, `fore-studio-vitals` 1.18.8 → 1.18.9, `freellmapi` 0.16.85 → 0.16.86, `gg` 0.48.0 → 0.48.1, `google-chrome@canary` 162.0.8238.0 → 162.0.8239.0, `hyperframes` 1985,82fb4b35e → 1998,bd1f2fcee, `jbrowse` 4.3.0 → 4.3.1, `magnitude` 0.3.52 → 0.3.53, `magpie` 0.1.7650 → 0.1.7675 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-25T18:46:13Z
 
 - Updated 75 casks: `amp-app` 1.0,1830 → 1.0,1840, `atomcode` 5.3.0 → 5.3.1, `bibigpt` 4.895.0 → 4.898.0, `bramble` 0.29.1 → 0.30.0, `bytemail` 2.0.13 → 2.1.0, `caldera-amp` 1.1.1 → 1.2.0, `chatbox` 1.25.1 → 1.25.2, `cherry-studio` 2.2.11 → 2.2.12, `clickhouse` 26.12.6.9-stable → 26.12.7.8-stable, `darkline` 1.5.16 → 1.5.17, `dawn` 0.2.0.572 → 0.2.0.573, `dolphin` 2609b → 2612, `element@nightly` 2026122401 → 2026122501, `extradock` 4.4.26 → 4.4.28, `firefox@nightly` 164.0a1,2026-12-24-19-03-53 → 164.0a1,2026-12-25-09-36-54, `flowdown` 5.4.4 → 6.0.1, `flrig` 2.0.13 → 2.1.00, `freellmapi` 0.16.84 → 0.16.85, `ghost-downloader` 4.7.0 → 4.7.1, `gitx` 1.8 → 1.9, `gologin` 4.53.2 → 4.61.0, `google-chrome@canary` 162.0.8237.0 → 162.0.8238.0, `hyperframes` 1972,e76f63925 → 1985,82fb4b35e, `ibabel` 6.1,2026,12 → 6.1.1,2026,12, `ideashell-cn` 2026.1224.24 → 2026.1225.19 …
