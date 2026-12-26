@@ -2,6 +2,13 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-26T14:56:48Z
+
+- **Registered 4 casks**: `druva-insync`, `empryo`, `githalo`, `rooftop`
+- Updated 37 casks: `5ire` 0.15.1 → 0.15.4, `bloopemail` 1.8.20 → 1.8.25, `cemu` 2.0 → 3.0.2, `clickhouse` 26.12.7.8-stable → 26.12.8.12-stable, `darkline` 1.5.21 → 1.5.22, `diffcode` 0.65.0 → 0.66.0, `dolphin@dev` 2612-45,e1,cc → 2612-78,e9,7a, `element@nightly` 2026122501 → 2026122601, `fluidvoice` 1.6.15 → 1.6.16, `google-chrome@canary` 162.0.8239.0 → 162.0.8240.0, `hark` 0.1.29 → 0.1.31, `hyperframes` 2001,cbaf45461 → 2008,3287f1549, `iloader` 2.4.5 → 2.4.6, `kettu` 0.1.108 → 0.1.109, `kubeterm` 2.8.4 → 2.8.8, `lobehub` 2.3.11 → 2.3.12, `mailx` 0.9.12 → 0.9.13, `mangodisk` 3.0.2 → 3.0.3, `mathcha-notebook` 1.0.491 → 1.0.492, `mindroom` 2026.12.690 → 2026.12.700, `motty` 0.5.8 → 0.5.9, `opencodex` 2.100.35 → 2.100.36, `openscad@snapshot` 2026.12.25 → 2026.12.26, `passepartout` 3.12.11 → 3.12.12, `plamo-translate` 0.10.2 → 0.10.9 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-26T06:06:14Z
 
 - **De-registered 1 formulae**: `gel`
