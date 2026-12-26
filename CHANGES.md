@@ -2,6 +2,13 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-26T23:43:39Z
+
+- Updated 72 formulae: `bkmr` 8.13.0 → 8.14.0, `bwm-ng` 0.7 → 0.7.1, `cargo-expand` 1.0.130 → 1.0.131, `cargo-update` 22.1.7 → 22.1.8, `cdxgen` 13.11.0 → 13.12.0, `charls` 2.4.5 → 2.4.6, `concord` 2.8.1 → 2.8.2, `context7-mcp` 4.9.19 → 4.9.20, `ctx7` 0.13.8 → 0.13.9, `cx` 0.1.41 → 0.1.42, `d2` 0.12.0 → 0.12.1, `dav1d` 1.5.5 → 1.6.0, `dcd` 0.19.5 → 0.19.6, `ddns-go` 6.18.4 → 6.18.5, `evtx` 0.17.0 → 0.18.0, `fastapi` 0.168.4 → 0.168.5, `feluda` 1.18.0 → 1.19.0, `fheroes2` 1.1.18 → 1.1.19, `flexget` 3.22.24 → 3.22.25, `fzf` 0.76.0 → 0.77.0, `git-credential-oauth` 0.18.1 → 0.18.2, `glances` 5.0.0 → 5.0.1, `hack-browser-data` 1.2.0 → 1.3.0, `hk` 2.18.0 → 2.19.0, `imagemagick` 7.1.2-38 → 7.1.2-39 …
+- Updated 25 casks: `affine` 0.27.4 → 0.27.5, `bettermacwidgets` 2.33.0 → 3.0.1, `bibigpt` 4.898.0 → 4.900.0, `bloopemail` 1.8.25 → 1.8.27, `claudebar` 0.5.41 → 0.5.42, `cloudroom` 222 → 223, `darkline` 1.6.0 → 1.6.3, `deepseek-harness` 0.3.0-rc.5 → 0.4.0-rc.1, `easymac-cleaner` 1.7.5 → 1.8, `emdash` 1.2.26 → 1.2.27, `finbar` 1.24 → 1.25, `freepdf` 6.0.3 → 6.0.4, `ftop` 0.2.11 → 0.2.12, `hyperframes` 2014,b5e3d8051 → 2023,ee9535584, `kate` 26.12,13186 → 26.12,13266, `libation` 14.3.6 → 14.3.7, `maestro` 1.0.6 → 1.0.7, `magpie` 0.1.7750 → 0.1.7775, `opencodex` 2.100.36 → 2.100.37, `patchy` 1.61 → 1.62, `reader` 0.1.3846 → 0.1.3847, `slideshower` 4.18 → 4.19, `tuna` 0.120,2631 → 0.121,2645, `vmlx` 1.6.105 → 1.6.106, `yogurt` 0.3.125 → 0.3.126
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-26T20:10:23Z
 
 - Updated 49 casks: `bambu-studio@beta` 02.09.02.62,20261124164959 → 02.09.02.65,20261207204539, `bytemail` 2.1.1 → 2.1.2, `capy` 0.14.0 → 0.14.1, `cc-switch` 4.0.62 → 4.0.63, `cra` 1.0.4 → 1.0.5, `darkline` 1.5.22 → 1.6.0, `dawn` 0.2.0.578 → 0.2.0.579, `deckcraft` 0.20.0 → 0.21.0, `diffcode` 0.66.0 → 0.67.0, `dolphin@dev` 2612-78,e9,7a → 2612-80,c9,c4, `drivecraft` 0.33.0 → 0.34.1, `firefox@nightly` 164.0a1,2026-12-25-21-38-27 → 164.0a1,2026-12-26-09-43-50, `flowdown` 6.0.1 → 6.0.3, `font-sketchybar-app-font` 3.0.57 → 3.0.58, `fore-studio-vitals` 1.18.9 → 1.19, `freellmapi` 0.16.86 → 0.16.87, `genoffice` 0.15.549 → 0.15.893, `hyperframes` 2008,3287f1549 → 2014,b5e3d8051, `iloader` 2.4.6 → 2.4.7, `kaku` 0.34.0 → 0.35.0, `launchie` 1.6.7 → 1.7.0, `localsr` 0.7.4-beta → 0.8.0-beta, `macskk` 2.23.2 → 2.23.3, `magnitude` 0.3.53 → 0.3.54, `magpie` 0.1.7725 → 0.1.7750 …
