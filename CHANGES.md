@@ -2,6 +2,14 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-26T06:06:14Z
+
+- **De-registered 1 formulae**: `gel`
+- **De-registered 2 casks**: `messenger`, `old-school-runescape`
+- Updated 50 casks: `amp-app` 1.0,1840 → 1.0,1850, `artcraft-launcher` 0.21.2 → 0.21.3, `capy` 0.13.4 → 0.14.0, `cloudroom` 221 → 222, `copilot-cli@prerelease` 1.0.130-10 → 1.0.130-12, `darkline` 1.5.18 → 1.5.21, `dawn` 0.2.0.573 → 0.2.0.578, `dcp-o-matic` 2.19.4 → 2.18.53, `dcp-o-matic-batch-converter` 2.19.4 → 2.18.53, `dcp-o-matic-combiner` 2.19.4 → 2.18.53, `dcp-o-matic-disk-writer` 2.19.4 → 2.18.53, `dcp-o-matic-editor` 2.19.4 → 2.18.53, `dcp-o-matic-encode-server` 2.19.4 → 2.18.53, `dcp-o-matic-kdm-creator` 2.19.4 → 2.18.53, `dcp-o-matic-player` 2.19.4 → 2.18.53, `dcp-o-matic-playlist-editor` 2.19.4 → 2.18.53, `diffcode` 0.64.0 → 0.65.0, `doubao-cli` 2.41.1 → 2.42.1, `drivecraft` 0.32.0 → 0.33.0, `emdash` 1.2.25 → 1.2.26, `firefox@nightly` 164.0a1,2026-12-25-09-36-54 → 164.0a1,2026-12-25-21-38-27, `fredm-fuse` 1.10.1 → 1.10.2, `fsnotes` 7.6.4 → 7.6.5, `hyperframes` 1998,bd1f2fcee → 2001,cbaf45461, `jubler` 10.0.0 → 11.0.0 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-26T00:10:03Z
 
 - Updated 48 casks: `alma` 0.4.3025 → 0.4.3068, `anarlog` 2.0.21 → 2.0.22, `archivewebpage` 0.17.4 → 0.17.5, `atomic-chat` 2.7.3 → 3.0.0, `autoclip` 1.8.2 → 1.8.3, `brave-browser@nightly` 1.104.14.0,204.14 → 1.104.26.0,204.26, `brave-origin@nightly` 1.104.14.0,204.14 → 1.104.26.0,204.26, `bytemail` 2.1.0 → 2.1.1, `captains-deck` 1.5.14 → 1.5.15, `capy` 0.13.3 → 0.13.4, `cc-switch` 4.0.61 → 4.0.62, `cmdr` 0.65.0 → 0.66.0, `copilot-cli@prerelease` 1.0.130-9 → 1.0.130-10, `darkline` 1.5.17 → 1.5.18, `diffcode` 0.61.0 → 0.64.0, `dolphin@dev` 2612-1,e9,fe → 2612-45,e1,cc, `drivecraft` 0.31.0 → 0.32.0, `fore-studio-vitals` 1.18.8 → 1.18.9, `freellmapi` 0.16.85 → 0.16.86, `gg` 0.48.0 → 0.48.1, `google-chrome@canary` 162.0.8238.0 → 162.0.8239.0, `hyperframes` 1985,82fb4b35e → 1998,bd1f2fcee, `jbrowse` 4.3.0 → 4.3.1, `magnitude` 0.3.52 → 0.3.53, `magpie` 0.1.7650 → 0.1.7675 …
