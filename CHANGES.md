@@ -2,6 +2,14 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-27T15:24:49Z
+
+- Updated 130 formulae: `afl++` 5.03c → 5.05c, `agent-deck` 1.16.47 → 1.16.48, `apache-arrow` 26.0.1_6 → 27.0.0, `apache-arrow-adbc-glib` 25 → 25_1, `apache-arrow-glib` 26.0.1 → 27.0.0, `apache-polaris` 1.9.1 → 1.10.0, `asimov` 0.14.0 → 0.14.1, `autoconf-archive` 2026.11.11 → 2026.12.26, `backlog-md` 2.0.6 → 2.1.0, `baguette` 0.6.1 → 0.6.2, `baysor` 0.9.0_1 → 0.9.0_2, `bitbucket-cli` 0.45.0 → 0.46.0, `blint` 4.2.1 → 4.2.2, `bottom` 0.16.0 → 0.16.1, `cdk8s` 2.207.102 → 2.207.104, `checkov` 3.4.16 → 3.4.17, `cpp-httplib` 0.72.0 → 0.73.0, `cryptominisat` 5.19.0 → 5.20.0, `crystalline` 0.20.1 → 0.22.0, `dagu` 2.32.0 → 2.32.1, `darkice` 1.7 → 1.8, `darkline-cli` 1.5.12 → 1.7.1, `datalad` 1.8.0 → 1.8.1, `deepline` 0.4.181 → 0.4.194, `dep-tree` 0.24.0 → 0.25.0 …
+- **Registered 3 casks**: `dictator`, `openbot`, `pixivbiu-app`
+- Updated 72 casks: `amp-app` 1.0,1860 → 1.0,1870, `attachecase` 5.5.5 → 5.5.6, `bytemail` 2.1.2 → 2.1.3, `capso` 1.5.0 → 1.6.0, `caskhub` 0.10.2 → 0.11.0, `claudebar` 0.5.42 → 0.5.43, `clickhouse` 26.12.8.12-stable → 26.12.9.19-stable, `clipy` 1.4.2 → 2.0.0, `cuadriver` 0.86.0 → 0.87.0, `curseforge` 1.342.0-45837 → 1.343.0-46619, `darkline` 1.7.1 → 1.7.4, `dawn` 0.2.0.579 → 0.2.0.581, `diffcode` 0.68.0 → 0.69.0, `diversion` 1.6.2130 → 1.6.2180, `dockfix` 5.6.1 → 5.6.2, `dockview` 2.7.0 → 2.7.1, `dolphin@dev` 2612-86,14,eb → 2612-93,b0,a4, `droppy` 16.0.1 → 17.0.0, `editroom` 1.6 → 1.7, `element@nightly` 2026122601 → 2026122701, `emdash` 1.2.27 → 1.2.28, `exist-db` 6.4.1 → 6.4.2, `firefox@nightly` 164.0a1,2026-12-26-21-08-55 → 164.0a1,2026-12-27-08-38-49, `flowdown` 6.0.3 → 6.0.4, `font-simple-icons` 16.41.0 → 16.42.0 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-27T05:55:22Z
 
 - **Registered 4 formulae**: `craft-anything-cli`, `ejson`, `fud-ai`, `svt-av2`
