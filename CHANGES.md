@@ -2,6 +2,13 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-27T20:43:09Z
+
+- Updated 34 formulae: `all-smi` 0.31.2 → 0.31.3, `autopep8` 2.3.2 → 2.4.0, `baguette` 0.6.2 → 0.7.0, `bitbucket-cli` 0.46.0 → 0.47.0, `cliproxyapi` 8.1.38 → 8.1.39, `dalfox` 3.3.0 → 3.4.0, `darkline-cli` 1.7.1 → 1.7.5, `dep-scan` 6.3.2_2 → 7.0.0, `dep-tree` 0.25.0 → 0.26.8, `djlint` 1.54.16 → 1.54.17, `fabric-ai` 1.4.671 → 1.4.673, `feh` 3.13.1 → 3.14, `fnox` 1.55.0 → 1.55.0_1, `gptme` 0.40.2 → 0.41.0, `hugo` 0.173.1 → 0.173.2, `icloudpd` 1.36.2 → 1.37.0, `letta-code` 0.34.122 → 0.34.123, `libngtcp2` 1.27.0 → 1.27.1, `mac-cleanup-go` 2.0.0 → 2.1.0, `mago` 1.72.0 → 1.72.1, `mise` 2026.12.19 → 2026.12.20, `morphe` 2.8.0 → 2.9.0, `nift` 4.22.0 → 4.23.0, `oh-my-agent` 29.6.0 → 29.10.0, `psalm` 7.54.0 → 7.55.0 …
+- Updated 64 casks: `bloopemail` 1.8.27 → 1.8.29, `c0re100-qbittorrent` 5.3.1.10 → 5.3.2.10, `captains-deck` 1.5.15 → 1.5.15.1, `cc-switch` 4.0.63 → 4.0.64, `darkline` 1.7.4 → 1.7.6, `diversion` 1.6.2180 → 1.6.2195, `editroom` 1.7 → 1.7.1, `energiza` 1.3.7 → 1.3.8, `feedflow` 1.22.0,all → 1.23.0,all, `folo` 1.19.0 → 1.20.0, `font-iosevka` 34.9.2 → 34.10.0, `font-iosevka-aile` 34.9.2 → 34.10.0, `font-iosevka-curly` 34.9.2 → 34.10.0, `font-iosevka-curly-slab` 34.9.2 → 34.10.0, `font-iosevka-etoile` 34.9.2 → 34.10.0, `font-iosevka-slab` 34.9.2 → 34.10.0, `font-iosevka-ss01` 34.9.2 → 34.10.0, `font-iosevka-ss02` 34.9.2 → 34.10.0, `font-iosevka-ss03` 34.9.2 → 34.10.0, `font-iosevka-ss04` 34.9.2 → 34.10.0, `font-iosevka-ss06` 34.9.2 → 34.10.0, `font-iosevka-ss07` 34.9.2 → 34.10.0, `font-iosevka-ss08` 34.9.2 → 34.10.0, `font-iosevka-ss09` 34.9.2 → 34.10.0, `font-iosevka-ss10` 34.9.2 → 34.10.0 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-27T15:24:49Z
 
 - Updated 130 formulae: `afl++` 5.03c → 5.05c, `agent-deck` 1.16.47 → 1.16.48, `apache-arrow` 26.0.1_6 → 27.0.0, `apache-arrow-adbc-glib` 25 → 25_1, `apache-arrow-glib` 26.0.1 → 27.0.0, `apache-polaris` 1.9.1 → 1.10.0, `asimov` 0.14.0 → 0.14.1, `autoconf-archive` 2026.11.11 → 2026.12.26, `backlog-md` 2.0.6 → 2.1.0, `baguette` 0.6.1 → 0.6.2, `baysor` 0.9.0_1 → 0.9.0_2, `bitbucket-cli` 0.45.0 → 0.46.0, `blint` 4.2.1 → 4.2.2, `bottom` 0.16.0 → 0.16.1, `cdk8s` 2.207.102 → 2.207.104, `checkov` 3.4.16 → 3.4.17, `cpp-httplib` 0.72.0 → 0.73.0, `cryptominisat` 5.19.0 → 5.20.0, `crystalline` 0.20.1 → 0.22.0, `dagu` 2.32.0 → 2.32.1, `darkice` 1.7 → 1.8, `darkline-cli` 1.5.12 → 1.7.1, `datalad` 1.8.0 → 1.8.1, `deepline` 0.4.181 → 0.4.194, `dep-tree` 0.24.0 → 0.25.0 …
