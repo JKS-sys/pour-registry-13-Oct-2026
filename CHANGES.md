@@ -2,6 +2,15 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-28T06:50:33Z
+
+- **Registered 3 formulae**: `libglvnd`, `libkrun@1`, `libkrunfw@5`
+- Updated 94 formulae: `aider` 0.86.2_1 → 0.86.2_2, `aliyun-cli` 3.7.4 → 3.7.5, `apache-arrow` 27.0.0 → 27.0.0_1, `apm` 1.0.1 → 1.0.2, `astrometry-net` 0.97_1 → 0.97_2, `aube` 2.13.0 → 2.14.0, `autotrace` 0.50.0 → 0.50.1, `backlog-md` 2.1.0 → 2.1.1, `calm-cli` 1.77.0 → 1.77.2, `ccfits` 2.7 → 2.7_1, `cfitsio` 4.7.0 → 4.8.0, `cloudflare-speed-cli` 1.0.12 → 1.1.0, `cpp-peglib` 1.31.0 → 1.32.0, `croaring` 5.7.1 → 5.8.1, `darkline-cli` 1.7.5 → 1.7.7, `dep-tree` 0.26.8 → 0.28.0, `djlint` 1.54.17 → 1.54.18, `dvc` 3.67.1_24 → 3.68.0, `enzyme` 0.0.322 → 0.0.323, `fabric-ai` 1.4.673 → 1.4.674, `fallow` 4.0.1 → 4.1.0, `fcft` 3.3.3 → 3.4.0, `fontconfig` 2.18.4 → 2.19.0, `gdal` 3.13.4_1 → 3.13.4_2, `gerbil-scheme` 0.18.2 → 0.19 …
+- **Registered 3 casks**: `flectar-mail`, `holeberry`, `shiyin`
+- Updated 50 casks: `amiberry` 8.6.0 → 8.6.1, `blip` 1.2.9,20261203141723 → 1.2.10,20261225144557, `brilliant` 1.0.0-beta.121 → 1.0.0-beta.123, `capso` 1.6.0 → 1.6.1, `cloudroom` 224 → 225, `codeburn-app` 0.9.29 → 0.10.1, `companion-satellite` 3.9.0,817,a055972 → 3.10.0,840,153e423, `crest-browser` 0.13.8 → 0.14.0, `crossdesk` 1.7.13,20261221,4 → 1.7.14,20261228, `darkline` 1.7.6 → 1.7.7, `db-browser-for-sqlcipher@nightly` 20261225 → 20261228, `db-browser-for-sqlite@nightly` 20261225 → 20261228, `diri` 2.0.19 → 2.0.22, `dolphin@dev` 2612-93,b0,a4 → 2612-104,48,99, `droppy` 17.0.0 → 17.0.2, `energiza` 1.3.8 → 1.3.8.1, `enviouswispr` 2.6.4 → 2.6.5, `firefox@nightly` 164.0a1,2026-12-27-08-38-49 → 164.0a1,2026-12-27-21-50-31, `flowdown` 6.0.4 → 6.0.5, `font-iosevka-ss05` 34.9.2 → 34.10.0, `google-chrome@canary` 162.0.8242.0 → 162.0.8243.0, `grandtotal` 10.1.1.7 → 10.1.1.9, `hotovo-aider-desk` 0.97.0 → 0.98.0, `interviewman` 2.7.31 → 2.7.33, `ladybird` 2026.52.0 → 2026.52.1 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-27T20:43:09Z
 
 - Updated 34 formulae: `all-smi` 0.31.2 → 0.31.3, `autopep8` 2.3.2 → 2.4.0, `baguette` 0.6.2 → 0.7.0, `bitbucket-cli` 0.46.0 → 0.47.0, `cliproxyapi` 8.1.38 → 8.1.39, `dalfox` 3.3.0 → 3.4.0, `darkline-cli` 1.7.1 → 1.7.5, `dep-scan` 6.3.2_2 → 7.0.0, `dep-tree` 0.25.0 → 0.26.8, `djlint` 1.54.16 → 1.54.17, `fabric-ai` 1.4.671 → 1.4.673, `feh` 3.13.1 → 3.14, `fnox` 1.55.0 → 1.55.0_1, `gptme` 0.40.2 → 0.41.0, `hugo` 0.173.1 → 0.173.2, `icloudpd` 1.36.2 → 1.37.0, `letta-code` 0.34.122 → 0.34.123, `libngtcp2` 1.27.0 → 1.27.1, `mac-cleanup-go` 2.0.0 → 2.1.0, `mago` 1.72.0 → 1.72.1, `mise` 2026.12.19 → 2026.12.20, `morphe` 2.8.0 → 2.9.0, `nift` 4.22.0 → 4.23.0, `oh-my-agent` 29.6.0 → 29.10.0, `psalm` 7.54.0 → 7.55.0 …
