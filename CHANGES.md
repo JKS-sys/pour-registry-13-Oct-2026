@@ -2,6 +2,15 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-28T19:10:44Z
+
+- **Registered 1 formulae**: `nless`
+- Updated 108 formulae: `alive2` 21.0_11 → 23.0, `any2fasta` 0.8.1 → 1.0.0, `arcane-cli` 3.5.0 → 3.5.1, `arping` 2.29 → 2.30, `asc` 7.22.1 → 7.23.0, `bitbucket-cli` 0.47.0 → 0.47.1, `bump-my-version` 1.8.8 → 1.8.9, `calm-cli` 1.77.2 → 1.78.0, `cargo-expand` 1.0.131 → 1.0.132, `castxml` 0.9.0 → 0.9.1, `cc-switch-cli` 5.13.0 → 5.13.1, `ccusage` 20.1.4 → 20.1.5, `checkstyle` 14.5.0 → 14.6.0, `code2prompt` 4.3.0 → 4.4.0, `collectd` 6.4.0 → 6.5.0, `commitizen` 4.21.1 → 4.21.2, `comrak` 1.4.0 → 1.5.0, `cookcli` 0.43.1 → 0.44.0, `croaring` 5.8.1 → 5.8.2, `cruft` 2.16.0_17 → 2.17.0, `darkline-cli` 1.7.7 → 1.7.10, `datafusion` 56.0.0 → 56.1.0, `dcraw` 9.28.0_3 → 9.28.0_4, `deckcraft-cli` 0.20.0 → 0.21.0, `deepline` 0.4.194 → 0.4.198 …
+- **Registered 2 casks**: `capybar`, `egron`
+- Updated 138 casks: `4k-image-compressor` 26.0.0 → 27.0.0, `4k-video-downloader+` 26.4.2 → 26.4.3, `4k-youtube-to-mp3` 26.4.2 → 26.4.3, `adguard-vpn` 2.11.2.1184 → 2.11.3.1186, `alma` 0.4.3116 → 0.4.3159, `almighty` 2.14.8 → 2.14.9, `amp-app` 1.0,1870 → 1.0,1880, `android-studio-preview@canary` 2026.3.2.1,stingray2-canary1 → 2026.3.2.2,stingray2-canary2, `bettermacwidgets` 3.0.2 → 3.0.3, `bitmuse` 1.6.21 → 1.6.22, `bloopemail` 1.8.29 → 1.8.30, `brave-browser@beta` 1.103.53.0,203.53 → 1.103.57.0,203.57, `brave-origin@beta` 1.103.53.0,203.53 → 1.103.57.0,203.57, `brilliant` 1.0.0-beta.123 → 1.0.0-beta.124, `bytemail` 2.1.3 → 2.1.5, `chatterfly` 1.0.18.13699,2026122500 → 1.0.19.13703,2026122823, `claudoscope` 1.5.0 → 1.6.1, `clementine` 1.4.11 → 1.4.12, `clickhouse` 26.12.9.19-stable → 26.12.10.4-stable, `clop` 3.8.11 → 3.8.12, `crossdesk` 1.7.14,20261228 → 1.7.14,20261228,1, `crypt` 0.3.2,fe166a4d7bb63b100a0d65d7770a450b4df30d5ddc013340049b48175837d5f6 → 0.3.3,86b9d3e39be240a48ef0c6cb39acc1c0d73c8b5ff537a5a952b4f146d885fe35, `darkline` 1.7.7 → 1.7.9, `dbcode` 1.41.1 → 1.41.2, `diffcode` 0.69.0 → 0.73.0 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-28T06:50:33Z
 
 - **Registered 3 formulae**: `libglvnd`, `libkrun@1`, `libkrunfw@5`
