@@ -2,6 +2,16 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-29T12:42:41Z
+
+- **Registered 4 formulae**: `ada`, `ruby@4.0`, `stronghold`, `vtracer-cli`
+- Updated 100 formulae: `abricate` 1.4.0_1 → 2.1.0, `aicommit2` 2.17.2 → 2.17.3, `aliyun-cli` 3.7.5 → 3.7.6, `aqbanking` 6.9.2_3 → 6.9.2_4, `ast-bro` 4.13.0 → 4.14.0, `bashly` 2.0.0 → 2.0.0_1, `bittensor` 11.3.17 → 11.3.18, `braid` 1.1.10_2 → 1.1.10_3, `ccusage` 20.1.5 → 20.1.6, `cdk8s` 2.207.104 → 2.207.105, `cdxgen` 13.12.0 → 13.12.0_1, `classifier` 3.3.0 → 3.3.0_1, `cocoapods` 1.17.0_1 → 1.17.0_2, `cucumber-ruby` 12.0.1 → 12.0.1_1, `czg` 1.14.1 → 1.14.2, `darkline-cli` 1.8.1 → 1.9.2, `dexter` 0.6.3_1 → 0.6.3_2, `djlint` 1.54.20 → 1.54.21, `dory` 1.2.0 → 1.2.0_1, `esbmc` 9.0 → 9.0.1, `exploitdb` 2026-12-28 → 2026-12-29, `fabric-ai` 1.4.686 → 1.4.695, `fastlane` 2.243.0 → 2.243.0_1, `flowrs` 0.18.10 → 0.18.11, `fnox` 1.55.0_1 → 1.57.0 …
+- **Registered 1 casks**: `longbridge`
+- **De-registered 1 casks**: `longbridge-pro`
+- Updated 88 casks: `agent-orchestrator` 0.16.2 → 0.16.3, `amp-app` 1.0,1880 → 1.0,1890, `antigravity-cli` 1.6.4,4620199824064512 → 1.6.5,6320729260687360, `aside` 2.0.2651.161 → 2.0.2653.51, `astro-editor` 1.2.2 → 1.2.3, `autoclip` 1.8.3 → 1.8.4, `bibigpt` 4.900.0 → 4.903.0, `blave` 0.2.9 → 0.2.11, `brave-origin@nightly` 1.104.26.0,204.26 → 1.104.32.0,204.32, `busycal` 2026.4.9,2026-12-17-08-42-26 → 2027.1.1,2026-12-29-07-39-20, `cc-switch` 4.0.64 → 4.0.65, `chrome-remote-desktop-host` 159.0.8154.7 → 160.0.8195.14, `copilot-cli@prerelease` 1.0.130-13 → 1.0.130-15, `cuadriver` 0.87.0 → 0.88.0, `darkline` 1.8.2 → 1.9.1, `db-browser-for-sqlcipher@nightly` 20261228 → 20261229, `db-browser-for-sqlite@nightly` 20261228 → 20261229, `dbx` 0.6.85 → 0.6.86, `diffcode` 0.73.0 → 0.74.0, `djv` 3.8.0 → 3.8.1, `dyad` 1.26.0 → 1.27.0, `easyeda-pro` 4.1.140 → 4.1.148, `egron` 1.9.1 → 1.9.2, `emdash` 1.2.29 → 1.2.30, `empryo` 4.3.0 → 4.3.1 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-29T03:01:25Z
 
 - **Registered 1 formulae**: `libuuid`
