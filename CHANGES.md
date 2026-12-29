@@ -2,6 +2,15 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-29T03:01:25Z
+
+- **Registered 1 formulae**: `libuuid`
+- **De-registered 1 formulae**: `insect`
+- Updated 82 formulae: `alevin-fry` 0.21.0 → 0.21.1, `asc` 7.23.0 → 7.23.1, `asccli` 0.19.3 → 0.19.4, `aws-sdk-cpp` 1.11.957 → 1.11.958, `awscli` 2.44.8 → 2.44.9, `bump-my-version` 1.8.9 → 1.9.1, `canfigger` 0.3.2 → 0.3.3, `cargo-make` 0.37.24 → 0.38.0, `checkov` 3.4.17 → 3.4.18, `cliproxyapi` 8.1.39 → 8.1.40, `codeburn` 0.9.29 → 0.10.1, `coinutils` 2.11.13 → 2.11.14, `convox` 3.26.2 → 3.26.3, `copier` 9.19.2 → 9.19.3, `croaring` 5.8.2 → 5.8.3, `darkline-cli` 1.7.10 → 1.8.1, `datalad` 1.8.1 → 1.9.0, `dep-tree` 0.28.0 → 0.29.0, `depot` 2.103.55 → 2.103.56, `djlint` 1.54.19 → 1.54.20, `docker-gen` 0.18.0 → 0.18.1, `duckscript` 0.12.0 → 0.13.1, `evnx` 0.16.1 → 0.17.0, `fabric-ai` 1.4.682 → 1.4.686, `fastapi` 0.169.0 → 0.169.1 …
+- Updated 56 casks: `banktivity` 10.3.0,447 → 10.3.1,448, `bb` 0.52.0 → 0.52.1, `bettertouchtool` 6.1253,2026122204 → 6.1260,2026122801, `bettertouchtool@alpha` 6.1258,2026122603 → 6.1260,2026122801, `brave-browser@nightly` 1.104.26.0,204.26 → 1.104.30.0,204.30, `capybar` 0.11.2 → 0.12.0, `chatgpt` 26.1218.51550 → 26.1218.102019, `cloudroom` 225 → 226, `copilot-cli@prerelease` 1.0.130-12 → 1.0.130-13, `cra` 1.0.6 → 1.0.7, `darkline` 1.7.9 → 1.8.2, `dawn` 0.2.0.581 → 0.2.0.584, `dockspace` 1.0 → 1.1, `easymac-cleaner` 1.8 → 1.8.1, `freellmapi` 0.16.89 → 0.16.90, `gitbutler` 0.23.7,3413 → 0.23.8,3431, `glide-browser` 0.1.67a → 0.1.68a, `google-chrome@canary` 162.0.8244.0 → 162.0.8245.0, `grandtotal` 10.1.1.10 → 10.1.1.11, `grok-bot` 1.15.1 → 1.16.0, `grok-build` 2.0.25 → 2.0.30, `grok-build-app` 3.36.16,8e1f540a5e4b70ab51906d5d002d36fe642e5d47 → 3.36.17,5c09263f429eb7cf507fe340eafd085d06af34b3, `interviewman` 2.7.33 → 2.7.37, `julia-app` 1.13.5 → 1.13.6, `keyguard` 3.15.0,20261217 → 4.0.0,20261228 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-28T19:10:44Z
 
 - **Registered 1 formulae**: `nless`
