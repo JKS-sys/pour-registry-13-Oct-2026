@@ -2,6 +2,13 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-29T22:15:07Z
+
+- Updated 68 formulae: `acl2` 8.7_9 → 8.7_10, `ada` 2.3.1 → 2.3.2, `agda` 2.9.0_1 → 2.9.0_2, `ast-bro` 4.14.0 → 4.14.1, `beszel` 0.21.2 → 0.22.0, `beszel-agent` 0.21.2 → 0.22.0, `buildapp` 1.5.6_8 → 1.5.6_9, `calm-cli` 1.78.0 → 1.78.1, `ccusage` 20.1.6 → 20.1.7, `darkline-cli` 1.9.2 → 1.9.4, `ddns-go` 6.18.5 → 7.0.2, `deepline` 0.4.198 → 0.4.212, `diffle` 0.5.7 → 0.5.8, `djlint` 1.54.21 → 1.54.22, `doltlite` 0.51.20 → 0.51.21, `dstack` 0.22.13 → 0.22.14, `emeraldian` 0.10.4 → 0.10.6, `enchant` 2.8.22 → 2.8.23, `flowrs` 0.18.11 → 0.19.0, `fricas` 1.4.0_2 → 1.4.0_3, `frpc` 0.72.1 → 0.73.0, `frps` 0.72.1 → 0.73.0, `ghc` 9.14.1 → 9.14.2, `ghostunnel` 1.12.0 → 1.12.1, `git-graph` 0.9.1 → 0.10.0 …
+- Updated 129 casks: `airi` 0.17.1 → 0.17.2, `alma` 0.4.3159 → 0.4.3192, `amical` 1.14.2 → 1.15.0, `asana` 2.12.1 → 2.13.0, `atomic-chat` 3.0.0 → 3.0.1, `bettertouchtool` 6.1260,2026122801 → 6.1265,2026122904, `bettertouchtool@alpha` 6.1260,2026122801 → 6.1263,2026122902, `bitcoin-core` 32.1 → 32.2, `bitmuse` 1.6.22 → 1.6.23, `blave` 0.2.11 → 0.2.12, `bloopemail` 1.8.30 → 1.8.32, `brainfm` 0.0.339 → 0.0.346, `brave-browser@beta` 1.103.57.0,203.57 → 1.103.58.0,203.58, `brave-origin@beta` 1.103.57.0,203.57 → 1.103.58.0,203.58, `busycal` 2027.1.1,2026-12-29-07-39-20 → 2027.1.1,2026-12-29-19-17-52, `bytemail` 2.1.5 → 2.1.6, `capybar` 0.12.0 → 0.13.0, `cemu` 3.0.2 → 3.1, `chapar` 0.14.1 → 0.14.2, `chatcut` 0.12.29 → 0.12.31, `chatterfly` 1.0.19.13703,2026122823 → 1.0.20.13737,2026122922, `clearvpn` 3.5.2,202612.11.1422,1796999406 → 3.5.3,202612.23.1927,1798054768, `clickhouse` 26.12.10.4-stable → 26.12.11.7-stable, `cloudpouch` 2.1.1 → 2.2.0, `cloudroom` 226 → 227 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-29T12:42:41Z
 
 - **Registered 4 formulae**: `ada`, `ruby@4.0`, `stronghold`, `vtracer-cli`
