@@ -1,0 +1,517 @@
+{
+ "synced_at": "2026-12-30T22:13:26Z",
+ "casks": {
+  "added": [
+   "gigperformer"
+  ],
+  "removed": [],
+  "updated": [
+   {
+    "from": "2.2.0.9",
+    "name": "adlock",
+    "to": "2.2.2.1"
+   },
+   {
+    "from": "261223.1.0",
+    "name": "amie",
+    "to": "261230.3.0"
+   },
+   {
+    "from": "1.9.0",
+    "name": "annotate",
+    "to": "1.10.0"
+   },
+   {
+    "from": "0.21.3",
+    "name": "athas",
+    "to": "0.22.0"
+   },
+   {
+    "from": "3.0.3",
+    "name": "bettermacwidgets",
+    "to": "3.0.4"
+   },
+   {
+    "from": "1.8.32",
+    "name": "bloopemail",
+    "to": "1.8.34"
+   },
+   {
+    "from": "1.6.1",
+    "name": "capso",
+    "to": "1.7.0"
+   },
+   {
+    "from": "1.25.2",
+    "name": "chatbox",
+    "to": "1.25.3"
+   },
+   {
+    "from": "1.8.4",
+    "name": "clarify",
+    "to": "1.8.5"
+   },
+   {
+    "from": "8.0.1",
+    "name": "crest",
+    "to": "8.0.2"
+   },
+   {
+    "from": "0.14.75",
+    "name": "crest-browser",
+    "to": "0.14.129"
+   },
+   {
+    "from": "0.2.0.586",
+    "name": "dawn",
+    "to": "0.2.0.587"
+   },
+   {
+    "from": "2.9.11",
+    "name": "dayflow",
+    "to": "2.9.12"
+   },
+   {
+    "from": "2.1.1,2836",
+    "name": "deckset",
+    "to": "2.1.2,2846"
+   },
+   {
+    "from": "1.2.0",
+    "name": "deepchat",
+    "to": "1.2.1"
+   },
+   {
+    "from": "0.75.0",
+    "name": "diffcode",
+    "to": "0.78.0"
+   },
+   {
+    "from": "1.6.2252",
+    "name": "diversion",
+    "to": "1.6.2272"
+   },
+   {
+    "from": "5.0.16",
+    "name": "djstudio",
+    "to": "5.0.17"
+   },
+   {
+    "from": "5.5.0-beta.5",
+    "name": "djstudio@next",
+    "to": "5.5.0-beta.6"
+   },
+   {
+    "from": "2.42.14",
+    "name": "doubao",
+    "to": "2.43.6"
+   },
+   {
+    "from": "0.35.1",
+    "name": "drivecraft",
+    "to": "0.35.2"
+   },
+   {
+    "from": "17.0.5",
+    "name": "droppy",
+    "to": "17.0.6"
+   },
+   {
+    "from": "1.9.2",
+    "name": "egron",
+    "to": "1.9.3"
+   },
+   {
+    "from": "0.16.0",
+    "name": "fanbar",
+    "to": "0.17.0"
+   },
+   {
+    "from": "8.13.8,09bd9f1c",
+    "name": "feishu",
+    "to": "8.13.10,93c4f342"
+   },
+   {
+    "from": "164.0a1,2026-12-29-22-28-36",
+    "name": "firefox@nightly",
+    "to": "164.0a1,2026-12-30-09-46-27"
+   },
+   {
+    "from": "3.0.59",
+    "name": "font-sketchybar-app-font",
+    "to": "3.0.60"
+   },
+   {
+    "from": "0.15.893",
+    "name": "genoffice",
+    "to": "0.15.1296"
+   },
+   {
+    "from": "0.10.23",
+    "name": "githalo",
+    "to": "0.10.25"
+   },
+   {
+    "from": "26.11.1-0",
+    "name": "hoppscotch",
+    "to": "26.12.0-0"
+   },
+   {
+    "from": "26.11.1-0",
+    "name": "hoppscotch-selfhost",
+    "to": "26.12.0-0"
+   },
+   {
+    "from": "2080,04cfbc293",
+    "name": "hyperframes",
+    "to": "2084,7d4b2b086"
+   },
+   {
+    "from": "2026.52.1",
+    "name": "ladybird",
+    "to": "2026.53.0"
+   },
+   {
+    "from": "3.4.0",
+    "name": "localcan",
+    "to": "3.5.0"
+   },
+   {
+    "from": "4.0.7,707",
+    "name": "maccleaner-pro",
+    "to": "5.0,743"
+   },
+   {
+    "from": "1.2.4",
+    "name": "mace",
+    "to": "1.3.0"
+   },
+   {
+    "from": "6.64b21",
+    "name": "macloggerdx@beta",
+    "to": "6.64b22"
+   },
+   {
+    "from": "0.67.0",
+    "name": "maestri",
+    "to": "0.67.1"
+   },
+   {
+    "from": "0.1.8050",
+    "name": "magpie",
+    "to": "0.1.8075"
+   },
+   {
+    "from": "162.0.4495.0,ec0eba25-d104-4f78-b9e5-71128f2a02e0",
+    "name": "microsoft-edge@canary",
+    "to": "162.0.4496.0,0a7161cb-2aed-40d6-ae2f-c423444730ea"
+   },
+   {
+    "from": "3.1.0",
+    "name": "mycard",
+    "to": "3.1.1"
+   },
+   {
+    "from": "1.30",
+    "name": "nifty-file-lists",
+    "to": "1.31"
+   },
+   {
+    "from": "0.97.0",
+    "name": "openbot",
+    "to": "0.98.0"
+   },
+   {
+    "from": "5.4.0",
+    "name": "radial",
+    "to": "5.5.0"
+   },
+   {
+    "from": "0.1.3876",
+    "name": "reader",
+    "to": "0.1.3880"
+   },
+   {
+    "from": "2.6.0",
+    "name": "replaywebpage",
+    "to": "2.6.1"
+   },
+   {
+    "from": "1.9.13",
+    "name": "saega",
+    "to": "1.9.15"
+   },
+   {
+    "from": "1.1.1",
+    "name": "sanductor",
+    "to": "1.1.2"
+   },
+   {
+    "from": "0.49.1",
+    "name": "screendrop",
+    "to": "0.50.0"
+   },
+   {
+    "from": "2.5.6",
+    "name": "sdrmm-app",
+    "to": "2.5.7"
+   },
+   {
+    "from": "7.5.50",
+    "name": "sessionwatcher",
+    "to": "7.5.52"
+   },
+   {
+    "from": "625e",
+    "name": "sogouinput",
+    "to": "625f"
+   },
+   {
+    "from": "0.77.0",
+    "name": "solidcraft",
+    "to": "0.78.0"
+   },
+   {
+    "from": "0.1.19-nightly.20261230.7019",
+    "name": "t3-code@nightly",
+    "to": "0.1.19-nightly.20261230.7032"
+   },
+   {
+    "from": "0.93.0",
+    "name": "tablepro",
+    "to": "0.93.1"
+   },
+   {
+    "from": "1.0.4",
+    "name": "tamery",
+    "to": "1.0.5"
+   },
+   {
+    "from": "2.6.0,164",
+    "name": "taperlabs-shadow",
+    "to": "2.6.0,165"
+   },
+   {
+    "from": "4.1",
+    "name": "time-out",
+    "to": "4.2"
+   },
+   {
+    "from": "0.116.0",
+    "name": "token-monitor",
+    "to": "0.117.0"
+   },
+   {
+    "from": "4.0.10,2026-12-29,52db2735c7",
+    "name": "tuple",
+    "to": "4.0.11,2026-12-30,1b8c27819d"
+   },
+   {
+    "from": "2.8.1,1",
+    "name": "uniclipboard",
+    "to": "2.9.0,8"
+   },
+   {
+    "from": "0.1.943-beta",
+    "name": "unsloth",
+    "to": "0.1.944-beta"
+   },
+   {
+    "from": "1.8.411",
+    "name": "vibeproxy",
+    "to": "1.8.412"
+   },
+   {
+    "from": "1.7.7",
+    "name": "whichspace",
+    "to": "1.8.0"
+   }
+  ]
+ },
+ "formulae": {
+  "added": [],
+  "removed": [],
+  "updated": [
+   {
+    "from": "2.0.0",
+    "name": "airtable-mcp-server",
+    "to": "2.1.1"
+   },
+   {
+    "from": "1.5.29",
+    "name": "apko",
+    "to": "1.5.30"
+   },
+   {
+    "from": "4.1.0",
+    "name": "appium",
+    "to": "4.2.0"
+   },
+   {
+    "from": "2.1152.0",
+    "name": "aws-cdk",
+    "to": "2.1153.0"
+   },
+   {
+    "from": "26.3.5",
+    "name": "balena-cli",
+    "to": "26.3.6"
+   },
+   {
+    "from": "1.8.1",
+    "name": "basti",
+    "to": "1.8.2"
+   },
+   {
+    "from": "5.0.1",
+    "name": "calceph",
+    "to": "5.0.2"
+   },
+   {
+    "from": "0.38.0",
+    "name": "cargo-make",
+    "to": "0.38.1"
+   },
+   {
+    "from": "3.3.0_1",
+    "name": "classifier",
+    "to": "3.4.0"
+   },
+   {
+    "from": "6.52.1",
+    "name": "cloudquery",
+    "to": "6.52.2"
+   },
+   {
+    "from": "1.50.0",
+    "name": "cve-lite-cli",
+    "to": "1.51.1"
+   },
+   {
+    "from": "7.0.2",
+    "name": "ddns-go",
+    "to": "7.0.5"
+   },
+   {
+    "from": "0.26.3",
+    "name": "deja-vu",
+    "to": "0.27.0"
+   },
+   {
+    "from": "1.55.0",
+    "name": "djlint",
+    "to": "1.55.1"
+   },
+   {
+    "from": "1.11.0",
+    "name": "droast",
+    "to": "1.12.0"
+   },
+   {
+    "from": "1.4.3",
+    "name": "drydock",
+    "to": "1.4.4"
+   },
+   {
+    "from": "1.12.0",
+    "name": "dyff",
+    "to": "1.13.0"
+   },
+   {
+    "from": "0.170.2",
+    "name": "fastapi",
+    "to": "0.170.3"
+   },
+   {
+    "from": "0.20.0",
+    "name": "flowrs",
+    "to": "0.21.0"
+   },
+   {
+    "from": "2026.9.0_1",
+    "name": "gfold",
+    "to": "2026.12.1"
+   },
+   {
+    "from": "1.68.0",
+    "name": "go-air",
+    "to": "1.69.0"
+   },
+   {
+    "from": "1.60.0",
+    "name": "go-feature-flag-relay-proxy",
+    "to": "1.61.0"
+   },
+   {
+    "from": "0.4.2",
+    "name": "hwatch",
+    "to": "0.4.3"
+   },
+   {
+    "from": "0.5.0",
+    "name": "lazymake",
+    "to": "0.6.0"
+   },
+   {
+    "from": "0.1.65",
+    "name": "leapp-cli",
+    "to": "0.1.66"
+   },
+   {
+    "from": "0.11.23",
+    "name": "lume",
+    "to": "0.11.24"
+   },
+   {
+    "from": "0.20.0",
+    "name": "mcp-remote",
+    "to": "0.20.2"
+   },
+   {
+    "from": "7.59.0",
+    "name": "psalm",
+    "to": "7.59.1"
+   },
+   {
+    "from": "4.6.0",
+    "name": "purple",
+    "to": "4.6.1"
+   },
+   {
+    "from": "45.57.0",
+    "name": "renovate",
+    "to": "45.57.3"
+   },
+   {
+    "from": "1.19.0",
+    "name": "repomix",
+    "to": "1.20.0"
+   },
+   {
+    "from": "57.0.0",
+    "name": "rulesync",
+    "to": "58.0.0"
+   },
+   {
+    "from": "2.5.6",
+    "name": "sdrmm",
+    "to": "2.5.7"
+   },
+   {
+    "from": "1.16.0",
+    "name": "tidemail",
+    "to": "1.17.0"
+   },
+   {
+    "from": "0.13.3",
+    "name": "tuios",
+    "to": "0.14.0"
+   },
+   {
+    "from": "2.4.0",
+    "name": "yaws",
+    "to": "2.4.1"
+   }
+  ]
+ }
+}

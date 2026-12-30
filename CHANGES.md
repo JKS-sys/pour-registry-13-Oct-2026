@@ -2,6 +2,14 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-30T22:13:26Z
+
+- Updated 36 formulae: `airtable-mcp-server` 2.0.0 → 2.1.1, `apko` 1.5.29 → 1.5.30, `appium` 4.1.0 → 4.2.0, `aws-cdk` 2.1152.0 → 2.1153.0, `balena-cli` 26.3.5 → 26.3.6, `basti` 1.8.1 → 1.8.2, `calceph` 5.0.1 → 5.0.2, `cargo-make` 0.38.0 → 0.38.1, `classifier` 3.3.0_1 → 3.4.0, `cloudquery` 6.52.1 → 6.52.2, `cve-lite-cli` 1.50.0 → 1.51.1, `ddns-go` 7.0.2 → 7.0.5, `deja-vu` 0.26.3 → 0.27.0, `djlint` 1.55.0 → 1.55.1, `droast` 1.11.0 → 1.12.0, `drydock` 1.4.3 → 1.4.4, `dyff` 1.12.0 → 1.13.0, `fastapi` 0.170.2 → 0.170.3, `flowrs` 0.20.0 → 0.21.0, `gfold` 2026.9.0_1 → 2026.12.1, `go-air` 1.68.0 → 1.69.0, `go-feature-flag-relay-proxy` 1.60.0 → 1.61.0, `hwatch` 0.4.2 → 0.4.3, `lazymake` 0.5.0 → 0.6.0, `leapp-cli` 0.1.65 → 0.1.66 …
+- **Registered 1 casks**: `gigperformer`
+- Updated 64 casks: `adlock` 2.2.0.9 → 2.2.2.1, `amie` 261223.1.0 → 261230.3.0, `annotate` 1.9.0 → 1.10.0, `athas` 0.21.3 → 0.22.0, `bettermacwidgets` 3.0.3 → 3.0.4, `bloopemail` 1.8.32 → 1.8.34, `capso` 1.6.1 → 1.7.0, `chatbox` 1.25.2 → 1.25.3, `clarify` 1.8.4 → 1.8.5, `crest` 8.0.1 → 8.0.2, `crest-browser` 0.14.75 → 0.14.129, `dawn` 0.2.0.586 → 0.2.0.587, `dayflow` 2.9.11 → 2.9.12, `deckset` 2.1.1,2836 → 2.1.2,2846, `deepchat` 1.2.0 → 1.2.1, `diffcode` 0.75.0 → 0.78.0, `diversion` 1.6.2252 → 1.6.2272, `djstudio` 5.0.16 → 5.0.17, `djstudio@next` 5.5.0-beta.5 → 5.5.0-beta.6, `doubao` 2.42.14 → 2.43.6, `drivecraft` 0.35.1 → 0.35.2, `droppy` 17.0.5 → 17.0.6, `egron` 1.9.2 → 1.9.3, `fanbar` 0.16.0 → 0.17.0, `feishu` 8.13.8,09bd9f1c → 8.13.10,93c4f342 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-30T17:00:18Z
 
 - **Registered 3 formulae**: `libgit2@1.9`, `purple`, `sculta`
