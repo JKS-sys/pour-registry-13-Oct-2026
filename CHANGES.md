@@ -2,6 +2,14 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-30T17:00:18Z
+
+- **Registered 3 formulae**: `libgit2@1.9`, `purple`, `sculta`
+- Updated 124 formulae: `abricate` 2.1.0 → 2.2.0, `aliyun-cli` 3.7.6 → 3.7.7, `anycable-go` 1.6.23 → 1.6.24, `aoe` 1.30.0 → 1.31.0, `apko` 1.5.28 → 1.5.29, `appwrite` 29.0.1 → 29.0.2, `asc` 7.23.1 → 7.24.0, `atari800` 7.3.1 → 7.3.2, `atuin` 18.29.0 → 18.30.0, `atuin-server` 18.29.0 → 18.30.0, `auto-editor` 31.13.0 → 31.14.0, `b4` 0.16.0_2 → 0.16.0_3, `basis_universal` 2.50 → 3.0, `beads` 1.4.2 → 1.5.0, `cargo-c` 0.10.28 → 0.10.28_1, `cargo-clone` 1.2.4_1 → 1.2.4_2, `cargo-outdated` 0.20.0 → 0.20.0_1, `cargo-release` 1.1.7 → 1.1.7_1, `cargo-udeps` 0.1.61_1 → 0.1.61_2, `cargo-update` 22.1.8 → 22.1.8_1, `cdk8s` 2.207.105 → 2.207.106, `cliproxyapi` 8.1.40 → 8.1.41, `cocogitto` 7.0.0 → 7.0.0_1, `code2prompt` 4.4.0 → 5.0.0, `context7-mcp` 4.9.20 → 4.9.21 …
+- Updated 101 casks: `adguard@nightly` 2.21.0.2654 → 2.21.0.2657, `agentiloop-agent` 1.1.113.313 → 1.1.115.315, `airbuild` 1.8.8.2 → 1.8.9.22, `anicraft` 0.3.0 → 0.4.0, `antigravity-cli` 1.6.5,6320729260687360 → 1.6.6,5246849309868032, `bettertouchtool` 6.1265,2026122904 → 6.1267,2026122906, `bibigpt` 4.903.0 → 4.905.0, `busycal` 2027.1.1,2026-12-29-19-17-52 → 2027.1.1,2026-12-30-09-31-41, `bytemail` 2.1.6 → 2.1.7, `clickhouse` 26.12.11.7-stable → 26.12.12.6-stable, `cloudroom` 227 → 228, `copilot-cli@prerelease` 1.0.130-16 → 1.0.130-18, `crest-browser` 0.14.0 → 0.14.75, `crosspaste` 3.0.0.3190 → 3.0.1.3231, `crypt` 0.3.3,86b9d3e39be240a48ef0c6cb39acc1c0d73c8b5ff537a5a952b4f146d885fe35 → 0.3.4,8306e9fff1e19c9fa26f03e0716426a776cf35975bcce5b9ee50fb48eb1f90ef, `cuadriver` 0.88.0 → 0.89.0, `darkline` 1.9.9 → 1.9.13, `dda` 0.41.0 → 0.42.0, `devknife` 1.20.0 → 1.21.0, `diversion` 1.6.2225 → 1.6.2252, `doubaoime` 1.2.2,1020202,20261229_171925_a86960e4 → 1.2.2,1020203,20261230_133338_9225bf3a, `drivecraft` 0.34.1 → 0.35.1, `element@nightly` 2026122901 → 2026123001, `emdash` 1.2.32 → 1.2.34, `firefox@nightly` 164.0a1,2026-12-29-09-43-15 → 164.0a1,2026-12-29-22-28-36 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-30T06:42:41Z
 
 - **Registered 1 formulae**: `libblkid`
