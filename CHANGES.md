@@ -2,6 +2,15 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-30T06:42:41Z
+
+- **Registered 1 formulae**: `libblkid`
+- Updated 81 formulae: `adrs` 0.15.0 → 0.15.1, `apko` 1.5.26 → 1.5.28, `aws-sdk-cpp` 1.11.958 → 1.11.959, `awscli` 2.44.9 → 2.44.10, `backgroundremover` 0.4.5_4 → 0.4.5_5, `bazel-diff` 87.0.0 → 88.0.0, `cargo-nextest` 0.9.154 → 0.9.155, `chainloop-cli` 1.143.0 → 1.144.1, `checkov` 3.4.18 → 3.4.20, `chezmoi` 2.75.0 → 2.75.1, `cx` 0.1.42 → 0.1.43, `darkline-cli` 1.9.4 → 1.9.9, `dblab` 0.55.3 → 0.56.0, `djlint` 1.54.22 → 1.55.0, `doxygen` 1.18.0 → 1.19.0, `droast` 1.10.0 → 1.11.0, `eigenpy` 4.0.0 → 4.0.0_1, `envv` 1.7 → 1.8, `enzyme` 0.0.323 → 0.0.324, `esbmc` 9.0.1 → 9.0.2, `fastapi` 0.169.1 → 0.170.1, `fastlane` 2.243.0_1 → 2.243.1, `fastmcp` 4.2.11 → 4.2.12, `ffc.h` 26.09.01 → 26.12.01, `flow` 0.353.0 → 0.354.0 …
+- **Registered 6 casks**: `elevenai`, `elyx`, `kurlo`, `myxterm`, `spaceeye`, `stremio-native`
+- Updated 49 casks: `amp-app` 1.0,1890 → 1.0,1900, `blitz-gg` 3.0.41 → 3.0.42, `busycontacts` 2026.4.6 → 2027.1.1, `claude` 20.3155.1,36341367c8cb1f07dc05a61b28902830e86018f4 → 20.10192.1,b81958af7ad0348194b33c2aca8125a96c00cdf9, `copilot-cli@prerelease` 1.0.130-15 → 1.0.130-16, `cra` 1.0.7 → 1.0.8, `cursor-cli` 2026.12.23-045d656 → 2026.12.29-c9d2c23, `darkline` 1.9.1 → 1.9.9, `dawn` 0.2.0.585 → 0.2.0.586, `db-browser-for-sqlcipher@nightly` 20261229 → 20261230, `db-browser-for-sqlite@nightly` 20261229 → 20261230, `dolphin@dev` 2612-106,cf,de → 2612-108,25,ea, `doxygen-app` 1.18.0 → 1.19.0, `eigent` 1.0.12 → 1.0.14, `electron-cash` 4.4.6 → 4.4.7, `executor` 1.6.11 → 1.6.13, `fluxer` 2026.1228.220037 → 2026.1229.191201, `ghostex` 15.0.0 → 15.0.2, `goodsync` 12.12.1 → 12.12.2, `google-chrome@canary` 162.0.8246.0 → 162.0.8247.0, `gram` 3.8.1 → 3.8.2, `harper-desktop` 3.4.0 → 3.5.0, `kiro` 1.7.76 → 1.7.115, `localsr` 0.8.1-beta → 0.8.2-beta, `maestri` 0.66.10 → 0.67.0 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-29T22:15:07Z
 
 - Updated 68 formulae: `acl2` 8.7_9 → 8.7_10, `ada` 2.3.1 → 2.3.2, `agda` 2.9.0_1 → 2.9.0_2, `ast-bro` 4.14.0 → 4.14.1, `beszel` 0.21.2 → 0.22.0, `beszel-agent` 0.21.2 → 0.22.0, `buildapp` 1.5.6_8 → 1.5.6_9, `calm-cli` 1.78.0 → 1.78.1, `ccusage` 20.1.6 → 20.1.7, `darkline-cli` 1.9.2 → 1.9.4, `ddns-go` 6.18.5 → 7.0.2, `deepline` 0.4.198 → 0.4.212, `diffle` 0.5.7 → 0.5.8, `djlint` 1.54.21 → 1.54.22, `doltlite` 0.51.20 → 0.51.21, `dstack` 0.22.13 → 0.22.14, `emeraldian` 0.10.4 → 0.10.6, `enchant` 2.8.22 → 2.8.23, `flowrs` 0.18.11 → 0.19.0, `fricas` 1.4.0_2 → 1.4.0_3, `frpc` 0.72.1 → 0.73.0, `frps` 0.72.1 → 0.73.0, `ghc` 9.14.1 → 9.14.2, `ghostunnel` 1.12.0 → 1.12.1, `git-graph` 0.9.1 → 0.10.0 …
