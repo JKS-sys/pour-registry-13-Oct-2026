@@ -2,6 +2,13 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-31T06:39:39Z
+
+- Updated 73 formulae: `abi3audit` 0.0.26_5 → 0.0.27, `abricate` 2.2.0 → 2.12.0, `ada` 2.3.2 → 2.3.3, `any2fasta` 1.0.0 → 1.0.7, `anyzig` 2026.11.12 → 2026.12.29, `apko` 1.5.30 → 1.5.31, `awscli` 2.44.10 → 2.44.11, `balena-cli` 26.3.6 → 26.3.7, `beads` 1.5.0 → 1.5.1, `bkcrack` 1.8.2 → 1.8.3, `cargo-make` 0.38.1 → 0.38.2, `charls` 2.4.6 → 2.4.7, `classifier` 3.4.0 → 3.4.3, `claude-code-templates` 1.35.0 → 1.35.2, `codec2` 1.3.0 → 2.0.0, `cookcli` 0.44.0 → 0.45.0, `dagger` 1.0.0 → 1.0.1, `deark` 1.7.3 → 1.7.4, `djlint` 1.55.1 → 1.55.2, `dogwood` 1.2.1 → 1.3.0, `envv` 1.8 → 1.9, `fallow` 4.1.0 → 4.2.0, `fastapi` 0.170.3 → 0.170.4, `fern-api` 5.258.0 → 5.258.1, `flex` 2.7.27 → 2.7.28 …
+- Updated 80 casks: `altserver` 1.8.7 → 1.8.8, `antigravity-cli` 1.6.6,5246849309868032 → 1.6.7,6098544143237120, `atomic-chat` 3.0.1 → 3.0.2, `atomic-wallet` 2.106.13 → 2.107.11, `bibigpt` 4.905.0 → 4.906.0, `blave` 0.2.12 → 0.2.13, `bramble` 0.30.0 → 0.31.0, `calyx` 0.54.0 → 0.55.0, `capso` 1.7.0 → 1.7.1, `cc-switch` 4.0.65 → 4.0.66, `cloudroom` 228 → 229, `copilot-cli@prerelease` 1.0.130-18 → 1.0.130-20, `crest-browser` 0.14.129 → 0.14.138, `darkline` 1.9.13 → 1.9.14, `dawn` 0.2.0.587 → 0.2.0.588, `db-browser-for-sqlcipher@nightly` 20261230 → 20261231, `db-browser-for-sqlite@nightly` 20261230 → 20261231, `dolphin@dev` 2612-108,25,ea → 2612-114,50,48, `emdash` 1.2.34 → 1.2.35, `enclave` 2026.12.20 → 2026.12.30, `equibop` 3.3.8 → 3.3.9, `firefox@nightly` 164.0a1,2026-12-30-09-46-27 → 164.0a1,2026-12-30-20-41-14, `fluxer` 2026.1229.191201 → 2026.1230.214704, `font-maple-mono-nf` 7.9 → 8.0, `font-maple-mono-nf-cn` 7.9 → 8.0 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-30T22:13:26Z
 
 - Updated 36 formulae: `airtable-mcp-server` 2.0.0 → 2.1.1, `apko` 1.5.29 → 1.5.30, `appium` 4.1.0 → 4.2.0, `aws-cdk` 2.1152.0 → 2.1153.0, `balena-cli` 26.3.5 → 26.3.6, `basti` 1.8.1 → 1.8.2, `calceph` 5.0.1 → 5.0.2, `cargo-make` 0.38.0 → 0.38.1, `classifier` 3.3.0_1 → 3.4.0, `cloudquery` 6.52.1 → 6.52.2, `cve-lite-cli` 1.50.0 → 1.51.1, `ddns-go` 7.0.2 → 7.0.5, `deja-vu` 0.26.3 → 0.27.0, `djlint` 1.55.0 → 1.55.1, `droast` 1.11.0 → 1.12.0, `drydock` 1.4.3 → 1.4.4, `dyff` 1.12.0 → 1.13.0, `fastapi` 0.170.2 → 0.170.3, `flowrs` 0.20.0 → 0.21.0, `gfold` 2026.9.0_1 → 2026.12.1, `go-air` 1.68.0 → 1.69.0, `go-feature-flag-relay-proxy` 1.60.0 → 1.61.0, `hwatch` 0.4.2 → 0.4.3, `lazymake` 0.5.0 → 0.6.0, `leapp-cli` 0.1.65 → 0.1.66 …
