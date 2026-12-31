@@ -2,6 +2,13 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2026-12-31T16:29:08Z
+
+- Updated 65 formulae: `abricate` 2.12.0 → 2.13.0, `ada` 2.3.3 → 2.3.4, `aliyun-cli` 3.7.7 → 3.7.8, `any2fasta` 1.0.7 → 1.0.21, `aoe` 1.31.0 → 1.32.0, `arcane-cli` 3.5.1 → 3.6.0, `atari800` 7.3.2 → 7.3.3, `atuin` 18.30.0 → 18.30.1, `atuin-server` 18.30.0 → 18.30.1, `aws-sdk-cpp` 1.11.959 → 1.11.960, `cargo-make` 0.38.2 → 0.38.3, `cdk8s` 2.207.106 → 2.207.107, `cliproxyapi` 8.1.41 → 8.1.42, `clojure` 1.12.8.1691 → 1.12.8.1698, `commitizen` 4.21.2 → 4.21.3, `darkline-cli` 1.9.11 → 1.9.16, `dockly` 3.24.7 → 3.24.10, `duckscript` 0.13.1 → 0.14.0, `dyff` 1.13.0 → 1.13.1, `esphome` 2026.12.2 → 2026.12.3, `fastapi` 0.170.4 → 0.170.5, `fastfetch` 2.73.1 → 2.74.0, `flexget` 3.23.0 → 3.24.0, `fnox` 1.58.0 → 1.59.0, `gascity` 1.6.0 → 1.6.1 …
+- Updated 88 casks: `alma` 0.4.3192 → 0.4.3220, `amp-app` 1.0,1900 → 1.0,1920, `autoclip` 1.8.4 → 1.8.5, `bloopemail` 1.8.34 → 1.8.36, `captains-deck` 1.5.15.1 → 1.5.16, `capy` 0.14.1 → 0.14.2, `clamshell` 2.3.1,258 → 2.3.2,260, `claudebar` 0.5.43 → 0.5.44, `clickhouse` 26.12.12.6-stable → 26.12.13.5-stable, `cloudroom` 229 → 230, `cuadriver` 0.89.0 → 0.91.0, `darkline` 1.9.14 → 1.9.15, `deltachat` 2.69.1 → 2.73.1, `devilutionx` 1.5.5 → 1.5.6, `diffcode` 0.78.0 → 0.79.0, `diri` 2.0.22 → 2.0.23, `diversion` 1.6.2272 → 1.6.2289, `djstudio@next` 5.5.0-beta.6 → 5.5.0-beta.7, `doubao-cli` 2.42.1 → 2.43.1, `droid` 1.42.0 → 1.44.1, `egron` 1.9.3 → 1.9.4, `eigent` 1.0.14 → 1.0.15, `element@nightly` 2026123001 → 2026123101, `elyx` 1.0.3,d94a5338-2b18-4a8e-ad75-e986204b0d57 → 1.0.4,e02f665d-b6c4-43e1-ba2c-919fa6d80ddc, `firefox@nightly` 164.0a1,2026-12-30-20-41-14 → 164.0a1,2026-12-31-09-44-19 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-31T06:39:39Z
 
 - Updated 73 formulae: `abi3audit` 0.0.26_5 → 0.0.27, `abricate` 2.2.0 → 2.12.0, `ada` 2.3.2 → 2.3.3, `any2fasta` 1.0.0 → 1.0.7, `anyzig` 2026.11.12 → 2026.12.29, `apko` 1.5.30 → 1.5.31, `awscli` 2.44.10 → 2.44.11, `balena-cli` 26.3.6 → 26.3.7, `beads` 1.5.0 → 1.5.1, `bkcrack` 1.8.2 → 1.8.3, `cargo-make` 0.38.1 → 0.38.2, `charls` 2.4.6 → 2.4.7, `classifier` 3.4.0 → 3.4.3, `claude-code-templates` 1.35.0 → 1.35.2, `codec2` 1.3.0 → 2.0.0, `cookcli` 0.44.0 → 0.45.0, `dagger` 1.0.0 → 1.0.1, `deark` 1.7.3 → 1.7.4, `djlint` 1.55.1 → 1.55.2, `dogwood` 1.2.1 → 1.3.0, `envv` 1.8 → 1.9, `fallow` 4.1.0 → 4.2.0, `fastapi` 0.170.3 → 0.170.4, `fern-api` 5.258.0 → 5.258.1, `flex` 2.7.27 → 2.7.28 …
