@@ -2,6 +2,13 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2027-01-01T01:26:17Z
+
+- Updated 87 formulae: `airtable-mcp-server` 2.1.1 → 2.1.2, `apko` 1.5.31 → 1.5.32, `apktool` 3.0.3 → 3.1.0, `asc` 7.24.0 → 7.26.0, `ast-bro` 4.14.1 → 4.14.3, `biosig` 4.0.6 → 4.0.7, `bkmr` 8.14.0 → 8.14.1, `bqlog` 2.8.5 → 2.8.6, `broot` 1.63.0 → 1.64.0, `calm-cli` 1.78.1 → 1.78.2, `cargo-c` 0.10.28_1 → 0.10.29, `cargo-make` 0.38.3 → 0.39.0, `ccusage` 20.1.7 → 20.1.8, `cloudflare-speed-cli` 1.1.0 → 1.1.1, `concord` 2.8.2 → 2.8.3, `d2` 0.12.1 → 0.12.2, `dalfox` 3.4.0 → 3.4.1, `ddns-go` 7.0.5 → 7.0.8, `deepline` 0.4.226 → 0.4.242, `deja-vu` 0.27.0 → 0.27.1, `djlint` 1.55.2 → 1.55.3, `dnsglobe` 0.5.1 → 0.6.0, `dockly` 3.24.10 → 3.24.12, `dune` 3.25.0 → 3.26.0, `efl` 1.29.0 → 1.29.1 …
+- Updated 73 casks: `amiberry` 8.6.1 → 8.6.2, `atomcode` 5.3.1 → 5.3.2, `backdrop` 3.1,9901 → 3.2,9902, `betterdisplay` 5.4.2 → 5.4.3, `bloom` 1.6.3 → 1.6.4, `bloopemail` 1.8.36 → 1.8.37, `capso` 1.7.1 → 1.7.3, `casement-home` 1.0.14,2284 → 1.1.0,2394, `cc-switch` 4.0.66 → 4.0.67, `claude` 20.10192.1,b81958af7ad0348194b33c2aca8125a96c00cdf9 → 20.12914.0,c0a659259ee1fa5e00247be63d1a97ab0588ab31, `copilot-cli@prerelease` 1.0.130-20 → 1.0.130-21, `craft-anything` 0.7.0 → 0.8.0, `crypt` 0.3.4,8306e9fff1e19c9fa26f03e0716426a776cf35975bcce5b9ee50fb48eb1f90ef → 0.3.6,21ad2a0e7821f6a79bbe83335cd351762d8ab1177825eb5d0ce6cd9283b99b58, `cuadriver` 0.91.0 → 0.91.1, `darkline` 1.9.15 → 1.9.18, `drivecraft` 0.35.2 → 0.36.0, `factory` 1.42.0 → 1.44.1, `fmail3` 3.1.3 → 3.1.4, `font-sketchybar-app-font` 3.0.60 → 3.0.61, `foobar2000` 2.26.5 → 2.26.6, `githalo` 0.10.25 → 0.10.26, `google-chrome@canary` 162.0.8250.0 → 162.0.8251.0, `hackolade` 9.1.1 → 9.1.2, `hark` 0.1.31 → 0.1.32, `heptabase` 1.120.3 → 1.120.4 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2026-12-31T16:29:08Z
 
 - Updated 65 formulae: `abricate` 2.12.0 → 2.13.0, `ada` 2.3.3 → 2.3.4, `aliyun-cli` 3.7.7 → 3.7.8, `any2fasta` 1.0.7 → 1.0.21, `aoe` 1.31.0 → 1.32.0, `arcane-cli` 3.5.1 → 3.6.0, `atari800` 7.3.2 → 7.3.3, `atuin` 18.30.0 → 18.30.1, `atuin-server` 18.30.0 → 18.30.1, `aws-sdk-cpp` 1.11.959 → 1.11.960, `cargo-make` 0.38.2 → 0.38.3, `cdk8s` 2.207.106 → 2.207.107, `cliproxyapi` 8.1.41 → 8.1.42, `clojure` 1.12.8.1691 → 1.12.8.1698, `commitizen` 4.21.2 → 4.21.3, `darkline-cli` 1.9.11 → 1.9.16, `dockly` 3.24.7 → 3.24.10, `duckscript` 0.13.1 → 0.14.0, `dyff` 1.13.0 → 1.13.1, `esphome` 2026.12.2 → 2026.12.3, `fastapi` 0.170.4 → 0.170.5, `fastfetch` 2.73.1 → 2.74.0, `flexget` 3.23.0 → 3.24.0, `fnox` 1.58.0 → 1.59.0, `gascity` 1.6.0 → 1.6.1 …
