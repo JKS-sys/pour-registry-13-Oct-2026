@@ -2,6 +2,16 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2027-01-01T12:54:31Z
+
+- **De-registered 2 formulae**: `serverless`, `vlmcsd`
+- Updated 145 formulae: `ada` 2.3.4 → 2.3.5, `aicommit2` 2.17.3 → 2.17.4, `apko` 1.5.32 → 1.6.0, `apngasm` 3.1.10_22 → 3.1.10_23, `apprise` 2.4.0 → 2.5.0, `archi-steam-farm` 7.0.0.12 → 7.0.1.10, `asc` 7.26.0 → 7.27.0, `audiowaveform` 1.11.1_1 → 1.11.1_2, `augustus` 3.6.0 → 3.6.0_1, `aws-nuke` 3.69.1 → 3.70.0, `bastet` 0.43.2_14 → 0.43.2_15, `blint` 4.2.2 → 4.2.3, `boost` 1.92.0_1 → 1.93.0, `boost-bcp` 1.92.0 → 1.93.0, `boost-build` 1.92.0 → 1.93.0, `boost-mpi` 1.92.0 → 1.93.0, `boost-python3` 1.92.0_1 → 1.93.0, `c10t` 1.7_14 → 1.7_15, `cbc` 2.10.13 → 2.10.14, `ccmux` 1.4.8 → 1.5.1, `cdk8s` 2.207.107 → 2.207.108, `cgl` 0.60.10 → 0.60.11, `clang-include-graph` 0.2.0_3 → 0.2.0_4, `coal` 3.0.4_3 → 3.0.4_4, `colmap` 4.2.1_5 → 4.2.1_6 …
+- **Registered 3 casks**: `quiver`, `recognizeme`, `tart`
+- **De-registered 1 casks**: `unite-phone`
+- Updated 77 casks: `alma` 0.4.3220 → 0.4.3250, `alt-tab` 11.12.0 → 11.13.0, `amp-app` 1.0,1920 → 1.0,1930, `android-studio-preview@beta` 2026.3.1.7,stingray1-rc1 → 2026.3.1.8,stingray1-rc2, `android-studio-preview@canary` 2026.3.2.2,stingray2-canary2 → 2026.3.2.3,stingray2-canary3, `bibigpt` 4.906.0 → 4.911.0, `bloom` 1.6.4 → 1.6.5, `bloopemail` 1.8.37 → 1.8.38, `brave-browser@nightly` 1.104.30.0,204.30 → 1.104.45.0,204.45, `brave-origin@nightly` 1.104.32.0,204.32 → 1.104.45.0,204.45, `caido` 0.60.1 → 0.61.0, `calibre` 9.21.0 → 9.22.0, `claude-duet` 1.261226,51979285618 → 1.261231,53034046736, `clickhouse` 26.12.13.5-stable → 26.12.14.7-stable, `cloudroom` 230 → 231, `copilot-cli@prerelease` 1.0.130-21 → 1.0.130-23, `crypt` 0.3.6,21ad2a0e7821f6a79bbe83335cd351762d8ab1177825eb5d0ce6cd9283b99b58 → 0.3.8,aeb4d738c2eeee4a70499107cea29036abe9d55e27638d0b8bd596006a69402b, `dawn` 0.2.0.588 → 0.2.0.592, `db-browser-for-sqlcipher@nightly` 20261231 → 20270101, `db-browser-for-sqlite@nightly` 20261231 → 20270101, `diffcode` 0.79.0 → 0.81.0, `diversion` 1.6.2289 → 1.6.2315, `element@nightly` 2026123101 → 2027010101, `firefox@nightly` 164.0a1,2026-12-31-09-44-19 → 164.0a1,2026-12-31-21-37-11, `font-maple-mono` 8.0 → 8.1 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2027-01-01T01:26:17Z
 
 - Updated 87 formulae: `airtable-mcp-server` 2.1.1 → 2.1.2, `apko` 1.5.31 → 1.5.32, `apktool` 3.0.3 → 3.1.0, `asc` 7.24.0 → 7.26.0, `ast-bro` 4.14.1 → 4.14.3, `biosig` 4.0.6 → 4.0.7, `bkmr` 8.14.0 → 8.14.1, `bqlog` 2.8.5 → 2.8.6, `broot` 1.63.0 → 1.64.0, `calm-cli` 1.78.1 → 1.78.2, `cargo-c` 0.10.28_1 → 0.10.29, `cargo-make` 0.38.3 → 0.39.0, `ccusage` 20.1.7 → 20.1.8, `cloudflare-speed-cli` 1.1.0 → 1.1.1, `concord` 2.8.2 → 2.8.3, `d2` 0.12.1 → 0.12.2, `dalfox` 3.4.0 → 3.4.1, `ddns-go` 7.0.5 → 7.0.8, `deepline` 0.4.226 → 0.4.242, `deja-vu` 0.27.0 → 0.27.1, `djlint` 1.55.2 → 1.55.3, `dnsglobe` 0.5.1 → 0.6.0, `dockly` 3.24.10 → 3.24.12, `dune` 3.25.0 → 3.26.0, `efl` 1.29.0 → 1.29.1 …
