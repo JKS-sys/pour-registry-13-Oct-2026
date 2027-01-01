@@ -1,0 +1,475 @@
+{
+ "synced_at": "2027-01-01T22:18:23Z",
+ "casks": {
+  "added": [],
+  "removed": [],
+  "updated": [
+   {
+    "from": "1.5.16",
+    "name": "captains-deck",
+    "to": "1.5.17"
+   },
+   {
+    "from": "2.1.3",
+    "name": "cate",
+    "to": "2.2.0"
+   },
+   {
+    "from": "4.5.0,522",
+    "name": "coconutbattery",
+    "to": "4.5.1,531"
+   },
+   {
+    "from": "0.2.0.592",
+    "name": "dawn",
+    "to": "0.2.0.594"
+   },
+   {
+    "from": "0.81.0",
+    "name": "diffcode",
+    "to": "0.82.0"
+   },
+   {
+    "from": "3.10.0",
+    "name": "displaybuddy",
+    "to": "3.11.0"
+   },
+   {
+    "from": "164.0a1,2026-12-31-21-37-11",
+    "name": "firefox@nightly",
+    "to": "164.0a1,2027-01-01-09-50-48"
+   },
+   {
+    "from": "10.1.1.14",
+    "name": "grandtotal",
+    "to": "10.1.2"
+   },
+   {
+    "from": "0.8.3-beta",
+    "name": "localsr",
+    "to": "0.8.4-beta"
+   },
+   {
+    "from": "2.6",
+    "name": "macusb",
+    "to": "2.7"
+   },
+   {
+    "from": "0.5.23",
+    "name": "motty",
+    "to": "0.5.24"
+   },
+   {
+    "from": "0.98.1",
+    "name": "openbot",
+    "to": "0.99.0"
+   },
+   {
+    "from": "4.3.0,4.3.0_Macos",
+    "name": "proxybridge",
+    "to": "4.4.0,4.4.0_Macos"
+   },
+   {
+    "from": "7.5.53",
+    "name": "sessionwatcher",
+    "to": "7.5.54"
+   },
+   {
+    "from": "1.261.0,446",
+    "name": "sozoro",
+    "to": "1.261.1,447"
+   },
+   {
+    "from": "0.1.19-nightly.20270101.7111",
+    "name": "t3-code@nightly",
+    "to": "0.1.19-nightly.20270101.7124"
+   },
+   {
+    "from": "0.39.1-2,20261231-5e7d6c3",
+    "name": "tabularis@nightly",
+    "to": "0.39.1-3,20270101-33e2e0c"
+   },
+   {
+    "from": "164.0a1,2026-12-31-10-45-06",
+    "name": "thunderbird@daily",
+    "to": "164.0a1,2027-01-01-06-49-57"
+   },
+   {
+    "from": "0.3.12",
+    "name": "velaterm",
+    "to": "0.3.13"
+   },
+   {
+    "from": "1.8.414",
+    "name": "vibeproxy",
+    "to": "1.8.415"
+   },
+   {
+    "from": "4.3.2612241227",
+    "name": "workflowy",
+    "to": "4.3.2612291407"
+   }
+  ]
+ },
+ "formulae": {
+  "added": [],
+  "removed": [],
+  "updated": [
+   {
+    "from": "2.6",
+    "name": "advancecomp",
+    "to": "3.0"
+   },
+   {
+    "from": "7.19.7",
+    "name": "aws-vault",
+    "to": "7.19.8"
+   },
+   {
+    "from": "3.21.0",
+    "name": "barman",
+    "to": "3.21.1"
+   },
+   {
+    "from": "4.2.3",
+    "name": "blint",
+    "to": "4.2.4"
+   },
+   {
+    "from": "5.1_9",
+    "name": "buku",
+    "to": "5.2"
+   },
+   {
+    "from": "0.9.1",
+    "name": "castxml",
+    "to": "0.9.2"
+   },
+   {
+    "from": "8.1.42",
+    "name": "cliproxyapi",
+    "to": "8.2.0"
+   },
+   {
+    "from": "1.17.11",
+    "name": "clp",
+    "to": "1.17.12"
+   },
+   {
+    "from": "3.4",
+    "name": "confuse",
+    "to": "3.5"
+   },
+   {
+    "from": "4.9.21",
+    "name": "context7-mcp",
+    "to": "4.9.22"
+   },
+   {
+    "from": "0.25.1",
+    "name": "crit",
+    "to": "0.26.0"
+   },
+   {
+    "from": "5.8.3",
+    "name": "croaring",
+    "to": "5.8.4"
+   },
+   {
+    "from": "0.13.9",
+    "name": "ctx7",
+    "to": "0.13.10"
+   },
+   {
+    "from": "1.8.2",
+    "name": "curlie",
+    "to": "1.9.0"
+   },
+   {
+    "from": "3.29.1",
+    "name": "cycode",
+    "to": "3.30.0"
+   },
+   {
+    "from": "2.32.1",
+    "name": "dagu",
+    "to": "2.32.2"
+   },
+   {
+    "from": "2.8.6",
+    "name": "dar",
+    "to": "2.8.7"
+   },
+   {
+    "from": "1.9.16",
+    "name": "darkline-cli",
+    "to": "1.10.7"
+   },
+   {
+    "from": "7.0.9",
+    "name": "ddns-go",
+    "to": "7.0.10"
+   },
+   {
+    "from": "1.73",
+    "name": "decker",
+    "to": "1.74"
+   },
+   {
+    "from": "2.103.56",
+    "name": "depot",
+    "to": "2.103.57"
+   },
+   {
+    "from": "1.8.0",
+    "name": "dispenso",
+    "to": "2.0.0"
+   },
+   {
+    "from": "2026.12.01",
+    "name": "dosbox-x",
+    "to": "2027.01.01"
+   },
+   {
+    "from": "1.13.1",
+    "name": "dyff",
+    "to": "1.14.0"
+   },
+   {
+    "from": "0.17.0",
+    "name": "evnx",
+    "to": "0.17.1"
+   },
+   {
+    "from": "1.1.0",
+    "name": "ezstream",
+    "to": "1.1.1"
+   },
+   {
+    "from": "0.170.8",
+    "name": "fastapi",
+    "to": "0.170.9"
+   },
+   {
+    "from": "26.12",
+    "name": "faudio",
+    "to": "27.01"
+   },
+   {
+    "from": "2.7.29",
+    "name": "flex",
+    "to": "2.7.31"
+   },
+   {
+    "from": "0.13.0",
+    "name": "git-pkgs-proxy",
+    "to": "0.13.1"
+   },
+   {
+    "from": "2.1.9",
+    "name": "goshs",
+    "to": "2.2.0"
+   },
+   {
+    "from": "0.41.2",
+    "name": "gptme",
+    "to": "0.41.3"
+   },
+   {
+    "from": "2026.01.11",
+    "name": "hyx",
+    "to": "2027.01.01"
+   },
+   {
+    "from": "1.12.1",
+    "name": "jcode",
+    "to": "1.12.2"
+   },
+   {
+    "from": "1.21.0",
+    "name": "jiratui",
+    "to": "1.21.1"
+   },
+   {
+    "from": "0.1.128",
+    "name": "labctl",
+    "to": "0.1.129"
+   },
+   {
+    "from": "4.0.2",
+    "name": "lan-orangutan",
+    "to": "4.1.0"
+   },
+   {
+    "from": "3.4.0",
+    "name": "litra",
+    "to": "3.4.1"
+   },
+   {
+    "from": "0.5.0",
+    "name": "mado",
+    "to": "0.5.1"
+   },
+   {
+    "from": "0.6.7",
+    "name": "maigret",
+    "to": "0.6.8"
+   },
+   {
+    "from": "0.7.0",
+    "name": "mcat",
+    "to": "0.8.0"
+   },
+   {
+    "from": "0.21.1",
+    "name": "mcp-remote",
+    "to": "0.21.2"
+   },
+   {
+    "from": "2.2.54",
+    "name": "mmark",
+    "to": "2.2.55"
+   },
+   {
+    "from": "1.1.3",
+    "name": "noodle",
+    "to": "1.2.0"
+   },
+   {
+    "from": "3.11.1",
+    "name": "nuclei",
+    "to": "3.12.0"
+   },
+   {
+    "from": "33.7.0",
+    "name": "oh-my-posh",
+    "to": "33.7.1"
+   },
+   {
+    "from": "2026.12.24",
+    "name": "openclaw-cli",
+    "to": "2026.12.25"
+   },
+   {
+    "from": "3.2.3.0",
+    "name": "openimageio",
+    "to": "3.2.4.0"
+   },
+   {
+    "from": "3.2.58",
+    "name": "orientdb",
+    "to": "3.2.59"
+   },
+   {
+    "from": "1.5.0",
+    "name": "ovsx",
+    "to": "1.5.1"
+   },
+   {
+    "from": "1.13.0",
+    "name": "packslip",
+    "to": "1.13.1"
+   },
+   {
+    "from": "0.9.6",
+    "name": "papeer",
+    "to": "0.9.7"
+   },
+   {
+    "from": "0.65.3",
+    "name": "proto",
+    "to": "0.66.0"
+   },
+   {
+    "from": "4.7.0",
+    "name": "purple",
+    "to": "4.8.0"
+   },
+   {
+    "from": "14.1.0",
+    "name": "quill",
+    "to": "15.0.0"
+   },
+   {
+    "from": "2026.09.3_1",
+    "name": "rdkit",
+    "to": "2026.09.4"
+   },
+   {
+    "from": "9.6.0",
+    "name": "robot-framework-robocop",
+    "to": "9.6.1"
+   },
+   {
+    "from": "0.45.10042026122900",
+    "name": "rungvx",
+    "to": "0.46.10012026122900"
+   },
+   {
+    "from": "8.45.2",
+    "name": "sanity",
+    "to": "8.45.3"
+   },
+   {
+    "from": "1.5",
+    "name": "seqtk",
+    "to": "1.6"
+   },
+   {
+    "from": "6.0.1",
+    "name": "sk",
+    "to": "6.1.0"
+   },
+   {
+    "from": "0.38.10",
+    "name": "skillshare",
+    "to": "0.39.1"
+   },
+   {
+    "from": "0.3.9",
+    "name": "somalier",
+    "to": "0.4.0"
+   },
+   {
+    "from": "1.10.12",
+    "name": "sqlmap",
+    "to": "2.0"
+   },
+   {
+    "from": "5.5.6",
+    "name": "tesseract",
+    "to": "5.5.7"
+   },
+   {
+    "from": "8.1.2",
+    "name": "todoist-cli",
+    "to": "8.2.0"
+   },
+   {
+    "from": "18.0.0",
+    "name": "topgrade",
+    "to": "18.1.1"
+   },
+   {
+    "from": "0.15.0",
+    "name": "treemd",
+    "to": "0.16.0"
+   },
+   {
+    "from": "9.2.1646",
+    "name": "vim",
+    "to": "9.2.1653"
+   },
+   {
+    "from": "0.5.0",
+    "name": "witr",
+    "to": "0.6.0"
+   },
+   {
+    "from": "0.5.15",
+    "name": "zot",
+    "to": "0.5.16"
+   }
+  ]
+ }
+}

@@ -2,6 +2,13 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2027-01-01T22:18:23Z
+
+- Updated 71 formulae: `advancecomp` 2.6 → 3.0, `aws-vault` 7.19.7 → 7.19.8, `barman` 3.21.0 → 3.21.1, `blint` 4.2.3 → 4.2.4, `buku` 5.1_9 → 5.2, `castxml` 0.9.1 → 0.9.2, `cliproxyapi` 8.1.42 → 8.2.0, `clp` 1.17.11 → 1.17.12, `confuse` 3.4 → 3.5, `context7-mcp` 4.9.21 → 4.9.22, `crit` 0.25.1 → 0.26.0, `croaring` 5.8.3 → 5.8.4, `ctx7` 0.13.9 → 0.13.10, `curlie` 1.8.2 → 1.9.0, `cycode` 3.29.1 → 3.30.0, `dagu` 2.32.1 → 2.32.2, `dar` 2.8.6 → 2.8.7, `darkline-cli` 1.9.16 → 1.10.7, `ddns-go` 7.0.9 → 7.0.10, `decker` 1.73 → 1.74, `depot` 2.103.56 → 2.103.57, `dispenso` 1.8.0 → 2.0.0, `dosbox-x` 2026.12.01 → 2027.01.01, `dyff` 1.13.1 → 1.14.0, `evnx` 0.17.0 → 0.17.1 …
+- Updated 21 casks: `captains-deck` 1.5.16 → 1.5.17, `cate` 2.1.3 → 2.2.0, `coconutbattery` 4.5.0,522 → 4.5.1,531, `dawn` 0.2.0.592 → 0.2.0.594, `diffcode` 0.81.0 → 0.82.0, `displaybuddy` 3.10.0 → 3.11.0, `firefox@nightly` 164.0a1,2026-12-31-21-37-11 → 164.0a1,2027-01-01-09-50-48, `grandtotal` 10.1.1.14 → 10.1.2, `localsr` 0.8.3-beta → 0.8.4-beta, `macusb` 2.6 → 2.7, `motty` 0.5.23 → 0.5.24, `openbot` 0.98.1 → 0.99.0, `proxybridge` 4.3.0,4.3.0_Macos → 4.4.0,4.4.0_Macos, `sessionwatcher` 7.5.53 → 7.5.54, `sozoro` 1.261.0,446 → 1.261.1,447, `t3-code@nightly` 0.1.19-nightly.20270101.7111 → 0.1.19-nightly.20270101.7124, `tabularis@nightly` 0.39.1-2,20261231-5e7d6c3 → 0.39.1-3,20270101-33e2e0c, `thunderbird@daily` 164.0a1,2026-12-31-10-45-06 → 164.0a1,2027-01-01-06-49-57, `velaterm` 0.3.12 → 0.3.13, `vibeproxy` 1.8.414 → 1.8.415, `workflowy` 4.3.2612241227 → 4.3.2612291407
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2027-01-01T12:54:31Z
 
 - **De-registered 2 formulae**: `serverless`, `vlmcsd`
