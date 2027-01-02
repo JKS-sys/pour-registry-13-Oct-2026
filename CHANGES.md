@@ -2,6 +2,15 @@
 
 Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
 
+## 2027-01-02T06:38:11Z
+
+- **Registered 1 formulae**: `blood`
+- Updated 53 formulae: `autobrr` 1.94.0 → 1.95.0, `bitcoin` 32.1_2 → 32.2, `carton` 1.0.35 → 1.0.36, `cimg` 4.1.1 → 4.1.2, `claude-code-templates` 1.35.2 → 1.35.3, `dblab` 0.57.0 → 0.57.1, `deepline` 0.4.242 → 0.4.251, `djlint` 1.55.6 → 1.55.8, `dockly` 3.24.12 → 3.24.13, `dtop` 0.11.5 → 0.12.0, `flexget` 3.25.0 → 3.25.1, `fnox` 1.59.0 → 1.60.0, `gascity` 1.6.1 → 1.6.2, `ghorg` 1.11.21 → 1.11.22, `gmic` 4.1.1 → 4.1.2, `goffice` 0.10.63 → 0.10.64, `graph-tool` 4.7_1 → 4.8, `hk` 2.19.0 → 2.20.0, `hysteria` 2.14.1 → 2.14.2, `i2p` 2.14.1 → 2.14.1_1, `ircii` 20260115 → 20261231, `jcode` 1.12.2 → 1.12.3, `json2ts` 18.3.0 → 18.4.0, `leaf-markdown-viewer` 1.29.4 → 1.29.5, `letta-code` 0.34.134 → 0.34.137 …
+- **Registered 8 casks**: `115life`, `115wangpan`, `high-d`, `meetingtranscriber`, `pixeval`, `stablyai-orca`, `treemap`, `unifi-os-server`
+- Updated 91 casks: `actual` 26.12.0 → 27.1.0, `airi` 0.17.2 → 0.17.3, `almighty` 2.14.9 → 2.15.0, `altersend` 2.1.0 → 2.2.0, `annotate` 1.10.0 → 1.11.0, `bettermacwidgets` 3.0.4 → 3.1.0, `bibigpt` 4.911.0 → 4.912.0, `bitmuse` 1.6.23 → 1.6.24, `blave` 0.2.13 → 0.2.14, `bloom` 1.6.5 → 1.6.6, `brave-browser@nightly` 1.104.45.0,204.45 → 1.104.46.0,204.46, `brave-origin@nightly` 1.104.45.0,204.45 → 1.104.46.0,204.46, `bytemail` 2.1.7 → 2.1.9, `capso` 1.7.3 → 1.8.0, `cate` 2.2.0 → 2.2.1, `chatgpt` 26.1218.102019 → 26.1218.151242, `cloudroom` 231 → 232, `copilot-cli@prerelease` 1.0.130-23 → 1.0.130-26, `crypt` 0.3.8,aeb4d738c2eeee4a70499107cea29036abe9d55e27638d0b8bd596006a69402b → 0.3.11,c30984f476456b287aebaf8666a0c15d67a24ce7591a03c0d073c0dac7f9e2c8, `cuadriver` 0.91.1 → 0.92.0, `darkline` 1.9.18 → 1.10.12, `deltawalker` 2.8.1 → 3.2.1, `diri` 2.0.23 → 2.0.24, `dockflow` 2.0.1 → 2.0.3, `drivecraft` 0.36.0 → 0.37.0 …
+
+Every sync that registered, de-registered or updated something. Newest first; full JSON per run in `changes/`.
+
 ## 2027-01-01T22:18:23Z
 
 - Updated 71 formulae: `advancecomp` 2.6 → 3.0, `aws-vault` 7.19.7 → 7.19.8, `barman` 3.21.0 → 3.21.1, `blint` 4.2.3 → 4.2.4, `buku` 5.1_9 → 5.2, `castxml` 0.9.1 → 0.9.2, `cliproxyapi` 8.1.42 → 8.2.0, `clp` 1.17.11 → 1.17.12, `confuse` 3.4 → 3.5, `context7-mcp` 4.9.21 → 4.9.22, `crit` 0.25.1 → 0.26.0, `croaring` 5.8.3 → 5.8.4, `ctx7` 0.13.9 → 0.13.10, `curlie` 1.8.2 → 1.9.0, `cycode` 3.29.1 → 3.30.0, `dagu` 2.32.1 → 2.32.2, `dar` 2.8.6 → 2.8.7, `darkline-cli` 1.9.16 → 1.10.7, `ddns-go` 7.0.9 → 7.0.10, `decker` 1.73 → 1.74, `depot` 2.103.56 → 2.103.57, `dispenso` 1.8.0 → 2.0.0, `dosbox-x` 2026.12.01 → 2027.01.01, `dyff` 1.13.1 → 1.14.0, `evnx` 0.17.0 → 0.17.1 …
